@@ -3,7 +3,6 @@
     <img src="/images/carrot-badge.png" alt="Carrot Blog">
   </a>
 
-  {{- /* 文章 front matter 設 aiAssisted = true 時，隱藏兩個「真人撰寫」徽章 */ -}}
   {{- if not (.Param "aiAssisted") }}
   <a href="https://notbyai.fyi/" target="_blank" rel="noopener" title="Written by Human, Not by AI">
     <img src="/images/badge.png" alt="真人撰寫・非AI生成">
@@ -12,10 +11,17 @@
   <a href="https://paddletonightside.blogspot.com/2026/05/100.html?m=1" target="_blank" rel="noopener" title="100% Human">
     <img src="/images/badge-1.png" alt="100% Human">
   </a>
+
+  <a href="https://ko-fi.com/s/4662b19f61" target="_blank" rel="noopener" title="Human made content">
+    <img src="/images/badge-3.png" alt="Human made content">
+  </a>
   {{- end }}
 
   <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="license noopener" title="CC BY-NC 4.0">
     <img src="/images/badge-2.png" alt="創用 CC 姓名標示-非商業性 4.0 國際">
+  </a>
+  <a href="https://pxlarea.com/" target="_blank" rel="license noopener" title="Pixel Area">
+    <img src="/images/badge-4.png" alt="Pixel Area">
   </a>
 </div>
 
