@@ -1,0 +1,79 @@
+{{ define "main" }}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+</header>
+
+<div id="tag-page-search" class="tag-page-search"></div>
+
+<!-- 原本的 Tags 清單內容 -->
+<ul class="terms-tags">
+  {{ range .Data.Terms.Alphabetical }}
+  <li>
+    <a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} <sup><strong><sup>{{ .Count }}</sup></strong></sup></a>
+  </li>
+  {{ end }}
+</ul>
+
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+<style>
+  .tag-page-search {
+    margin-bottom: 2rem;
+    /* 淺色模式變數（貼近 PaperMod） */
+    --pagefind-ui-scale: 0.95;
+    --pagefind-ui-primary: var(--primary, #1e293b);
+    --pagefind-ui-text: var(--content, #1e293b);
+    --pagefind-ui-background: var(--entry, #ffffff);
+    --pagefind-ui-border: var(--border, #e2e8f0);
+    --pagefind-ui-tag: var(--code-bg, #f1f5f9);
+    --pagefind-ui-border-width: 1px;
+    --pagefind-ui-border-radius: 8px;
+    --pagefind-ui-font: inherit;
+  }
+
+  /* PaperMod 深色模式適配 */
+  body.dark .tag-page-search,
+  html[data-theme="dark"] .tag-page-search {
+    --pagefind-ui-primary: #e5e7eb;
+    --pagefind-ui-text: #e5e7eb;
+    --pagefind-ui-background: #1d1e20;
+    --pagefind-ui-border: #3a3b3e;
+    --pagefind-ui-tag: #2e2f34;
+  }
+
+  /* 微調輸入框、清除按鈕與搜尋結果卡片的暗色細節 */
+  body.dark .tag-page-search .pagefind-ui__search-input,
+  html[data-theme="dark"] .tag-page-search .pagefind-ui__search-input {
+    color: #f3f4f6;
+    background-color: #18191b;
+  }
+
+  body.dark .tag-page-search .pagefind-ui__search-input::placeholder,
+  html[data-theme="dark"] .tag-page-search .pagefind-ui__search-input::placeholder {
+    color: #9ca3af;
+  }
+
+  body.dark .tag-page-search .pagefind-ui__result-link,
+  html[data-theme="dark"] .tag-page-search .pagefind-ui__result-link {
+    color: #f9fafb;
+  }
+
+  body.dark .tag-page-search .pagefind-ui__result-excerpt mark,
+  html[data-theme="dark"] .tag-page-search .pagefind-ui__result-excerpt mark {
+    background-color: rgba(250, 204, 21, 0.25);
+    color: #fef08a;
+    border-radius: 3px;
+    padding: 0 2px;
+  }
+</style>
+
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    new PagefindUI({
+      element: "#tag-page-search",
+      showSubResults: true,
+      resetStyles: false
+    });
+  });
+</script>
+{{ end }}
