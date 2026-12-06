@@ -1,5 +1,5 @@
 +++
-date = '2026-12-08T05:00:00+08:00'
+date = '2026-12-07T05:00:00+08:00'
 draft = false
 title = '《追憶》譯本三種'
 tags = ["Proust","閱讀"]
@@ -17,12 +17,12 @@ tags = ["Proust","閱讀"]
 
 >先從臺灣的版本——時報出版開始。
 
-<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-2-3.jpg" style="width: 75%; max-width: 100%; height: auto;">
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-2-3.jpg">
 
 >出版當時是 2004 年，七卷的封面通通設計好了，最後還是只出了三本。
 
 ---
-<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-2-7.jpg" style="width: 75%; max-width: 100%; height: auto;">
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-2-7.jpg">
 
 >接著是華東師範大學出版社，剛好周先生的完整譯本就是這三卷，每本都附有藏書票。  
 >第一卷，2003-07。有譯序。  
@@ -33,18 +33,18 @@ tags = ["Proust","閱讀"]
 
 >此外，華東還有另一種平裝版本。只收一本單純是因為其它都絕版，買不到了！
 
-<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-2-5.jpg" style="width: 75%; max-width: 100%; height: auto;">
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-2-5.jpg">
 
 >人民文學，2021-07。卷首有插圖。
 
-<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-2-6.jpg" style="width: 75%; max-width: 100%; height: auto;">
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-2-6.jpg">
 
 >江蘇鳳凰文藝出版社，我只有第二和第五卷，扉頁有巴黎地圖，可搭配敘事情節服用。
 
 ---
 ### 沈志明
 
-<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-2-1.jpg" style="width: 75%; max-width: 100%; height: auto;">
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-2-1.jpg">
 
 >沈志明先生譯有完整的第一卷，由上海譯文出版，最前面有 13 幅滿版彩圖。  
 >同個出版社另有「精華本」一冊，前三篇的作者序，是我目前讀到最好的，關於普魯斯特的書說明，沒有之一！  
