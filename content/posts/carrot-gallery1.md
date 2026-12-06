@@ -79,7 +79,7 @@ tags = ["蘿蔔","散文","相簿"]
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20221104.jpg" alt="2022-11-04<br>大墩文化中心手作課程海報。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/carrot34.jpg" alt="2013-09-14<br>抓別人的圖，下載照片居然還附拍攝日期。早知道就多買三十根小蘿蔔！">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/carrot49.jpg">
-
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/carrot50.jpg">
 </div>
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
