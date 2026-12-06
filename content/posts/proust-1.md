@@ -18,21 +18,21 @@ tags = ["Proust","閱讀"]
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
   <div style="flex: 1; min-width: 250px;">
-    <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-1-2.jpg" style="width: 100%; height: auto;">
+    <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-1-1.jpg" style="width: 100%; height: auto;">
   </div>
   <div style="flex: 1; min-width: 250px;">
     <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-1.jpg" style="width: 100%; height: auto;">
   </div>
 </div>
 
->左上為初版，右上第二版，左下三版，右下是最新的四版。
+>左上為初版，右上第二版，左下三版，右下是最新的四版。（行動版順序為由上至下）
 
-就在半年前，剛開始經營部落格不久，我提過自己有足足八套[《追憶》](/posts/proust/)。趁今天有空（整理照片是很麻煩的），就來簡單介紹一下，順便營造我愛書人的印象！
+就在半年前，剛開始經營部落格不久，我提過自己有足足八套[《追憶》](/posts/proust/)。趁今天有空（整理照片是很麻煩的），就來簡單介紹一下，順便營造我愛書人的形象！
 
 ---
 ### 聯經初版
 
-<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-1-4.jpg" style="width: 75%; max-width: 100%; height: auto;" >
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-1-4.jpg">
 
 >初版八刷，2004-02。於茉莉購入，日期不可考，$1589。  
 >排版很像傳統的鉛字印刷。
@@ -40,7 +40,7 @@ tags = ["Proust","閱讀"]
 ---
 ### 二版
 
-<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-1-5.jpg" style="width: 75%; max-width: 100%; height: auto;" >
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-1-5.jpg">
 
 >二版二刷，2011-04。於茉莉購入，日期不可考，$1499。  
 沿用初版的排版，只是封面變了，加上書盒而已。
@@ -48,7 +48,7 @@ tags = ["Proust","閱讀"]
 ---
 ### 三版
 
-<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-1-6.jpg" style="width: 75%; max-width: 100%; height: auto;" >
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-1-6.jpg">
 
 >三版二刷，2016-01。2025-05-27 於茉莉購入，$1711。  
 >版面看起來比較舒服！
@@ -68,7 +68,12 @@ tags = ["Proust","閱讀"]
 
 去年（2025）全新推出的四版，是第一套由臺灣譯者合作完成的版本，共七位專家，剛好一人一卷。各卷銜接閱讀時，有種文風突變的味道，也可能單純是自己的心理作用，總之我還是較習慣臺灣的一些用詞和句構。
 
----
+<div style="display: flex; align-items: center; text-align: center; color: #888; margin: 20px 0;">
+  <div style="flex: 1; border-bottom: 1px solid #ccc;"></div>
+  <span style="padding: 0 10px;">我是分隔線</span>
+  <div style="flex: 1; border-bottom: 1px solid #ccc;"></div>
+</div>
+
 ### 譯林
 
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/proust-1-7.jpg" style="width: 75%; max-width: 100%; height: auto;" >

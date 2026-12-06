@@ -75,5 +75,5 @@ tags = ["散文","about"]
 
 ### 2026-12-05
 
-收錄於 https://feedle.world/ 
+收錄於 https://feedle.world/ 。新增「搜尋」於 [/tags](/tags) 頁面。
 
