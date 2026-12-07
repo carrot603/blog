@@ -111,6 +111,7 @@ tags = ["Proust","閱讀"]
 ---
 延伸閱讀：  
 - [《追憶似水年華》譯本三種](/posts/proust-2/)
+- [普魯斯特相關書籍](/posts/proust-3/)
 - [【普魯斯特冥誕】安德烈．莫羅亞：如何在肉身與精神痛苦中「追憶似水年華」 - 聯經思想空間 Linking Vision](https://www.linking.vision/archives/12845)
 - [【聯經50．專訪】在意與再譯：《追憶似水年華》全新中文翻譯補完計畫——專訪《追憶似水年華》譯者群 | 聯合文學unitas生活誌](https://www.unitas.me/archives/58171)
 - [《追憶似水年華》台灣全譯本：值得花一生去讀的普魯斯特經典，揭開200萬字翻譯地獄的真相 - VERSE](https://www.verse.com.tw/article/a-la-recherche-du-temps-perdu)

@@ -77,3 +77,6 @@ tags = ["散文","about"]
 
 收錄於 https://feedle.world/ 。新增「搜尋」於 [/tags](/tags) 頁面。
 
+### 2026-12-08
+
+成功登錄 [Pixel Area](/posts/pixel-area/)！
