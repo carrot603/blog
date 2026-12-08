@@ -1,10 +1,27 @@
 baseURL = 'https://carrot.tw/'
-languageCode = 'zh-tw'
-title = 'Carrot Blog'
 theme = "PaperMod"
 hasCJKLanguage = true
 timeZone = "Asia/Taipei"
 canonifyURLs = true
+
+defaultContentLanguage = "zh-tw"
+defaultContentLanguageInSubdir = false
+
+[languages]
+  [languages.zh-tw]
+    languageName = "中"
+    languageCode = "zh-tw"
+    contentDir = "content"
+    weight = 1
+    title = "Carrot Blog"
+
+  [languages.en]
+    languageName = "EN"
+    languageCode = "en"
+    contentDir = "content/en"
+    weight = 2
+    title = "Carrot Blog"
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
@@ -21,6 +38,8 @@ canonifyURLs = true
   term = ["HTML"]
 
 [params]
+
+  displayFullLangName = true
   defaultTheme = "dark"
   ShowReadingTime = true   
   ShowShareButtons = false   
@@ -46,6 +65,10 @@ canonifyURLs = true
   enabled = true
   title = "我是一根蘿蔔🥕"
 
+[languages.en.params.profileMode]
+  enabled = true
+  title = "I'm a Carrot🥕"
+
 [minify]
   minifyOutput = true
   disableXML = false
@@ -56,12 +79,12 @@ canonifyURLs = true
 
 [[menu.main]]
   name = "📝"
-  url = "/posts/"
+  pageRef = "/posts"
   weight = 20
 
 [[menu.main]]
   name = "📚"
-  url = "/tags/"
+  pageRef = "/tags"
   weight = 30
 
 [[menu.main]]
@@ -70,18 +93,17 @@ canonifyURLs = true
   weight = 40
 
 [[menu.main]]
-    name = "👤"
-    url = "/posts/about/"
-    weight = 50
+  name = "👤"
+  pageRef = "/posts/about"
+  weight = 50
 
 [[menu.main]]
-    name = "💡"
-    url = "/now/"
-    weight = 60
+  name = "💡"
+  pageRef = "/now"
+  weight = 60
 
 [[menu.main]]
   name = "🎲"
-  url = "/random/"
+  pageRef = "/random"
   weight = 70
-
 

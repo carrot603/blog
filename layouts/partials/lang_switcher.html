@@ -1,0 +1,54 @@
+{{- $isEn := eq .Site.Language.Lang "en" -}}
+{{- $targetUrl := cond $isEn "/" "/en/" -}}
+
+{{- if .IsTranslated -}}
+  {{- range .Translations -}}
+    {{- if ne .Language.Lang $.Site.Language.Lang -}}
+      {{- $targetUrl = .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+<div class="lang-switch-wrap">
+  <button id="lang-switch-btn" type="button" data-target="{{ $targetUrl }}" data-current="{{ .Site.Language.Lang }}" aria-label="Switch Language">
+    {{- if $isEn -}}EN{{- else -}}中{{- end -}}
+  </button>
+</div>
+  </button>
+</div>
+
+<script>
+(function () {
+  const btn = document.getElementById('lang-switch-btn');
+  if (!btn) return;
+
+  const STORAGE_KEY = 'preferred_lang';
+  const currentLang = btn.dataset.current;
+  const targetUrl = btn.dataset.target;
+  const isEnPage = currentLang === 'en';
+
+  btn.addEventListener('click', function () {
+    const nextLang = isEnPage ? 'zh' : 'en';
+    localStorage.setItem(STORAGE_KEY, nextLang);
+    window.location.href = targetUrl;
+  });
+
+  if (localStorage.getItem(STORAGE_KEY)) return;
+
+  const langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''])
+    .map(l => l.toLowerCase());
+
+  const prefersEn = langs.some(l => l.startsWith('en'));
+  const prefersZh = langs.some(l => l.startsWith('zh'));
+
+  if (prefersEn && !prefersZh && !isEnPage) {
+    localStorage.setItem(STORAGE_KEY, 'en');
+    window.location.replace(targetUrl);
+  }
+
+  if (prefersZh && isEnPage) {
+    localStorage.setItem(STORAGE_KEY, 'zh');
+    window.location.replace(targetUrl);
+  }
+})();
+</script>

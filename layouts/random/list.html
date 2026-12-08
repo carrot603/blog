@@ -1,28 +1,23 @@
 {{ define "main" }}
 <div style="text-align: center; margin-top: 100px; color: var(--secondary);">
-    <p>碰碰運氣...</p>
+    <p>{{ if eq .Lang "en" }}Feeling lucky...{{ else }}碰碰運氣...{{ end }}</p>
 </div>
 
 <script>
-    // 1. 利用 Hugo 語法，在編譯時將全站所有公開文章的「網址」打包成一個 JS 陣列
+    // 1. .Site.RegularPages 會自動只抓取「當前頁面語系」的 posts 文章
     const allPosts = [
-        {{ range (where .Site.RegularPages "Section" "posts") }}
+        {{- range (where .Site.RegularPages "Section" "posts") -}}
             "{{ .Permalink }}",
-        {{ end }}
+        {{- end -}}
     ];
 
     // 2. 瀏覽器端的隨機抽籤邏輯
     if (allPosts.length > 0) {
-        // 隨機產生一個陣列索引 index
         const randomIndex = Math.floor(Math.random() * allPosts.length);
-        // 取得隨機文章的完整網址
-        const randomPostUrl = allPosts[randomIndex];
-        
-        // 瞬間跳轉過去！
-        window.location.href = randomPostUrl;
+        window.location.href = allPosts[randomIndex];
     } else {
-        // 如果連一篇文章都沒有，就退回首頁
-        window.location.href = "/";
+        // 自動退回當前語系的首頁（中文回 / ，英文回 /en/）
+        window.location.href = "{{ .Site.Home.Permalink }}";
     }
 </script>
 {{ end }}
