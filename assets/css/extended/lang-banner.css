@@ -1,56 +1,152 @@
 .lang-banner {
-  position: fixed;
-  bottom: 24px;
+  position: fixed !important;
+  top: 16px;
   left: 50%;
-  transform: translateX(-50%);
-  z-index: 999;
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 12px 18px;
-  border-radius: 12px;
-  background: var(--entry);
+  transform: translateX(-50%) translateY(0);
+  width: max-content !important;
+  max-width: calc(100vw - 24px);
+  height: auto !important;
+  min-height: 40px;
+  z-index: 9999;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px;
+  padding: 6px 12px 6px 14px;
+  box-sizing: border-box;
+  background: var(--theme);
   color: var(--primary);
   border: 1px solid var(--border);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
-  font-size: 0.92rem;
-  max-width: 92vw;
-  width: max-content;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  font-size: 0.88rem;
+  white-space: nowrap;
+  opacity: 1;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.dark .lang-banner {
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
 }
 
 .lang-banner[hidden] {
-  display: none;
+  display: none !important;
 }
 
-.lang-banner-actions {
-  display: flex;
+.lang-banner.is-hiding {
+  opacity: 0;
+  transform: translateX(-50%) translateY(-16px);
+  pointer-events: none;
+}
+
+/* 中央群組：碼表 + 提示文字 + 藍色切換連結 */
+.lang-banner-center {
+  display: inline-flex;
   align-items: center;
   gap: 8px;
+}
+
+/* 左側碼表倒數圓圈 */
+.lang-countdown {
+  position: relative;
+  width: 22px !important;
+  height: 22px !important;
+  min-width: 22px;
+  min-height: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
 }
 
-.lang-banner-btn {
-  border: none;
-  border-radius: 8px;
-  padding: 6px 12px;
+.lang-countdown svg {
+  width: 22px !important;
+  height: 22px !important;
+  display: block;
+  transform: rotate(-90deg);
+}
+
+.lang-countdown circle {
+  fill: none;
+  stroke-width: 2.2;
+}
+
+.lang-countdown .ring-bg {
+  stroke: var(--border);
+}
+
+.lang-countdown .ring-fg {
+  stroke: var(--primary);
+  stroke-linecap: round;
+  stroke-dasharray: 69.12;
+  stroke-dashoffset: 0;
+}
+
+.lang-banner.is-active .ring-fg {
+  animation: countdown-ring 7s linear forwards;
+}
+
+@keyframes countdown-ring {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: 69.12;
+  }
+}
+
+#lang-countdown-num {
+  position: absolute;
+  font-size: 0.68rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--primary);
+  line-height: 1;
+}
+
+/* 藍色文字連結按鈕 */
+.lang-banner-link {
+  background: transparent !important;
+  border: none !important;
+  padding: 2px 4px;
   font-size: 0.88rem;
-  cursor: pointer;
+  font-weight: 500;
   font-family: inherit;
-  transition: opacity 0.15s ease;
+  color: #1a73e8;
+  cursor: pointer;
+  text-decoration: none;
 }
 
-.lang-banner-btn:hover {
-  opacity: 0.85;
+.lang-banner-link:hover {
+  text-decoration: underline;
 }
 
-.lang-banner-btn.primary {
-  background: var(--primary);
-  color: var(--theme);
-  font-weight: 600;
+.dark .lang-banner-link {
+  color: #669df6;
 }
 
-.lang-banner-btn.ghost {
-  background: transparent;
+/* 右側關閉按鈕（改為跟隨文字並排，不再絕對定位到螢幕最右邊） */
+.lang-banner-close {
+  position: static;
+  transform: none;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 50%;
   color: var(--secondary);
-  padding: 6px 8px;
+  font-size: 0.95rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.lang-banner-close:hover {
+  background: var(--border) !important;
+  color: var(--primary);
 }

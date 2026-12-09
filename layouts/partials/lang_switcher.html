@@ -16,11 +16,18 @@
 </div>
 
 <div id="lang-banner" class="lang-banner" role="region" aria-label="Language suggestion" hidden>
-  <span id="lang-banner-text"></span>
-  <div class="lang-banner-actions">
-    <button id="lang-banner-switch" type="button" class="lang-banner-btn primary"></button>
-    <button id="lang-banner-dismiss" type="button" class="lang-banner-btn ghost" aria-label="Close">✕</button>
+  <div class="lang-banner-center">
+    <div class="lang-countdown" aria-hidden="true">
+      <svg viewBox="0 0 28 28" width="22" height="22">
+        <circle class="ring-bg" cx="14" cy="14" r="11"></circle>
+        <circle id="lang-ring-progress" class="ring-fg" cx="14" cy="14" r="11"></circle>
+      </svg>
+      <span id="lang-countdown-num">7</span>
+    </div>
+    <span id="lang-banner-text"></span>
+    <button id="lang-banner-switch" type="button" class="lang-banner-link"></button>
   </div>
+  <button id="lang-banner-dismiss" type="button" class="lang-banner-close" aria-label="Close">✕</button>
 </div>
 
 {{- $js := resources.Get "js/lang-switcher.js" | resources.Minify -}}
