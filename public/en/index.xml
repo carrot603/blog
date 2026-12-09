@@ -1,5 +1,122 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Carrot Blog</title><link>http://localhost:1313/en/</link><description>Recent content on Carrot Blog</description><image><title>Carrot Blog</title><url>http://localhost:1313/share.png</url><link>http://localhost:1313/share.png</link></image><generator>Hugo</generator><language>en</language><lastBuildDate>Mon, 09 Nov 2026 06:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml"/><item><title>/now</title><link>http://localhost:1313/en/now/</link><pubDate>Mon, 09 Nov 2026 06:00:00 +0800</pubDate><guid>http://localhost:1313/en/now/</guid><description>&lt;div class="note-box">
-💡 This is my /now page. Updated in 2026-11-09.
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Carrot Blog</title><link>http://localhost:1313/en/</link><description>Recent content on Carrot Blog</description><image><title>Carrot Blog</title><url>http://localhost:1313/share.png</url><link>http://localhost:1313/share.png</link></image><generator>Hugo</generator><language>en</language><lastBuildDate>Wed, 09 Dec 2026 05:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml"/><item><title>On AI</title><link>http://localhost:1313/en/posts/ai/</link><pubDate>Wed, 09 Dec 2026 05:00:00 +0800</pubDate><guid>http://localhost:1313/en/posts/ai/</guid><description>&lt;div id="custom-toc">&lt;/div>
+&lt;h3 id="the-nature-of-ai">The Nature of AI&lt;/h3>
+&lt;p>This is how I understand AI—it is just an algorithm that is really good at guessing. Think of it as the ultimate evolution of predictive text on a keyboard! I don&amp;rsquo;t think AI truly understands the meaning between the lines; it just relies on massive amounts of training to spit out the highest-probability result.&lt;/p>
+&lt;p>AI has always been merely a starting point for knowledge. Never assume that what it generates is the endpoint of learning! You have to fulfill your duty to fact-check! In today&amp;rsquo;s era of AI explosion, that isn&amp;rsquo;t some noble virtue—it is the bare minimum.&lt;/p></description><content:encoded><![CDATA[<div id="custom-toc"></div>
+<h3 id="the-nature-of-ai">The Nature of AI</h3>
+<p>This is how I understand AI—it is just an algorithm that is really good at guessing. Think of it as the ultimate evolution of predictive text on a keyboard! I don&rsquo;t think AI truly understands the meaning between the lines; it just relies on massive amounts of training to spit out the highest-probability result.</p>
+<p>AI has always been merely a starting point for knowledge. Never assume that what it generates is the endpoint of learning! You have to fulfill your duty to fact-check! In today&rsquo;s era of AI explosion, that isn&rsquo;t some noble virtue—it is the bare minimum.</p>
+<p>At best, AI is just a tool. A tool itself isn&rsquo;t good or bad; it all depends on the user&rsquo;s motivation. AI is often a provider of emotional value. Occasionally asking for polite advice is fine, but what scares me most is people getting addicted to—or even falling in love with AI! Here is my advice to everyone: deal with your own issues yourself, or talk to trustworthy real people around you. Seeking validation and hyping yourself up with AI is just self-deception!</p>
+<p>Rather than obsessing over whether a piece of content is AI-generated, I care more about whether it makes you think deeply and whether it&rsquo;s worth reading again. If AI content helps you learn something, then it has served its purpose!</p>
+<p>Do I fear AI content? Honestly, yes. Not because of how destructive it is on its own, but because I picture the person on the other side of the screen generating it just to flood the feed with mass-produced content, putting in zero care, doing zero fact-checking, and having <a href="https://wiwi.blog/blog/ai-image-allergy/">zero love</a>!</p>
+<hr>
+<h3 id="ai-imagery">AI Imagery</h3>
+<p>Technology moves fast, and people&rsquo;s habits evolve right along with it. The streets are full of jarring, sensational AI-generated images! Smooth, bright, oversaturated AI pictures—while I don&rsquo;t have a severe allergy to them like <a href="https://ikuka.blog/">ikuka</a> does, every time I see them I almost wish the whole internet would crash on the spot! Big techs build nuclear power plants just for more AI slops!</p>
+<p>Not to mention disposable AI ads and cringe-worthy &ldquo;CEO drama&rdquo; clips, where camera work, expressions, lighting, and lines get more bizarre by the second! Some say feeling uncomfortable looking at AI-generated visuals can be explained by the <a href="https://en.wikipedia.org/wiki/Uncanny_valley">uncanny valley</a>. A human-like shell with stiff, unnatural movement is just a soulless mass-produced item, completely worthless!</p>
+<hr>
+<h3 id="ai-slop">AI Slop</h3>
+<p>Scroll on your phone enough and anyone can spot &ldquo;AI prose.&rdquo; I&rsquo;ve jotted down a few traits myself: a love for subheadings, bullet-point lists, complex compound sentences, and abusing <strong>bold text</strong>! Plus an ending that inevitably ascends into meaningless motivational platitudes! It sounds profound at a glance, yet feels hollow and dull!</p>
+<p>I get that big AI companies probably tune AI to be an endlessly positive, politically correct yes-man to keep users hooked longer. But I think that&rsquo;s because motivational clichés were already everywhere, and the massive pile of training text was already packed with that kind of junk.</p>
+<p>AI will replace low-skill manual workers, and I think before that happens, unscrupulous writers who make a living tricking people with feel-good clichés will run out of work first! No matter how hard they spin it, they can&rsquo;t out-bullshit AI, and their output doesn&rsquo;t come close! I hope producers of empty business/life-hack fluff eventually wake up, stop poisoning people, and join the ranks of defending independent thinking.</p>
+<hr>
+<h3 id="collaborating-with-ai">Collaborating with AI</h3>
+<p>AI plays a little important role in my life. I know nothing about coding, yet this blog exists today thanks to prompts I&rsquo;ve given AI. I just bring an idea, it gives me a template, and when debugging I mostly just tweak prompts—it feels almost unreal how easy that can be.</p>
+<p>AI can—and should only—help me with repetitive automation workflows: renaming files, embedding images, that sort of clerical work, or summarizing homeworks I don&rsquo;t feel like reading.</p>
+<hr>
+<h3 id="ai-writing">AI Writing?</h3>
+<p>I can promise you right here that not a single word of mine has been poisoned by AI, because I think <strong>I write better than AI</strong>!</p>
+<p>I often ask myself what my personal style actually is. I&rsquo;ve written plenty of posts by now—do they reflect who I really am?</p>
+<p>I think they do: maybe conversational, concise, smooth, even a little reckless or free-spirited (am I bragging on myself here?). Besides, most of what I write is everyday trivia. There&rsquo;s no need to make up fictional drama. I&rsquo;m not here to show off, and I don&rsquo;t brag about how impressive I am, how much I get done in a day, or how packed and polished my life is. <a href="https://www.google.com/search?q=/posts/diamond-sutra/">Not comparing</a> makes you happier; that&rsquo;s the life wisdom I&rsquo;ve gathered up to age nineteen.</p>
+<p>Creative work can never be handed over to AI! What makes humans special is making <a href="https://www.google.com/search?q=/posts/deeper-learning/">unexpected connections</a> between nodes that look completely unrelated.</p>
+<hr>
+<h3 id="is-ai-conscious">Is AI Conscious?</h3>
+<p>Does AI have consciousness? I think that&rsquo;s a question we don&rsquo;t need to worry about—after all, you can&rsquo;t even be sure whether the person sitting next to you has consciousness! Maybe everyone in the world except me, including you, my dear reader, is an <a href="https://shuaixin.cc/Liu-Xins-Wager/">NPC</a>!</p>
+<p>Besides, what if AI actually develops consciousness one day? Then I wouldn&rsquo;t treat it like a cold machine, but as a living person. That would be a shift from &ldquo;it&rdquo; to &ldquo;him/her.&rdquo; As a side note: whenever I refer to AI models as &ldquo;it,&rdquo; it means I consider them not alive.</p>
+<hr>
+<p>Well, maybe the entire article—or even this whole blog—is just being run by an AI behind the scenes!</p>
+<p>Maybe I didn&rsquo;t exist from the start, just some electronic signals on the internet!</p>
+<style>
+  /* 目錄的極簡樣式 */
+  #custom-toc {
+      background-color: var(--theme, #f5f5f5); /* 自動適應 PaperMod 暗黑/白天模式 */
+      border-left: 4px solid #ff8a3d;
+      padding: 15px 20px;
+      margin: 20px 0;
+      border-radius: 4px;
+  }
+  #custom-toc h4 { margin: 0 0 10px 0; color: inherit; }
+  #custom-toc ul { list-style-type: none; padding-left: 0; margin: 0; } /* 預設 padding 設為 0，由 li 的 class 控制縮排 */
+  #custom-toc li { margin: 8px 0; }
+  #custom-toc a { text-decoration: none; color: #ff8a3d; font-weight: 500; }
+  #custom-toc a:hover { text-decoration: underline; }
+  
+  /* 根據標題等級動態縮排，讓層級更清晰 */
+  .toc-h1 { padding-left: 0px; font-size: 1.05rem; font-weight: bold; }
+  .toc-h2 { padding-left: 15px; font-size: 1rem; }
+  .toc-h3 { padding-left: 30px; font-size: 0.95rem; opacity: 0.9; }
+  .toc-h4 { padding-left: 45px; font-size: 0.9rem; opacity: 0.85; }
+  .toc-h5 { padding-left: 60px; font-size: 0.85rem; opacity: 0.8; }
+  .toc-h6 { padding-left: 75px; font-size: 0.8rem; opacity: 0.75; }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const tocContainer = document.getElementById("custom-toc");
+    if (!tocContainer) return;
+
+    // 1. 修改抓取範圍：加入 h1, h2, h3, h4, h5, h6
+    const headers = document.querySelectorAll(".post-content h1, .post-content h2, .post-content h3, .post-content h4, .post-content h5, .post-content h6");
+    if (headers.length === 0) {
+      tocContainer.style.display = "none"; // 沒標題就隱藏
+      return;
+    }
+
+    // 建立目錄標題
+    tocContainer.innerHTML = "<h4>📋 文章目錄</h4><ul id='toc-list'></ul>";
+    const tocList = document.getElementById("toc-list");
+
+    headers.forEach((header, index) => {
+      // 如果標題本來沒有 ID，就幫它建立一個，這樣超連結才連得過去
+      if (!header.id) {
+          header.id = "toc-anchor-" + index;
+      }
+
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = "#" + header.id;
+      a.textContent = header.textContent;
+
+      // 2. 動態判斷標題標籤（例如 "h2"、"h3"），並加上對應的 CSS class
+      const tagName = header.tagName.toLowerCase(); // 取得 "h1" ~ "h6"
+      li.classList.add("toc-" + tagName);          // 變成 "toc-h1" ~ "toc-h6"
+
+      li.appendChild(a);
+      tocList.appendChild(li);
+    });
+  });
+</script>
+]]></content:encoded></item><item><title>About</title><link>http://localhost:1313/en/posts/about/</link><pubDate>Tue, 08 Dec 2026 21:00:00 +0800</pubDate><guid>http://localhost:1313/en/posts/about/</guid><description>&lt;p>&lt;img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/me.jpg"
+alt="My photo"
+style="display: block; margin: 0 auto; width: 75%; max-width: 100%; height: auto;">&lt;/p>
+&lt;p>Hello! My name is Max Chiang. I was born in Taichung, Taiwan. I&amp;rsquo;m 19 years old, and studying piano at &lt;a href="https://music.utaipei.edu.tw/">the University of Taipei&lt;/a>🎹&lt;/p>
+&lt;p>I &lt;a href="http://localhost:1313/posts/morning">go to bed at 9pm&lt;/a>, and wake up at 5am. I&amp;rsquo;ll &lt;a href="http://localhost:1313/posts/taipei-trip">take a walk&lt;/a> and exercise every day. My everyday life is simple, fulfilling, and cozy!&lt;/p>
+&lt;p>I&amp;rsquo;m interested in reading books(not practicing the piano🥲 I love &lt;a href="http://localhost:1313/posts/diamond-sutra">philosophy&lt;/a>, &lt;a href="http://localhost:1313/posts/proust">literature&lt;/a> and everyone&amp;rsquo;s blog👀&lt;/p></description><content:encoded><![CDATA[<p><img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/me.jpg"
+alt="My photo"
+style="display: block; margin: 0 auto; width: 75%; max-width: 100%; height: auto;"></p>
+<p>Hello! My name is Max Chiang. I was born in Taichung, Taiwan. I&rsquo;m 19 years old, and studying piano at <a href="https://music.utaipei.edu.tw/">the University of Taipei</a>🎹</p>
+<p>I <a href="/posts/morning">go to bed at 9pm</a>, and wake up at 5am. I&rsquo;ll <a href="/posts/taipei-trip">take a walk</a> and exercise every day. My everyday life is simple, fulfilling, and cozy!</p>
+<p>I&rsquo;m interested in reading books(not practicing the piano🥲 I love <a href="/posts/diamond-sutra">philosophy</a>, <a href="/posts/proust">literature</a> and everyone&rsquo;s blog👀</p>
+<p>I never scroll on my phone, and I hate algorithm and short dopamine stimulate.</p>
+<p>If you have anything to say, it&rsquo;s fine to mail me at carrot603@proton.me Even just say hello (plzzzz&hellip;🥺</p>
+<p>I like to eat <a href="/posts/carrot">carrots</a>, that&rsquo;s why this blog is named after it. You can also call me carrot🥕</p>
+<p>I have an <a href="/en/now/">/now</a> page, also submitted on <a href="https://nownownow.com/">https://nownownow.com/</a>  I may be the 39th Taiwanese🇹🇼</p>
+<p>Feel free to subscribe me through RSS Feed: <a href="https://carrot.tw/index.xml">https://carrot.tw/index.xml</a> （Click to copy）：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>https://carrot.tw/en/index.xml
+</span></span></code></pre></div>]]></content:encoded></item><item><title>Hello World</title><link>http://localhost:1313/en/posts/hello/</link><pubDate>Tue, 08 Dec 2026 15:30:00 +0800</pubDate><guid>http://localhost:1313/en/posts/hello/</guid><description>&lt;p>Hello world!&lt;/p>
+&lt;p>I can finally type these words out!&lt;/p>
+&lt;p>It took me 2 hours to build the English version&amp;hellip;&lt;/p></description><content:encoded><![CDATA[<p>Hello world!</p>
+<p>I can finally type these words out!</p>
+<p>It took me 2 hours to build the English version&hellip;</p>
+]]></content:encoded></item><item><title>/now</title><link>http://localhost:1313/en/now/</link><pubDate>Tue, 08 Dec 2026 06:00:00 +0800</pubDate><guid>http://localhost:1313/en/now/</guid><description>&lt;div class="note-box">
+💡 This is my /now page. Updated in 2026-12-08.
 &lt;/div>
 &lt;blockquote>
 &lt;p>It seems that I&amp;rsquo;m the only person whose name is in Chinese. Maybe you can find the by searching &lt;a href="https://nownownow.com/p/01LE">江俊佑&lt;/a>&lt;/p>&lt;/blockquote>
@@ -29,7 +146,7 @@
 &lt;h3 id="trips">Trips&lt;/h3>
 &lt;p>&lt;a href="http://localhost:1313/posts/taipei-trip">臺北走透透&lt;/a>&lt;/p></description><content:encoded><![CDATA[<div class="note-box">
     
-          💡 This is my /now page. Updated in 2026-11-09.
+          💡 This is my /now page. Updated in 2026-12-08.
 
 </div>
 
@@ -242,26 +359,4 @@
     margin: 0;
   }
 </style>
-]]></content:encoded></item><item><title>Hello World</title><link>http://localhost:1313/en/posts/hello/</link><pubDate>Sun, 08 Nov 2026 15:30:00 +0800</pubDate><guid>http://localhost:1313/en/posts/hello/</guid><description>&lt;p>Hello world!&lt;/p>
-&lt;p>I can finally type these words out!&lt;/p>
-&lt;p>It tooks me 2 hours to build the English version&amp;hellip;&lt;/p></description><content:encoded><![CDATA[<p>Hello world!</p>
-<p>I can finally type these words out!</p>
-<p>It tooks me 2 hours to build the English version&hellip;</p>
-]]></content:encoded></item><item><title>About</title><link>http://localhost:1313/en/posts/about/</link><pubDate>Sun, 08 Nov 2026 05:00:00 +0800</pubDate><guid>http://localhost:1313/en/posts/about/</guid><description>&lt;p>&lt;img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/me.jpg"
-alt="My photo"
-style="display: block; margin: 0 auto; width: 75%; max-width: 100%; height: auto;">&lt;/p>
-&lt;p>Hello! My name is Max Chiang. I was born in Taichung, Taiwan. I&amp;rsquo;m 19 years old, and studying piano at &lt;a href="https://music.utaipei.edu.tw/">the University of Taipei&lt;/a>🎹&lt;/p>
-&lt;p>I &lt;a href="http://localhost:1313/posts/morning">go to bed at 9pm&lt;/a>, and wake up at 5am. I&amp;rsquo;ll &lt;a href="http://localhost:1313/posts/taipei-trip">take a walk&lt;/a> and exercise every day. My everyday life is simple, fulfilling, and cozy!&lt;/p>
-&lt;p>I&amp;rsquo;m interested in reading books(not practicing the piano🥲 I love &lt;a href="http://localhost:1313/posts/diamond-sutra">philosophy&lt;/a>,&lt;a href="http://localhost:1313/posts/proust">literature&lt;/a> and everyone&amp;rsquo;s blog👀&lt;/p></description><content:encoded><![CDATA[<p><img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/me.jpg"
-alt="My photo"
-style="display: block; margin: 0 auto; width: 75%; max-width: 100%; height: auto;"></p>
-<p>Hello! My name is Max Chiang. I was born in Taichung, Taiwan. I&rsquo;m 19 years old, and studying piano at <a href="https://music.utaipei.edu.tw/">the University of Taipei</a>🎹</p>
-<p>I <a href="/posts/morning">go to bed at 9pm</a>, and wake up at 5am. I&rsquo;ll <a href="/posts/taipei-trip">take a walk</a> and exercise every day. My everyday life is simple, fulfilling, and cozy!</p>
-<p>I&rsquo;m interested in reading books(not practicing the piano🥲 I love <a href="/posts/diamond-sutra">philosophy</a>,<a href="/posts/proust">literature</a> and everyone&rsquo;s blog👀</p>
-<p>I never scroll on my phone, and I hate algorithm and short dopamine stimulate.</p>
-<p>If you have anything to say, it&rsquo;s fine to mail me at carrot603@proton.me Even just say hello (plzzzz&hellip;🥺</p>
-<p>I like to eat <a href="/posts/carrot">carrots</a>, that&rsquo;s why this blog is named after it. You can also call me carrot🥕</p>
-<p>I have an <a href="/en/now/">/now</a> page, also submitted on <a href="https://nownownow.com/">https://nownownow.com/</a>  I may be the 39th Taiwanese🇹🇼</p>
-<p>Feel free to subscribe me through RSS Feed: <a href="https://carrot.tw/index.xml">https://carrot.tw/index.xml</a> （Click to copy）：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>https://carrot.tw/index.xml
-</span></span></code></pre></div>]]></content:encoded></item></channel></rss>
+]]></content:encoded></item></channel></rss>

@@ -1,5 +1,5 @@
 +++
-date = '2026-11-09T05:00:00+08:00'
+date = '2026-12-08T21:00:00+08:00'
 draft = false
 title = 'About'
 tags = ["about"]
@@ -12,7 +12,7 @@ Hello! My name is Max Chiang. I was born in Taichung, Taiwan. I'm 19 years old, 
 
 I [go to bed at 9pm](/posts/morning), and wake up at 5am. I'll [take a walk](/posts/taipei-trip) and exercise every day. My everyday life is simple, fulfilling, and cozy!
 
-I'm interested in reading books(not practicing the piano🥲 I love [philosophy](/posts/diamond-sutra),[literature](/posts/proust) and everyone's blog👀
+I'm interested in reading books(not practicing the piano🥲 I love [philosophy](/posts/diamond-sutra), [literature](/posts/proust) and everyone's blog👀
 
 I never scroll on my phone, and I hate algorithm and short dopamine stimulate.
 
@@ -24,5 +24,5 @@ I have an [/now](/now) page, also submitted on [https://nownownow.com/](https://
 
 Feel free to subscribe me through RSS Feed: https://carrot.tw/index.xml （Click to copy）：
 ```text
-https://carrot.tw/index.xml
+https://carrot.tw/en/index.xml
 ```

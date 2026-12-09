@@ -1,10 +1,10 @@
 +++
-date = '2026-11-09T06:00:00+08:00'
+date = '2026-12-08T06:00:00+08:00'
 draft = false
 title = '/now'
 +++
 {{< note >}}
-💡 This is my /now page. Updated in 2026-11-09.
+💡 This is my /now page. Updated in 2026-12-08.
 {{< /note >}}
 
 >It seems that I'm the only person whose name is in Chinese. Maybe you can find the by searching [江俊佑](https://nownownow.com/p/01LE)

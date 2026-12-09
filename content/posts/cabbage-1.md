@@ -6,7 +6,7 @@ tags = ["料理","blog","散文"]
 +++
 最近蔬菜遊戲 [What Vegetable Are You?](https://sophie006liu.github.io/vegetal/) 似乎流行了起來。看到[正版的蘿蔔](https://yangbear.bearblog.dev/ninjin/)也冒出頭來了，哼！我才不會羨慕呢！才沒有……一點都沒有😗👉👈
 
-而 [Eltrac](https://www.geedea.pro/weekly/104/) 說到，我其實是大白菜，而不是高麗菜。
+而 [Eltrac](https://www.geedea.pro/weekly/104/) 說到，我其實是大白菜，而不是[高麗菜](/posts/cabbage/)。
 
 呵呵，十月時也發生過[一模一樣的誤會](/posts/101#買菜)！同一件事錯兩次還真不容易；但我並不覺得尷尬或怎樣，也不怕被罵沒見過世面，反倒是認為自己滿好笑的。
 
