@@ -69,37 +69,54 @@ document.addEventListener('DOMContentLoaded', function () {
     }, 350);
   }
 
-  if (shouldShow) {
-    let secondsLeft = 7;
-    if (numEl) numEl.textContent = String(secondsLeft);
+const DURATION = 7000; // 要和 CSS 的 7s 一致
+let deadline = 0;
 
-    banner.classList.remove('is-hiding', 'is-active');
-    if (ringFg) {
-      ringFg.style.animation = 'none';
-      ringFg.style.strokeDashoffset = '0';
-    }
-    banner.hidden = false;
+function renderCountdown() {
+  const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+  if (numEl) numEl.textContent = String(left);
+  if (left <= 0) closeBanner(false);
+}
 
-    requestAnimationFrame(function () {
-      requestAnimationFrame(function () {
-        if (ringFg) {
-          ringFg.style.animation = '';
-        }
-        banner.classList.add('is-active');
-      });
-    });
+function startCountdown() {
+  banner.classList.remove('is-hiding', 'is-active');
+  banner.hidden = false;
+  void banner.offsetWidth;            // 強制 reflow，重新啟動 CSS 動畫
+  banner.classList.add('is-active');
 
-    countdownTimer = setInterval(function () {
-      secondsLeft -= 1;
-      if (numEl && secondsLeft >= 0) {
-        numEl.textContent = String(secondsLeft);
-      }
-      if (secondsLeft <= 0) {
-        closeBanner(false);
-      }
-    }, 1000);
+  deadline = Date.now() + DURATION;
+  renderCountdown();
+  countdownTimer = setInterval(renderCountdown, 200); // 高頻檢查，不累加誤差
+}
+
+function closeBanner(savePref) {
+  if (countdownTimer) {
+    clearInterval(countdownTimer);
+    countdownTimer = null;
   }
+  if (savePref) {
+    localStorage.setItem(STORAGE_KEY, isEnPage ? 'en' : 'zh');
+  }
+  banner.classList.add('is-hiding');   // 淡出期間保留 is-active，圓環不會跳回滿圈
+  setTimeout(function () {
+    banner.hidden = true;
+    banner.classList.remove('is-hiding', 'is-active');
+  }, 350);
+}
 
+if (shouldShow) {
+  if (document.visibilityState === 'visible') {
+    startCountdown();
+  } else {
+    // 背景分頁：等使用者真的看到頁面再開始倒數
+    document.addEventListener('visibilitychange', function onVis() {
+      if (document.visibilityState === 'visible') {
+        document.removeEventListener('visibilitychange', onVis);
+        startCountdown();
+      }
+    });
+  }
+}
   switchBtn.addEventListener('click', goTargetLang);
 
   if (dismissBtn) {
