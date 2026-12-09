@@ -80,3 +80,7 @@ tags = ["散文","about"]
 ### 2026-12-08
 
 成功登錄 [Pixel Area](/posts/pixel-area/)！
+
+### 2026-12-09
+
+建立[英文版](/posts/bilingual/)頁面，翻譯 [/about](/posts/about/)和 [/now](/now)。

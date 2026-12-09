@@ -4,7 +4,7 @@ draft = false
 title = 'Bilingual'
 tags = ["blog","about","網路"]
 +++
-登錄在 [Pixel Area](/posts/pixel-area/) 之後，我決定製作網站的英文版，把這個部落格也向英語世界推廣。
+登錄在 [Pixel Area](/posts/pixel-area/) 之後，我決定製作網站的英文版，把這個部落格也向英語世界推廣。這是本站[有史以來](/posts/blog-milestone/)最大的變革！
 
 雖然瀏覽器會內建自動翻譯功能，但人性本懶，也許多個按按鈕的摩擦成本，我就會損失一個潛在的讀者了！[^1]
 
