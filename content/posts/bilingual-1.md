@@ -1,8 +1,8 @@
 +++
-date = '2026-12-10T05:00:00+08:00'
+date = '2026-12-10T09:00:00+08:00'
 draft = false
 title = '英文版相關調整'
-tags = ["about","blog"]
+tags = ["about","blog","網路"]
 +++
 >請不要讓你的網站根據使用者裝置設定自動轉換語言——[侃侃而談](https://microblog.ttheng.com/stop-those-automatic-language-switches-in-websites/)，2026。
 
@@ -21,4 +21,3 @@ tags = ["about","blog"]
 我也和侃侃而談一樣，手機和筆電都設定成英文介面。我的手機的作業系統是 [GrapheneOS](https://grapheneos.org/)，雖然支援中文版，但我覺得英文字體比較耐看！而至於電腦，當初安裝 [Linux Mint](https://linuxmint.com/) 時，選英文才能夠順利安裝，後來我也懶得去尋找翻譯過的介面，反正看得懂就好。
 
 而他在文中所舉的模範網站，是 [Jaron](https://jaron.tw/) 那精美又豐富的個人主頁！好懷念以前每天看他更新的日子……
-
