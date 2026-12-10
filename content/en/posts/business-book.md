@@ -2,7 +2,7 @@
 date = '2026-12-10T09:00:00+08:00'  
 draft = false  
 title = 'Why Business Books Are Useless'  
-tags = ["Reading", "Thoughts", "Productivity"]  
+aiAssisted = true
 +++
 
 > What we call "business books" is a category invented by bookstores for works that lack depth, style, solid evidence, and decent writing. They're basically the rejects from every other section. — [_The Bed of Procrustes_](/posts/taleb)

@@ -5,7 +5,7 @@ title = '我是高麗菜'
 tags = ["blog","網路","散文"]
 +++
 {{< note >}}
-我其實是[大白菜]((/posts/cabbage/)啦！一直搞混……
+我其實是[大白菜](/posts/cabbage/)啦！一直搞混……
 {{< /note >}}
 
 在 [Hsun's Blog](https://hsun.bearblog.dev/i-am-broccoli/) 的首頁看到`🥦我是花椰菜，人見又人愛 ʕง•ᴥ•ʔง🥦`的跑馬燈，還以為我終於找到同好了！一點進去看才發現，是個叫做 [What Vegetable Are You?](https://sophie006liu.github.io/vegetal/) 的小遊戲啊。一直期待能叫出蘿蔔，想不到自己原來是顆高麗菜。但我是不會改名的，我愛蘿蔔！

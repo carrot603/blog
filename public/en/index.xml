@@ -1,4 +1,34 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Carrot Blog</title><link>http://localhost:1313/en/</link><description>Recent content on Carrot Blog</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml"/><item><title>Why Business Books Are Useless</title><link>http://localhost:1313/en/posts/business-book/</link><pubDate>Thu, 10 Dec 2026 09:00:00 +0800</pubDate><guid>http://localhost:1313/en/posts/business-book/</guid><description>&lt;blockquote>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Carrot Blog</title><link>http://localhost:1313/en/</link><description>Recent content on Carrot Blog</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 11 Dec 2026 07:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml"/><item><title>Time Management</title><link>http://localhost:1313/en/posts/time/</link><pubDate>Fri, 11 Dec 2026 07:00:00 +0800</pubDate><guid>http://localhost:1313/en/posts/time/</guid><description>&lt;blockquote>
+&lt;p>&amp;ldquo;Time is relative. It only becomes meaningful when we do something with it.&amp;rdquo; — Albert Einstein&lt;/p>&lt;/blockquote>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;strong>Estimate your time&lt;/strong>: Plan based on how long tasks actually take. Only fill about 60% of your day, leaving some room for flexibility and &lt;strong>downtime&lt;/strong>.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Set priorities&lt;/strong>: Focus on what&amp;rsquo;s truly &lt;strong>important&lt;/strong>, rather than simply getting more things done.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Separate your time&lt;/strong>: Clearly distinguish between &lt;strong>working time&lt;/strong> and **thinking time.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Work in blocks&lt;/strong>: Instead of assigning specific tasks to specific times, divide your work into blocks that you can start whenever you&amp;rsquo;re ready (time boxing).&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Automate&lt;/strong>: Turn tasks into &lt;strong>habits&lt;/strong> and standardize routines to reduce the mental effort needed to get things done.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Break things down&lt;/strong>: Keep each task under &lt;strong>20 minutes&lt;/strong> to avoid fatigue and stay motivated.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Batch similar tasks&lt;/strong>: Group tasks of the same kind together to reduce the mental cost of switching between them.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Keep detailed records&lt;/strong>: Regularly review how you spend your time and what you&amp;rsquo;ve accomplished. Get a realistic picture of what you&amp;rsquo;re capable of.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Take it easy&lt;/strong>: Having time to spare starts with a &lt;strong>peaceful mind&lt;/strong> ☺️&lt;/p>
+&lt;/li>
+&lt;/ul></description></item><item><title>Why Business Books Are Useless</title><link>http://localhost:1313/en/posts/business-book/</link><pubDate>Thu, 10 Dec 2026 09:00:00 +0800</pubDate><guid>http://localhost:1313/en/posts/business-book/</guid><description>&lt;blockquote>
 &lt;p>What we call &amp;ldquo;business books&amp;rdquo; is a category invented by bookstores for works that lack depth, style, solid evidence, and decent writing. They&amp;rsquo;re basically the rejects from every other section. — &lt;a href="http://localhost:1313/posts/taleb">&lt;em>The Bed of Procrustes&lt;/em>&lt;/a>&lt;/p>&lt;/blockquote>
 &lt;p>Last year, while preparing to retake my exams, I decided to make better use of my spare time and improve myself. I read all kinds of books about success, productivity, time management, positive thinking, and even religion and spirituality. Right after finishing each one, I felt amazing. I was convinced I was the greatest person in the world, and that I was going to be the next person to change it.&lt;/p>
 &lt;p>I&amp;rsquo;m a fairly fast reader, and I probably went through more than fifty books in the second half of 2025. But then, out of nowhere, I started feeling a little empty. The content was pretty much the same everywhere, full of vague theories. Aside from authors bragging about their own achievements, I couldn&amp;rsquo;t find much useful information.&lt;/p>
@@ -114,6 +144,712 @@ style="display: block; margin: 0 auto; width: 75%; max-width: 100%; height: auto
 &lt;p>I have an &lt;a href="http://localhost:1313/en/now/">/now&lt;/a> page, also submitted on &lt;a href="https://nownownow.com/">https://nownownow.com/&lt;/a> I may be the 39th Taiwanese🇹🇼&lt;/p>
 &lt;p>Feel free to subscribe me through RSS Feed: &lt;a href="https://carrot.tw/index.xml">https://carrot.tw/index.xml&lt;/a> （Click to copy）：&lt;/p>
 &lt;div class="highlight">&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-text" data-lang="text">&lt;span style="display:flex;">&lt;span>https://carrot.tw/en/index.xml
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>Hello World</title><link>http://localhost:1313/en/posts/hello/</link><pubDate>Tue, 08 Dec 2026 15:30:00 +0800</pubDate><guid>http://localhost:1313/en/posts/hello/</guid><description>&lt;p>Hello world!&lt;/p>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;hr>
+&lt;p>來玩玩終界龍！&lt;/p>
+&lt;div id="wc3d-dragon-en" data-lang="en" data-posts='[{&amp;#34;d&amp;#34;:&amp;#34;2026-12-11&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Time Management&amp;#34;,&amp;#34;ts&amp;#34;:1796943600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/time/&amp;#34;,&amp;#34;w&amp;#34;:177},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-10&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Why Business Books Are Useless&amp;#34;,&amp;#34;ts&amp;#34;:1796864400,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/business-book/&amp;#34;,&amp;#34;w&amp;#34;:704},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-09&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;On AI&amp;#34;,&amp;#34;ts&amp;#34;:1796763600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/ai/&amp;#34;,&amp;#34;w&amp;#34;:1268},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;About&amp;#34;,&amp;#34;ts&amp;#34;:1796734800,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/about/&amp;#34;,&amp;#34;w&amp;#34;:169},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Hello World&amp;#34;,&amp;#34;ts&amp;#34;:1796715000,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/hello/&amp;#34;,&amp;#34;w&amp;#34;:19},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;/now&amp;#34;,&amp;#34;ts&amp;#34;:1796680800,&amp;#34;u&amp;#34;:&amp;#34;/en/now/&amp;#34;,&amp;#34;w&amp;#34;:212}]' style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;margin:30px 0;">
+&lt;div class="wc3d-tabs" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">&lt;/div>
+&lt;div class="wc3d-stats" style="display:flex;gap:16px;flex-wrap:wrap;color:var(--secondary);margin-bottom:8px;">&lt;/div>
+&lt;div class="wc3d-canvas" style="position:relative;width:100%;height:clamp(320px,48vw,520px);touch-action:pan-y;cursor:grab;">
+&lt;div class="wc3d-tip" style="display:none;position:absolute;z-index:5;pointer-events:none;max-width:260px;padding:8px 10px;border-radius:6px;background:rgba(30,30,30,.92);color:#fff;font-size:12px;line-height:1.5;">&lt;/div>
+&lt;div class="wc3d-msg" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--secondary);">Loading 3D chart…&lt;/div>
+&lt;/div>
+&lt;div class="wc3d-legend" style="display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;color:var(--secondary);font-size:11px;align-items:center;justify-content:flex-end;">&lt;/div>
+&lt;div style="color:var(--secondary);font-size:11px;margin-top:6px;text-align:right;">
+Drag to rotate · Scroll to zoom · Click bar to read · Click End Crystals / Dragon to attack
+&lt;/div>
+&lt;/div>
+&lt;script>
+(function () {
+var root = document.getElementById('wc3d-dragon-en');
+var isEn = root.getAttribute('data-lang') === 'en';
+var T = isEn ? {
+parseErr: 'Failed to load data: render this partial via Hugo.',
+libErr: 'Failed to load 3D library',
+wd: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+wdAxis: ['Mon', 'Wed', 'Fri'],
+months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+totalWords: 'Total Words',
+activeDays: 'Active Days',
+daysUnit: ' days',
+peakDay: 'Peak Day',
+wordsUnit: ' words',
+leg1: '1st, 3rd, 5th… post of day',
+leg2: '2nd, 4th, 6th… post of day',
+legSched: 'Scheduled (translucent)',
+legToday: 'Today',
+legCrystal: 'End Crystal (Top 10 bars)',
+recent: 'Last 6 Months',
+yearSuffix: '',
+dragonName: 'Ender Dragon',
+dragonBtn: '🐉 Ender Dragon',
+respawnBtn: '🥚 Respawn Dragon',
+fsEnter: '⛶ Fullscreen',
+fsExit: '✕ Exit Fullscreen',
+todayTag: ' [Today]',
+schedTag: ' [Scheduled]',
+noPosts: 'No posts',
+daySummary: function (n, w) { return n + ' post(s), ' + w + ' words'; },
+postItem: function (t, w) { return t + ' · ' + w + ' words'; }
+} : {
+parseErr: '資料讀取失敗：此檔案需由 Hugo 處理（請以 partial 引入並用 hugo server 檢視）',
+libErr: '3D 函式庫載入失敗',
+wd: ['日', '一', '二', '三', '四', '五', '六'],
+wdAxis: ['一', '三', '五'],
+months: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
+totalWords: '總字數',
+activeDays: '輸出天數',
+daysUnit: ' 天',
+peakDay: '單日最高',
+wordsUnit: ' 字',
+leg1: '當日第 1、3、5… 篇',
+leg2: '當日第 2、4、6… 篇',
+legSched: '預寫排程（半透明）',
+legToday: '今天',
+legCrystal: '終界水晶（最高的前十根）',
+recent: '近半年',
+yearSuffix: ' 年',
+dragonName: '終界龍',
+dragonBtn: '🐉 終界龍',
+respawnBtn: '🥚 重生終界龍',
+fsEnter: '⛶ 全螢幕',
+fsExit: '✕ 離開全螢幕',
+todayTag: ' [今天]',
+schedTag: ' [預寫排程]',
+noPosts: '無文章',
+daySummary: function (n, w) { return '共 ' + n + ' 篇，' + w + ' 字'; },
+postItem: function (t, w) { return t + ' · ' + w + ' 字'; }
+};
+var posts;
+try { posts = JSON.parse(root.getAttribute('data-posts')); }
+catch (e) { root.querySelector('.wc3d-msg').textContent = T.parseErr; return; }
+posts = posts.filter(function (p) { return p.d >= '1971-01-01'; });
+var wrap = root.querySelector('.wc3d-canvas');
+var tip = root.querySelector('.wc3d-tip');
+var msg = root.querySelector('.wc3d-msg');
+function loadScript(src) {
+return new Promise(function (ok, fail) {
+var s = document.createElement('script');
+s.src = src; s.onload = ok; s.onerror = fail;
+document.head.appendChild(s);
+});
+}
+function ensureThree() {
+if (window.THREE &amp;&amp; THREE.OrbitControls) return Promise.resolve();
+return loadScript('https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js')
+.then(function () { return loadScript('https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js'); });
+}
+ensureThree().then(init).catch(function () { msg.textContent = T.libErr; });
+function init() {
+msg.style.display = 'none';
+var COLOR_A = '#216e39', COLOR_B = '#2f81f7';
+var colorOf = function (idx) { return idx % 2 === 0 ? COLOR_A : COLOR_B; };
+var PITCH = 1.2, MAXH = 9, ROWS = 7;
+var pad = function (n) { return String(n).padStart(2, '0'); };
+var fmt = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
+var today = new Date(); today.setHours(0, 0, 0, 0);
+var todayStr = fmt(today);
+var addDays = function (n) { return new Date(today.getFullYear(), today.getMonth(), today.getDate() + n); };
+var byDate = {}, yearSet = {};
+yearSet[today.getFullYear()] = true;
+posts.forEach(function (p) { (byDate[p.d] = byDate[p.d] || []).push(p); yearSet[p.d.slice(0, 4)] = true; });
+Object.keys(byDate).forEach(function (k) { byDate[k].sort(function (a, b) { return a.ts - b.ts; }); });
+var years = Object.keys(yearSet).map(Number).sort(function (a, b) { return b - a; });
+var renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+wrap.insertBefore(renderer.domElement, wrap.firstChild);
+renderer.domElement.style.display = 'block';
+var scene = new THREE.Scene();
+var camera = new THREE.PerspectiveCamera(40, 1, 0.1, 400);
+scene.add(new THREE.AmbientLight(0xffffff, 0.75));
+var sun = new THREE.DirectionalLight(0xffffff, 0.8);
+sun.position.set(12, 22, 14); scene.add(sun);
+var controls = new THREE.OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; controls.enablePan = false;
+controls.minDistance = 12; controls.maxDistance = 200;
+controls.minPolarAngle = 0.15; controls.maxPolarAngle = Math.PI / 2.05;
+function resize() {
+var w = wrap.clientWidth, h = wrap.clientHeight;
+renderer.setSize(w, h);
+camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+resize();
+if (window.ResizeObserver) new ResizeObserver(resize).observe(wrap); else window.addEventListener('resize', resize);
+function isDark() {
+var m = getComputedStyle(document.body).backgroundColor.match(/\d+/g);
+return m ? (0.299 * m[0] + 0.587 * m[1] + 0.114 * m[2]) &lt; 128 : false;
+}
+var tileMat = new THREE.MeshLambertMaterial({ color: 0xebedf0 });
+var todayMat = new THREE.MeshLambertMaterial({ color: 0xff8a3d });
+function applyTheme() { tileMat.color.set(isDark() ? 0x2d333b : 0xebedf0); }
+applyTheme();
+new MutationObserver(applyTheme).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+var group = new THREE.Group(); scene.add(group);
+var pickables = [], dayBars = {};
+function label(text, w, h) {
+var c = document.createElement('canvas'); c.width = 128; c.height = 64;
+var g = c.getContext('2d'); g.fillStyle = '#8b8f94'; g.font = 'bold 34px sans-serif';
+g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, 64, 32);
+var s = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false }));
+s.scale.set(w || 2.4, h || 1.2, 1); return s;
+}
+function clearGroup() {
+group.children.slice().forEach(function (o) {
+group.remove(o);
+if (o.geometry) o.geometry.dispose();
+if (o.material &amp;&amp; o.material !== tileMat &amp;&amp; o.material !== todayMat) { if (o.material.map) o.material.map.dispose(); o.material.dispose(); }
+});
+pickables = []; dayBars = {};
+}
+var hmInfo = null, dragonRoot = null, dragonRefresh = function () {}, animateDragon = function () {};
+var placeCrystals = function () {};
+var specialHit = function () { return null; };
+var specialClick = function () { return false; };
+var dragonDead = false, dragonToggle = function () {}, dragonRespawn = function () {};
+var currentKey = null;
+function build(key) {
+currentKey = key;
+clearGroup(); tip.style.display = 'none'; hovered = null;
+var start, cols, inRange;
+if (key === 'recent') {
+var wdRaw = addDays(-147).getDay();
+start = addDays(-147 - (wdRaw === 0 ? 6 : wdRaw - 1)); cols = 27;
+inRange = function () { return true; };
+} else {
+var y = Number(key), jan1 = new Date(y, 0, 1), dow = jan1.getDay();
+start = new Date(y, 0, 1 - (dow === 0 ? 6 : dow - 1));
+var span = Math.round((new Date(y, 11, 31) - start) / 864e5) + 1;
+cols = Math.ceil(span / 7);
+inRange = function (d) { return d.getFullYear() === y; };
+}
+var days = [], maxTotal = 0, sum = 0, active = 0, best = null;
+for (var i = 0; i &lt; cols * ROWS; i++) {
+var date = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
+if (!inRange(date)) { days.push(null); continue; }
+var ds = fmt(date), items = byDate[ds] || [];
+var total = items.reduce(function (s, p) { return s + (p.w || 0); }, 0);
+var d = { date: date, ds: ds, col: Math.floor(i / ROWS), row: i % ROWS, items: items, total: total, future: ds > todayStr, today: ds === todayStr };
+days.push(d);
+if (!d.future) { sum += total; if (total > 0) active++; if (!best || total > best.total) best = d; }
+if (total > maxTotal) maxTotal = total;
+}
+var scale = maxTotal > 0 ? MAXH / maxTotal : 1;
+var stats = root.querySelector('.wc3d-stats'); stats.innerHTML = '';
+[[T.totalWords, sum.toLocaleString()], [T.activeDays, active + T.daysUnit],
+[T.peakDay, best &amp;&amp; best.total ? best.total.toLocaleString() + T.wordsUnit + ' (' + best.ds + ')' : '—']]
+.forEach(function (x) { var s = document.createElement('span'); s.textContent = x[0] + (isEn ? ': ' : '：') + x[1]; stats.appendChild(s); });
+var offX = -(cols - 1) * PITCH / 2, offZ = -(ROWS - 1) * PITCH / 2;
+hmInfo = { cols: cols, offX: offX, offZ: offZ, halfW: (cols - 1) * PITCH / 2, halfD: (ROWS - 1) * PITCH / 2, h: new Float32Array(cols * ROWS).fill(0.1) };
+var stacks = [];
+days.forEach(function (d) {
+if (!d) return;
+var x = offX + d.col * PITCH, z = offZ + d.row * PITCH;
+var tile = new THREE.Mesh(new THREE.BoxGeometry(1, 0.1, 1), d.today ? todayMat : tileMat);
+tile.position.set(x, 0.05, z); tile.userData = { day: d };
+group.add(tile); pickables.push(tile);
+var y0 = 0.1; dayBars[d.ds] = [];
+d.items.forEach(function (p, idx) {
+var h = Math.max((p.w || 0) * scale, 0.06);
+var mat = new THREE.MeshLambertMaterial({ color: colorOf(idx), transparent: d.future, opacity: d.future ? 0.55 : 1 });
+var bar = new THREE.Mesh(new THREE.BoxGeometry(0.86, h, 0.86), mat);
+bar.position.set(x, y0 + h / 2, z);
+bar.userData = { day: d, post: p, idx: idx };
+group.add(bar); pickables.push(bar); dayBars[d.ds].push(bar);
+y0 += h;
+});
+hmInfo.h[d.col * ROWS + d.row] = y0;
+if (d.items.length) stacks.push({ d: d, top: y0 });
+});
+placeCrystals(stacks);
+var prevMonth = -1;
+for (var c = 0; c &lt; cols; c++) {
+var first = null;
+for (var r = 0; r &lt; ROWS; r++) { if (days[c * ROWS + r]) { first = days[c * ROWS + r]; break; } }
+if (!first) continue;
+var m = first.date.getMonth();
+if (m !== prevMonth) { var s = label(T.months[m]); s.position.set(offX + c * PITCH, 0.1, -offZ + 1.3); group.add(s); prevMonth = m; }
+}
+T.wdAxis.forEach(function (t, k) { var s = label(t, 1.2, 0.6); s.position.set(offX - 1.5, 0.1, offZ + k * 2 * PITCH); group.add(s); });
+var legend = root.querySelector('.wc3d-legend'); legend.innerHTML = '';
+var sw = function (color, text, extra) {
+var dv = document.createElement('div'), ic = document.createElement('span');
+ic.style.cssText = 'display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:middle;margin-right:4px;background:' + color + ';' + (extra || '');
+dv.appendChild(ic); dv.appendChild(document.createTextNode(text)); legend.appendChild(dv);
+};
+sw(COLOR_A, T.leg1); sw(COLOR_B, T.leg2);
+sw('#888', T.legSched, 'opacity:.55'); sw('#ff8a3d', T.legToday); sw('#c27bff', T.legCrystal);
+fitCamera();
+dragonRefresh();
+renderTabs();
+}
+function renderTabs() {
+var box = root.querySelector('.wc3d-tabs'); box.innerHTML = '';
+[['recent', T.recent]].concat(years.map(function (y) { return [String(y), y + T.yearSuffix]; })).forEach(function (t) {
+var b = document.createElement('button'); b.type = 'button'; b.textContent = t[1];
+var on = t[0] === currentKey;
+b.style.cssText = 'cursor:pointer;padding:3px 12px;border-radius:14px;font-size:12px;border:1px solid ' + (on ? COLOR_A : '#8b8f94') +
+';background:' + (on ? COLOR_A : 'transparent') + ';color:' + (on ? '#fff' : 'inherit');
+b.addEventListener('click', function () { if (t[0] !== currentKey) build(t[0]); });
+box.appendChild(b);
+});
+var dg = document.createElement('button'); dg.type = 'button';
+dg.textContent = dragonDead ? T.respawnBtn : T.dragonBtn;
+dg.style.cssText = 'cursor:pointer;padding:3px 12px;border-radius:14px;font-size:12px;border:1px solid #8b8f94;background:transparent;color:inherit;margin-left:auto;opacity:' + ((dragonDead || dragonRoot.visible) ? 1 : 0.5);
+dg.addEventListener('click', function () {
+if (dragonDead) { dragonRespawn(); return; }
+dragonToggle(); dg.style.opacity = dragonRoot.visible ? 1 : 0.5;
+});
+box.appendChild(dg);
+var fb = document.createElement('button'); fb.type = 'button';
+fb.textContent = fsOn ? T.fsExit : T.fsEnter;
+fb.style.cssText = 'cursor:pointer;padding:3px 12px;border-radius:14px;font-size:12px;border:1px solid #8b8f94;background:transparent;color:inherit;';
+fb.addEventListener('click', fsToggle);
+box.appendChild(fb);
+}
+function fitCamera() {
+var dist = 36 * (hmInfo.cols / 27) * Math.max(1, 1.8 / camera.aspect);
+camera.position.set(0, dist * 0.55, dist * 0.8);
+controls.target.set(0, 0, 0); controls.update();
+}
+var fsOn = false, fsNative = false, rootCss = root.style.cssText, wrapCss = wrap.style.cssText;
+var fsReq = root.requestFullscreen || root.webkitRequestFullscreen;
+function fsBg() {
+var els = [document.body, document.documentElement];
+for (var k = 0; k &lt; els.length; k++) {
+var c = getComputedStyle(els[k]).backgroundColor;
+if (c &amp;&amp; c !== 'transparent' &amp;&amp; !/^rgba.*,\s*0\)$/.test(c)) return c;
+}
+return '#fff';
+}
+function fsApply(on) {
+fsOn = on;
+if (on) {
+root.style.cssText = rootCss + ';margin:0;padding:12px;box-sizing:border-box;width:100%;height:100%;display:flex;flex-direction:column;background:' + fsBg() + ';' +
+(fsNative ? '' : 'position:fixed;inset:0;z-index:99999;');
+wrap.style.cssText = wrapCss + ';flex:1;min-height:0;height:auto;overflow:hidden;touch-action:none;';
+} else {
+root.style.cssText = rootCss; wrap.style.cssText = wrapCss;
+}
+document.documentElement.style.overflow = (on &amp;&amp; !fsNative) ? 'hidden' : '';
+tip.style.display = 'none';
+requestAnimationFrame(function () { requestAnimationFrame(function () { resize(); fitCamera(); renderTabs(); }); });
+}
+function fsToggle() {
+if (fsOn) {
+if (fsNative) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); }
+else fsApply(false);
+return;
+}
+if (!fsReq) { fsNative = false; fsApply(true); return; }
+fsNative = true;
+try {
+var pr = fsReq.call(root);
+if (pr &amp;&amp; pr.catch) pr.catch(function () { fsNative = false; fsApply(true); });
+} catch (e) { fsNative = false; fsApply(true); }
+}
+function fsChange() {
+var el = document.fullscreenElement || document.webkitFullscreenElement;
+if (el === root) fsApply(true);
+else if (fsOn &amp;&amp; fsNative) { fsNative = false; fsApply(false); }
+}
+document.addEventListener('fullscreenchange', fsChange);
+document.addEventListener('webkitfullscreenchange', fsChange);
+document.addEventListener('keydown', function (e) { if (fsOn &amp;&amp; !fsNative &amp;&amp; e.key === 'Escape') fsApply(false); });
+new MutationObserver(function () { if (fsOn) root.style.background = fsBg(); }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+var ray = new THREE.Raycaster(), ptr = new THREE.Vector2(), hovered = null, downXY = null;
+function pick(ev) {
+var r = renderer.domElement.getBoundingClientRect();
+ptr.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
+ray.setFromCamera(ptr, camera);
+var hit = ray.intersectObjects(pickables, false)[0];
+return hit ? hit.object : null;
+}
+function setGlow(ds, on) { (dayBars[ds] || []).forEach(function (b) { b.material.emissive.setHex(on ? 0x333333 : 0x000000); }); }
+function showTip(obj, ev) {
+var d = obj.userData.day;
+tip.innerHTML = '';
+var h = document.createElement('div'); h.style.fontWeight = 'bold';
+var dayLabel = isEn ? d.ds + ' (' + T.wd[d.date.getDay()] + ')' : d.ds + '（週' + T.wd[d.date.getDay()] + '）';
+h.textContent = dayLabel + (d.today ? T.todayTag : '') + (d.future ? T.schedTag : '');
+tip.appendChild(h);
+var t = document.createElement('div');
+t.textContent = d.items.length ? T.daySummary(d.items.length, d.total.toLocaleString()) : T.noPosts;
+tip.appendChild(t);
+d.items.forEach(function (p, i) {
+var l = document.createElement('div'), dot = document.createElement('span');
+dot.style.cssText = 'display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;background:' + colorOf(i);
+l.appendChild(dot); l.appendChild(document.createTextNode(T.postItem(p.t, (p.w || 0).toLocaleString())));
+tip.appendChild(l);
+});
+tip.style.display = 'block';
+var r = wrap.getBoundingClientRect();
+var x = ev.clientX - r.left + 14, y = ev.clientY - r.top + 14;
+if (x + tip.offsetWidth > r.width) x = ev.clientX - r.left - tip.offsetWidth - 14;
+if (y + tip.offsetHeight > r.height) y = ev.clientY - r.top - tip.offsetHeight - 14;
+tip.style.left = Math.max(0, x) + 'px'; tip.style.top = Math.max(0, y) + 'px';
+}
+renderer.domElement.addEventListener('pointermove', function (ev) {
+if (ev.buttons) { tip.style.display = 'none'; return; }
+if (specialHit(ev)) {
+if (hovered) setGlow(hovered, false);
+hovered = null; tip.style.display = 'none'; renderer.domElement.style.cursor = 'crosshair'; return;
+}
+var o = pick(ev), ds = o ? o.userData.day.ds : null;
+if (ds !== hovered) { if (hovered) setGlow(hovered, false); if (ds) setGlow(ds, true); hovered = ds; }
+if (o) { showTip(o, ev); renderer.domElement.style.cursor = o.userData.post ? 'pointer' : 'grab'; }
+else { tip.style.display = 'none'; renderer.domElement.style.cursor = 'grab'; }
+});
+renderer.domElement.addEventListener('pointerleave', function () {
+tip.style.display = 'none'; if (hovered) setGlow(hovered, false); hovered = null;
+});
+renderer.domElement.addEventListener('pointerdown', function (ev) { downXY = [ev.clientX, ev.clientY]; });
+renderer.domElement.addEventListener('pointerup', function (ev) {
+if (!downXY || Math.hypot(ev.clientX - downXY[0], ev.clientY - downXY[1]) > 5) return;
+if (specialClick(ev)) return;
+var o = pick(ev);
+if (o &amp;&amp; o.userData.post &amp;&amp; o.userData.post.u) window.location.href = o.userData.post.u;
+});
+var DRAGON = {
+scale: 1,
+speed: 4.5,
+clearance: 2.0,
+crystals: 10,
+range: 16,
+hp: 200,
+healEvery: 0.5,
+healAmount: 1,
+hit: 10,
+blast: 10
+};
+dragonRoot = new THREE.Group();
+dragonRoot.visible = !(window.matchMedia &amp;&amp; matchMedia('(prefers-reduced-motion: reduce)').matches);
+scene.add(dragonRoot);
+var dm = {
+body: new THREE.MeshLambertMaterial({ color: 0x1b1b1f }),
+belly: new THREE.MeshLambertMaterial({ color: 0x2c2c33 }),
+spike: new THREE.MeshLambertMaterial({ color: 0x3b3b44 }),
+wing: new THREE.MeshLambertMaterial({ color: 0x2b2036 }),
+eye: new THREE.MeshBasicMaterial({ color: 0xe08bff }),
+mouth: new THREE.MeshBasicMaterial({ color: 0xb04fd8 })
+};
+function dragonTheme() {
+var dk = isDark();
+dm.body.color.setHex(dk ? 0x3a3a45 : 0x1b1b1f); dm.belly.color.setHex(dk ? 0x4c4c58 : 0x2c2c33);
+dm.spike.color.setHex(dk ? 0x6d6d7c : 0x3b3b44); dm.wing.color.setHex(dk ? 0x54406b : 0x2b2036);
+}
+dragonTheme();
+new MutationObserver(dragonTheme).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+function cube(parent, mat, w, h, d, x, y, z) {
+var m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
+m.position.set(x, y, z); parent.add(m); return m;
+}
+var parts = [];
+function piece(d, bank) {
+var g = new THREE.Group(); g.rotation.order = 'YZX';
+dragonRoot.add(g); parts.push({ g: g, d: d, bank: bank }); return g;
+}
+var i, s;
+var head = piece(0, 0.5);
+cube(head, dm.body, 0.85, 0.62, 0.8, 0, 0, 0);
+cube(head, dm.body, 0.6, 0.3, 0.5, 0.72, -0.1, 0);
+cube(head, dm.body, 0.14, 0.32, 0.12, -0.28, 0.42, 0.28); cube(head, dm.body, 0.14, 0.32, 0.12, -0.28, 0.42, -0.28);
+cube(head, dm.eye, 0.1, 0.1, 0.08, 0.3, 0.12, 0.41); cube(head, dm.eye, 0.1, 0.1, 0.08, 0.3, 0.12, -0.41);
+var jaw = new THREE.Group(); jaw.position.set(0.05, -0.3, 0); head.add(jaw);
+cube(jaw, dm.body, 0.8, 0.14, 0.46, 0.4, -0.02, 0); cube(jaw, dm.mouth, 0.5, 0.04, 0.3, 0.4, 0.06, 0);
+for (i = 0; i &lt; 4; i++) {
+s = 0.46 + i * 0.04; var neck = piece(0.55 * (i + 1), 0);
+cube(neck, dm.body, s, s, s, 0, 0, 0); cube(neck, dm.spike, 0.13, 0.24, 0.12, 0, s / 2 + 0.1, 0);
+}
+var body = piece(4.1, 1);
+cube(body, dm.body, 3.2, 1.2, 1.2, 0, 0, 0); cube(body, dm.belly, 3.0, 0.25, 0.9, 0, -0.55, 0);
+for (i = -1; i &lt;= 1; i++) cube(body, dm.spike, 0.16, 0.3, 0.14, i * 1.1, 0.72, 0);
+[1.0, -1.0].forEach(function (fx) { [-1, 1].forEach(function (sz) { cube(body, dm.body, 0.28, 0.55, 0.28, fx, -0.88, sz * 0.45); }); });
+var wings = [];
+[1, -1].forEach(function (side) {
+var w = new THREE.Group(); w.position.set(0.9, 0.55, side * 0.55); body.add(w);
+cube(w, dm.spike, 0.24, 0.2, 2.6, 0, 0, side * 1.3);
+cube(w, dm.wing, 1.9, 0.04, 2.3, -1.0, -0.02, side * 1.25);
+cube(w, dm.spike, 0.1, 0.1, 2.5, -0.7, 0.02, side * 1.3).rotation.y = side * 0.32;
+cube(w, dm.spike, 0.1, 0.1, 2.3, -1.3, 0.02, side * 1.25).rotation.y = side * 0.55;
+wings.push(w);
+});
+for (i = 0; i &lt; 8; i++) {
+s = 0.52 - i * 0.04; var tail = piece(6.0 + i * 0.5, 0);
+cube(tail, dm.body, s, s, s, 0, 0, 0); cube(tail, dm.spike, 0.12, 0.2, 0.1, 0, s / 2 + 0.08, 0);
+}
+var dragonMeshes = [];
+parts.forEach(function (pt) {
+pt.g.traverse(function (o) { if (o.isMesh) { o.userData.hitMul = pt.g === head ? 1 : 0.25; dragonMeshes.push(o); } });
+});
+var P = null;
+function terrain(x, z) {
+var ci = Math.round((x - hmInfo.offX) / PITCH), ri = Math.round((z - hmInfo.offZ) / PITCH), m = 0.1, c, r;
+for (c = ci - 3; c &lt;= ci + 3; c++) for (r = ri - 3; r &lt;= ri + 3; r++) {
+if (c &lt; 0 || c >= hmInfo.cols || r &lt; 0 || r >= ROWS) continue;
+m = Math.max(m, hmInfo.h[c * ROWS + r]);
+}
+return m;
+}
+dragonRefresh = function () {
+if (!hmInfo) return;
+var N = 240, A = Math.max(hmInfo.halfW * 0.92, 8), B = hmInfo.halfD + 2, xs = [], zs = [], ms = [], ys = [], k, j, m, sum;
+for (k = 0; k &lt; N; k++) {
+var th = k / N * Math.PI * 2;
+xs.push(A * Math.cos(th)); zs.push(B * Math.sin(2 * th)); ms.push(terrain(xs[k], zs[k]));
+}
+for (k = 0; k &lt; N; k++) { m = 0; for (j = -8; j &lt;= 8; j++) m = Math.max(m, ms[(k + j + N) % N]); ys.push(m + DRAGON.clearance); }
+for (var pass = 0; pass &lt; 2; pass++) {
+var sm = [];
+for (k = 0; k &lt; N; k++) { sum = 0; for (j = -3; j &lt;= 3; j++) sum += ys[(k + j + N) % N]; sm.push(sum / 7); }
+ys = sm;
+}
+var cum = [0];
+for (k = 1; k &lt; N; k++) cum.push(cum[k - 1] + Math.hypot(xs[k] - xs[k - 1], ys[k] - ys[k - 1], zs[k] - zs[k - 1]));
+P = { n: N, x: xs, y: ys, z: zs, cum: cum, len: cum[N - 1] + Math.hypot(xs[0] - xs[N - 1], ys[0] - ys[N - 1], zs[0] - zs[N - 1]) };
+};
+function at(s, o) {
+var L = P.len, lo = 0, hi = P.n - 1, mid;
+s = ((s % L) + L) % L;
+while (lo &lt; hi) { mid = (lo + hi + 1) >> 1; if (P.cum[mid] &lt;= s) lo = mid; else hi = mid - 1; }
+var b = (lo + 1) % P.n, seg = (b === 0 ? L : P.cum[b]) - P.cum[lo], f = seg > 0 ? (s - P.cum[lo]) / seg : 0;
+o.x = P.x[lo] + (P.x[b] - P.x[lo]) * f; o.y = P.y[lo] + (P.y[b] - P.y[lo]) * f; o.z = P.z[lo] + (P.z[b] - P.z[lo]) * f;
+}
+var pa = {}, pb = {}, pc = {};
+var wrapPi = function (a) { return a - Math.PI * 2 * Math.round(a / (Math.PI * 2)); };
+function fly(t) {
+var S = DRAGON.scale, sHead = t * DRAGON.speed, flap = Math.sin(t * 4.5) * 0.45 + 0.45;
+parts.forEach(function (pt) {
+var s0 = sHead - pt.d * S, tx, ty, tz, yaw, bank = 0;
+at(s0, pa); at(s0 + 0.9, pb); at(s0 - 0.9, pc);
+tx = pb.x - pc.x; ty = pb.y - pc.y; tz = pb.z - pc.z; yaw = Math.atan2(-tz, tx);
+if (pt.bank) {
+at(s0 + 3.5, pb); at(s0 + 1.7, pc);
+bank = -Math.max(-0.4, Math.min(0.4, wrapPi(Math.atan2(-(pb.z - pc.z), pb.x - pc.x) - yaw) * 2.2)) * pt.bank;
+}
+pt.g.position.set(pa.x, pa.y + Math.sin(t * 1.8 - pt.d * 0.5) * 0.1 * S, pa.z);
+pt.g.rotation.y = yaw; pt.g.rotation.z = Math.atan2(ty, Math.hypot(tx, tz)); pt.g.rotation.x = bank;
+pt.g.scale.set(S, S, S);
+});
+wings[0].rotation.x = -flap; wings[1].rotation.x = flap;
+jaw.rotation.z = -Math.max(0, Math.sin(t * 0.9)) * 0.45;
+}
+var geoBox = new THREE.BoxGeometry(1, 1, 1), geoEdge = new THREE.EdgesGeometry(geoBox), geoSph = new THREE.SphereGeometry(1, 12, 8);
+var fxRoot = new THREE.Group(); dragonRoot.add(fxRoot);
+var fx = [];
+function addFx(o, vx, vy, vz, life, grav, grow) {
+fxRoot.add(o);
+fx.push({ o: o, v: new THREE.Vector3(vx, vy, vz), life: life, max: life, g: grav, grow: grow || 0, op: o.material.opacity });
+}
+function stepFx(dt) {
+for (var k = fx.length - 1; k >= 0; k--) {
+var f = fx[k]; f.life -= dt;
+if (f.life &lt;= 0) { fxRoot.remove(f.o); if (f.o.material.map) f.o.material.map.dispose(); f.o.material.dispose(); fx.splice(k, 1); continue; }
+f.v.y -= f.g * dt; f.o.position.addScaledVector(f.v, dt);
+if (f.grow) f.o.scale.multiplyScalar(1 + f.grow * dt);
+f.o.material.opacity = f.op * f.life / f.max;
+}
+}
+function explode(x, y, z, n, size) {
+var fl = new THREE.Mesh(geoSph, new THREE.MeshBasicMaterial({ color: 0xffe9ff, transparent: true, opacity: 0.85, depthWrite: false }));
+fl.position.set(x, y, z); fl.scale.setScalar(size * 0.4); addFx(fl, 0, 0, 0, 0.4, 0, 4);
+for (var k = 0; k &lt; n; k++) {
+var col = [0xffffff, 0xcfcfd6, 0x8e8e99, 0xd9a5ff, 0xffa24d][(Math.random() * 5) | 0];
+var p = new THREE.Mesh(geoBox, new THREE.MeshBasicMaterial({ color: col, transparent: true }));
+p.scale.setScalar(size * (0.18 + Math.random() * 0.22)); p.position.set(x, y, z);
+var a = Math.random() * 6.283, u = Math.random() * 2 - 1, r = Math.sqrt(1 - u * u), sp = (2 + Math.random() * 4) * size;
+addFx(p, r * Math.cos(a) * sp, u * sp + 1.5, r * Math.sin(a) * sp, 0.7 + Math.random() * 0.5, 9, -0.8);
+}
+}
+function popup(text, pos, color) {
+var c = document.createElement('canvas'); c.width = 128; c.height = 64;
+var g = c.getContext('2d'); g.font = 'bold 40px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+g.lineWidth = 6; g.strokeStyle = '#000'; g.strokeText(text, 64, 32); g.fillStyle = color; g.fillText(text, 64, 32);
+var sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthTest: false }));
+sp.scale.set(2.4, 1.2, 1); sp.position.copy(pos); sp.position.y += 1.2; sp.renderOrder = 10;
+addFx(sp, 0, 2.2, 0, 1.1, 0, 0);
+}
+function xpOrb(pos) {
+var m = new THREE.Mesh(geoBox, new THREE.MeshBasicMaterial({ color: 0xb6ff3c, transparent: true }));
+m.scale.setScalar(0.18); m.position.copy(pos);
+addFx(m, (Math.random() - 0.5) * 5, 2 + Math.random() * 4, (Math.random() - 0.5) * 5, 2.5, 6, 0);
+}
+var CH = 1.4;
+var TILT = new THREE.Vector3(Math.SQRT1_2, 0, Math.SQRT1_2);
+var cMat = {
+base: new THREE.MeshLambertMaterial({ color: 0x4a4a52 }),
+glass: new THREE.MeshBasicMaterial({ color: 0xe9c6ff, transparent: true, opacity: 0.32, depthWrite: false }),
+mid: new THREE.MeshBasicMaterial({ color: 0xc27bff, transparent: true, opacity: 0.5, depthWrite: false }),
+core: new THREE.MeshBasicMaterial({ color: 0xffd1ff }),
+edge: new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.55 })
+};
+var crystalRoot = new THREE.Group(); dragonRoot.add(crystalRoot);
+var crystals = [], crystalHits = [], healing = null, lastStacks = [];
+function makeCrystal(x, top, z) {
+var g = new THREE.Group(); g.position.set(x, 0, z); crystalRoot.add(g);
+var base = new THREE.Mesh(geoBox, cMat.base); base.scale.set(0.9, 0.2, 0.9); base.position.y = top + 0.1; g.add(base);
+var spin = new THREE.Group(); spin.position.y = top + 0.85; g.add(spin);
+var outer = new THREE.Mesh(geoBox, cMat.glass); outer.scale.setScalar(0.8); spin.add(outer);
+var mid = new THREE.Mesh(geoBox, cMat.mid); mid.scale.setScalar(0.62); mid.setRotationFromAxisAngle(TILT, Math.PI / 3); spin.add(mid);
+var core = new THREE.Mesh(geoBox, cMat.core); core.scale.setScalar(0.44); core.setRotationFromAxisAngle(TILT, Math.PI * 2 / 3); spin.add(core);
+outer.add(new THREE.LineSegments(geoEdge, cMat.edge)); mid.add(new THREE.LineSegments(geoEdge, cMat.edge));
+var c = { g: g, spin: spin, hit: outer, x: x, z: z, top: top, ph: Math.random() * 6.283, alive: true };
+outer.userData.crystal = c;
+crystalHits.push(outer); crystals.push(c);
+}
+var eggMesh = new THREE.Mesh(new THREE.SphereGeometry(0.5, 16, 12), new THREE.MeshLambertMaterial({ color: 0x15101f, emissive: 0x2a0d44 }));
+eggMesh.scale.set(1, 1.35, 1);
+var eggBeam = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 40, 10, 1, true),
+new THREE.MeshBasicMaterial({ color: 0xb04fd8, transparent: true, opacity: 0.22, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }));
+function placeEgg() {
+var col = Math.round((hmInfo.cols - 1) / 2), top = hmInfo.h[col * ROWS + 3], x = hmInfo.offX + col * PITCH;
+eggMesh.position.set(x, top + 0.7, 0); eggBeam.position.set(x, top + 20, 0);
+crystalRoot.add(eggMesh); crystalRoot.add(eggBeam);
+}
+placeCrystals = function (stacks) {
+lastStacks = stacks;
+while (crystalRoot.children.length) crystalRoot.remove(crystalRoot.children[0]);
+crystals = []; crystalHits = []; healing = null;
+stacks.slice().sort(function (a, b) { return b.top - a.top; }).slice(0, DRAGON.crystals).forEach(function (st) {
+makeCrystal(hmInfo.offX + st.d.col * PITCH, st.top, hmInfo.offZ + st.d.row * PITCH);
+hmInfo.h[st.d.col * ROWS + st.d.row] = st.top + CH;
+});
+if (dragonDead) placeEgg();
+};
+var beam = new THREE.Group(); beam.visible = false; dragonRoot.add(beam);
+beam.add(new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 1, 6, 1, true), new THREE.MeshBasicMaterial({ color: 0xff8cff })));
+beam.add(new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 1, 8, 1, true),
+new THREE.MeshBasicMaterial({ color: 0xb04fd8, transparent: true, opacity: 0.3, blending: THREE.AdditiveBlending, depthWrite: false })));
+var UP = new THREE.Vector3(0, 1, 0), bv = new THREE.Vector3();
+var rayRoot = new THREE.Group(); rayRoot.visible = false; dragonRoot.add(rayRoot);
+var rayMat = new THREE.MeshBasicMaterial({ color: 0xe6b3ff, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false });
+var rays = [];
+for (i = 0; i &lt; 28; i++) {
+var pv = new THREE.Group(); pv.rotation.set(Math.random() * 6.283, Math.random() * 6.283, Math.random() * 6.283);
+var rm = new THREE.Mesh(geoBox, rayMat); rm.scale.set(0.08, 1, 0.08); rm.position.y = 0.5; pv.add(rm);
+pv.userData.ph = Math.random() * 6.283; rayRoot.add(pv); rays.push(pv);
+}
+var hp = DRAGON.hp, flash = 0, dying = false, deathT = 0, lastBoom = 0, healT = 0;
+var bossEl = document.createElement('div');
+bossEl.style.cssText = 'position:absolute;top:6px;left:50%;transform:translateX(-50%);width:min(62%,340px);pointer-events:none;z-index:4;text-align:center;color:#fff;font-size:12px;text-shadow:0 1px 3px #000;';
+var bossName = document.createElement('div'); bossName.textContent = T.dragonName;
+var bossTrack = document.createElement('div');
+bossTrack.style.cssText = 'height:7px;margin-top:2px;background:rgba(20,10,30,.75);border:1px solid rgba(0,0,0,.6);position:relative;overflow:hidden;';
+var bossFill = document.createElement('div'); bossFill.style.cssText = 'height:100%;width:100%;background:#c04df0;transition:width .15s;';
+var bossNotch = document.createElement('div');
+bossNotch.style.cssText = 'position:absolute;inset:0;background:repeating-linear-gradient(to right,transparent 0,transparent calc(5% - 1px),rgba(0,0,0,.55) calc(5% - 1px),rgba(0,0,0,.55) 5%);';
+bossTrack.appendChild(bossFill); bossTrack.appendChild(bossNotch); bossEl.appendChild(bossName); bossEl.appendChild(bossTrack); wrap.appendChild(bossEl);
+function syncBar() {
+bossFill.style.width = (hp / DRAGON.hp * 100) + '%';
+bossEl.style.display = (dragonRoot.visible &amp;&amp; !dragonDead) ? 'block' : 'none';
+}
+syncBar();
+function hurt(n) {
+if (dying || dragonDead) return;
+hp = Math.max(0, hp - n); flash = 0.2; syncBar();
+popup('-' + Math.round(n * 10) / 10, body.position, '#ff6b6b');
+if (hp &lt;= 0) { dying = true; deathT = 0; lastBoom = 0; rayRoot.visible = true; }
+}
+function breakCrystal(c) {
+if (!c.alive) return;
+c.alive = false; crystalRoot.remove(c.g);
+crystalHits.splice(crystalHits.indexOf(c.hit), 1);
+explode(c.x, c.spin.position.y, c.z, 16, 1.2);
+if (c === healing) { healing = null; hurt(DRAGON.blast); }
+}
+function finishDeath() {
+dying = false; dragonDead = true; rayRoot.visible = false;
+explode(body.position.x, body.position.y, body.position.z, 30, 2);
+for (var k = 0; k &lt; 40; k++) xpOrb(body.position);
+parts.forEach(function (pt) { pt.g.visible = false; });
+placeEgg(); syncBar(); renderTabs();
+}
+dragonToggle = function () { dragonRoot.visible = !dragonRoot.visible; syncBar(); };
+dragonRespawn = function () {
+dragonDead = false; dying = false; hp = DRAGON.hp; flash = 0;
+parts.forEach(function (pt) { pt.g.visible = true; });
+placeCrystals(lastStacks);
+dragonRoot.visible = true; syncBar(); renderTabs();
+};
+specialHit = function (ev) {
+if (!dragonRoot.visible) return null;
+var r = renderer.domElement.getBoundingClientRect();
+ptr.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
+ray.setFromCamera(ptr, camera);
+var list = (dying || dragonDead) ? crystalHits : crystalHits.concat(dragonMeshes);
+var h = ray.intersectObjects(list, false)[0];
+if (!h) return null;
+var b = ray.intersectObjects(pickables, false)[0];
+return (b &amp;&amp; b.distance &lt; h.distance) ? null : h;
+};
+specialClick = function (ev) {
+var h = specialHit(ev);
+if (!h) return false;
+var u = h.object.userData;
+if (u.crystal) breakCrystal(u.crystal); else hurt(DRAGON.hit * u.hitMul);
+return true;
+};
+function stepCombat(t, dt) {
+var k, bp = body.position;
+crystals.forEach(function (c) {
+if (!c.alive) return;
+c.spin.rotation.y = t * 1.6 + c.ph; c.spin.position.y = c.top + 0.85 + Math.sin(t * 2 + c.ph) * 0.12;
+});
+healing = null;
+if (!dragonDead) {
+var bd = DRAGON.range;
+crystals.forEach(function (c) {
+if (!c.alive) return;
+var dd = Math.hypot(c.x - bp.x, c.spin.position.y - bp.y, c.z - bp.z);
+if (dd &lt; bd) { bd = dd; healing = c; }
+});
+}
+if (healing) {
+bv.set(bp.x - healing.x, bp.y + 0.2 - healing.spin.position.y, bp.z - healing.z);
+var len = bv.length(), pulse = 0.5 + 0.5 * Math.sin(t * 12);
+beam.position.set(healing.x + bv.x / 2, healing.spin.position.y + bv.y / 2, healing.z + bv.z / 2);
+beam.quaternion.setFromUnitVectors(UP, bv.normalize());
+beam.scale.set(1 + pulse * 0.5, len, 1 + pulse * 0.5);
+beam.visible = true;
+} else beam.visible = false;
+if (!dying &amp;&amp; !dragonDead) {
+healT += dt;
+if (healT >= DRAGON.healEvery) {
+healT = 0;
+if (healing &amp;&amp; hp &lt; DRAGON.hp) { hp = Math.min(DRAGON.hp, hp + DRAGON.healAmount); syncBar(); }
+}
+}
+flash = Math.max(0, flash - dt);
+var er = flash * 3, eg = 0, eb = 0;
+if (dying) { var q = (0.3 + 0.3 * Math.sin(deathT * 16)) * Math.min(1, deathT / 3 + 0.3); er = q; eg = q * 0.5; eb = q; }
+[dm.body, dm.belly, dm.spike, dm.wing].forEach(function (m) { m.emissive.setRGB(er, eg, eb); });
+if (dying) {
+deathT += dt;
+if (deathT - lastBoom > 0.3) {
+lastBoom = deathT;
+explode(bp.x + (Math.random() - 0.5) * 4, bp.y + (Math.random() - 0.5) * 1.5, bp.z + (Math.random() - 0.5) * 3, 6, 0.6);
+}
+rayRoot.position.copy(bp); rayMat.opacity = Math.min(0.8, deathT / 4);
+for (k = 0; k &lt; rays.length; k++) rays[k].scale.y = Math.min(1, deathT / 6) * (3 + 3 * Math.abs(Math.sin(t * 3 + rays[k].userData.ph)));
+if (deathT >= 10) finishDeath();
+}
+}
+var lastT = null;
+animateDragon = function (t) {
+var dt = lastT === null ? 0 : Math.min(Math.max(t - lastT, 0), 0.1); lastT = t;
+stepFx(dt);
+if (!P || !dragonRoot.visible) return;
+if (!dragonDead) fly(t);
+stepCombat(t, dt);
+};
+build('recent');
+(function loop(now) {
+requestAnimationFrame(loop);
+if (document.hidden) return;
+controls.update();
+animateDragon((now || performance.now()) / 1000);
+renderer.render(scene, camera);
+})();
+}
+})();
+&lt;/script></description></item><item><title>Hello World</title><link>http://localhost:1313/en/posts/hello/</link><pubDate>Tue, 08 Dec 2026 15:30:00 +0800</pubDate><guid>http://localhost:1313/en/posts/hello/</guid><description>&lt;p>Hello world!&lt;/p>
 &lt;p>I can finally type these words out!&lt;/p>
 &lt;p>It took me 2 hours to build the English version&amp;hellip;&lt;/p></description></item></channel></rss>

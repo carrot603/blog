@@ -2,7 +2,6 @@
 date = '2026-12-08T21:00:00+08:00'
 draft = false
 title = 'About'
-tags = ["about"]
 +++
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/me.jpg"
      alt="My photo"
@@ -26,3 +25,8 @@ Feel free to subscribe me through RSS Feed: https://carrot.tw/index.xml （Click
 ```text
 https://carrot.tw/en/index.xml
 ```
+---
+
+來玩玩終界龍！
+
+{{< dragon >}}

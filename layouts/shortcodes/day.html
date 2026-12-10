@@ -1,41 +1,28 @@
-{{/* 1. 取得所有文章日期與計數 (維持不變) */}}
-{{ $dates := dict }}
+{{- $isEn := eq .Site.Language.Lang "en" -}}
+{{- $dates := dict -}}
 {{ range .Site.RegularPages }}
     {{ $dateStr := .Date.Format "2006-01-02" }}
     {{ $count := index $dates $dateStr | default 0 }}
     {{ $dates = merge $dates (dict $dateStr (add $count 1)) }}
 {{ end }}
 
-{{/* 2. 【核心大改版】智能對齊時間軸範圍，確保第一行永遠是週一 */}}
 {{ $now := now }}
-
-{{/* 計算 147 天前的那一天 */}}
 {{ $rawStartDate := $now.AddDate 0 0 -147 }}
-{{/* 取得那一天是星期幾（Hugo 預設：Sunday=0, Monday=1, ..., Saturday=6） */}}
 {{ $startWeekday := int $rawStartDate.Weekday }}
 
-{{/* 計算需要再額外往前推幾天，才能強行退回到週一 */}}
 {{ $daysToMonday := 0 }}
 {{ if eq $startWeekday 0 }}
-    {{ $daysToMonday = 6 }} {{/* 如果是週日，往前推 6 天到週一 */}}
+    {{ $daysToMonday = 6 }}
 {{ else }}
-    {{ $daysToMonday = sub $startWeekday 1 }} {{/* 其他日子，減 1 就是距離週一的天數 */}}
+    {{ $daysToMonday = sub $startWeekday 1 }}
 {{ end }}
 
-{{/* 算出最終完美的動態起始點 */}}
 {{ $startOffset := sub -147 $daysToMonday }}
-
-{{/* 為了讓總格數是 7 的倍數（整齊填滿 27 欄），我們需要總天數為 189 天 (27 * 7) */}}
-{{/* 總格數 = endOffset - startOffset + 1 = 189 -> endOffset = 188 + startOffset */}}
 {{ $endOffset := add 188 $startOffset }}
 
-<div class="github-calendar-container" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Monospace; font-size: 12px; margin: 30px 0; display: flex; gap: 8px; align-items: flex-start;">
-    
-
-    {{/* 右側：主日曆本體 */}}
+<div class="github-calendar-container" data-lang="{{ .Site.Language.Lang }}" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Monospace; font-size: 12px; margin: 30px 0; display: flex; gap: 8px; align-items: flex-start;">
     <div style="flex-grow: 1;">
         <div style="display: grid; grid-template-columns: repeat(27, 1fr); grid-auto-flow: column; grid-template-rows: repeat(7, 1fr); gap: 4px;">
-            
             {{ range seq $startOffset $endOffset }}
                 {{ $targetDate := $now.AddDate 0 0 . }}
                 {{ $targetDateStr := $targetDate.Format "2006-01-02" }}
@@ -44,7 +31,6 @@
                 {{ $isFuture := $targetDate.After $now }}
                 {{ $isToday := eq $targetDateStr ($now.Format "2006-01-02") }}
 
-                {{/* 顏色演算法 (維持不變) */}}
                 {{ $bgColor := "#ebedf0" }}
                 {{ if gt $articleCount 0 }}
                     {{ if $isFuture }}
@@ -56,7 +42,18 @@
                     {{ $bgColor = "#fff9db" }}
                 {{ end }}
 
-                <div onclick="alert('📅 日期：{{ $targetDateStr }}\n✍️ 狀態：{{ if gt $articleCount 0 }}有 {{ $articleCount }} 篇文章{{ else }}無文章{{ end }}{{ if $isFuture }} [預寫排程]{{ end }}{{ if $isToday }} [今天]{{ end }}')" 
+                {{- $alertMsg := "" -}}
+                {{- if $isEn -}}
+                    {{- $status := cond (gt $articleCount 0) (printf "%d post(s)" $articleCount) "No posts" -}}
+                    {{- $tags := printf "%s%s" (cond $isFuture " [Scheduled]" "") (cond $isToday " [Today]" "") -}}
+                    {{- $alertMsg = printf "📅 Date: %s\\n ✍️ Status: %s%s" $targetDateStr $status $tags -}}
+                {{- else -}}
+                    {{- $status := cond (gt $articleCount 0) (printf "有 %d 篇文章" $articleCount) "無文章" -}}
+                    {{- $tags := printf "%s%s" (cond $isFuture " [預寫排程]" "") (cond $isToday " [今天]" "") -}}
+                    {{- $alertMsg = printf "📅 日期：%s\\n ✍️ 狀態：%s%s" $targetDateStr $status $tags -}}
+                {{- end -}}
+
+                <div onclick="alert('{{ $alertMsg }}')" 
                      style="background-color: {{ $bgColor }}; 
                             aspect-ratio: 1; 
                             border-radius: 2px; 
@@ -68,12 +65,11 @@
             {{ end }}
         </div>
 
-        {{/* 下方：精緻的顏色圖例說明 (維持不變) */}}
-        <div style="display: flex; gap: 15px; margin-top: 12px; color: var(--secondary); justify-content: flex-end; font-size: 11px; align-items: center;">
-            <div><span style="background: #ebedf0; display:inline-block; width:10px; height:10px; border-radius:2px; vertical-align: middle; margin-right: 4px;"></span>無文章</div>
-            <div><span style="background: #216e39; display:inline-block; width:10px; height:10px; border-radius:2px; vertical-align: middle; margin-right: 4px;"></span>已發布</div>
-            <div><span style="background: #8dd792; display:inline-block; width:10px; height:10px; border-radius:2px; vertical-align: middle; margin-right: 4px;"></span>預寫排程 (下月)</div>
-            <div><span style="background: #fff9db; display:inline-block; width:10px; height:10px; border-radius:2px; border:1px solid #ffc107; vertical-align: middle; margin-right: 4px;"></span>今天</div>
+        <div style="display: flex; gap: 15px; margin-top: 12px; color: var(--secondary); justify-content: flex-end; font-size: 11px; align-items: center; flex-wrap: wrap;">
+            <div><span style="background: #ebedf0; display:inline-block; width:10px; height:10px; border-radius:2px; vertical-align: middle; margin-right: 4px;"></span>{{ if $isEn }}No posts{{ else }}無文章{{ end }}</div>
+            <div><span style="background: #216e39; display:inline-block; width:10px; height:10px; border-radius:2px; vertical-align: middle; margin-right: 4px;"></span>{{ if $isEn }}Published{{ else }}已發布{{ end }}</div>
+            <div><span style="background: #8dd792; display:inline-block; width:10px; height:10px; border-radius:2px; vertical-align: middle; margin-right: 4px;"></span>{{ if $isEn }}Scheduled{{ else }}預寫排程 (下月){{ end }}</div>
+            <div><span style="background: #fff9db; display:inline-block; width:10px; height:10px; border-radius:2px; border:1px solid #ffc107; vertical-align: middle; margin-right: 4px;"></span>{{ if $isEn }}Today{{ else }}今天{{ end }}</div>
         </div>
     </div>
 </div>
