@@ -1,4 +1,156 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Carrot Blog</title><link>http://localhost:1313/en/</link><description>Recent content on Carrot Blog</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 11 Dec 2026 07:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml"/><item><title>Time Management</title><link>http://localhost:1313/en/posts/time/</link><pubDate>Fri, 11 Dec 2026 07:00:00 +0800</pubDate><guid>http://localhost:1313/en/posts/time/</guid><description>&lt;blockquote>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Carrot Blog</title><link>http://localhost:1313/en/</link><description>Recent content on Carrot Blog</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 12 Dec 2026 08:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml"/><item><title>Exploring Taipei</title><link>http://localhost:1313/en/posts/taipei-trip/</link><pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate><guid>http://localhost:1313/en/posts/taipei-trip/</guid><description>&lt;p>To get to know Taipei&amp;rsquo;s geography better and improve my stamina along the way, I&amp;rsquo;ve decided to walk every major road in Taipei City over the coming year!&lt;/p>
+&lt;p>It&amp;rsquo;s quite an ambitious adventure. I plan to head out every weekend morning and explore the city on foot. I&amp;rsquo;ve put together my road list based on Wikipedia&amp;rsquo;s &lt;a href="https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E5%B8%82%E9%81%93%E8%B7%AF%E5%88%97%E8%A1%A8">List of Roads in Taipei&lt;/a> in Chinese, and I&amp;rsquo;ll probably add more roads along the way.&lt;/p>
+&lt;p>But what exactly is a &lt;strong>grand tour&lt;/strong>? The first time I came across this term was in my high school Chinese textbook, which included an essay collection by &lt;strong>Yang Mu&lt;/strong> called &lt;em>The Making of a Poem&lt;/em>, which featured an essay titled &amp;ldquo;A Grand Tour.&amp;rdquo; The library at &lt;a href="http://localhost:1313/posts/tcfsh-loan">Taichung First Senior High School&lt;/a> has a complete collection of Yang Mu&amp;rsquo;s works, and I absolutely loved browsing through it!&lt;/p>
+&lt;p>Anyway, back to the point. This is all about challenging myself and experiencing more of life! Honestly, I don&amp;rsquo;t think it&amp;rsquo;ll even take me six months to finish. After my running practice I&amp;rsquo;ve been doing, my stamina has improved quite a bit. Looking forward to the journey ahead!&lt;/p>
+&lt;p>Calling this a &amp;ldquo;project&amp;rdquo; in the first paragraph sounds a little too formal, but this really is my first article series. Stay tuned for more updates!&lt;/p>
+&lt;hr>
+&lt;h1 id="major-northsouth-roads">Major North–South Roads&lt;/h1>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Road&lt;/th>
+&lt;th>No.&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>Huanhe North and South Roads&lt;/td>
+&lt;td>1st Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="http://localhost:1313/posts/chunghua">Zhonghua Road&lt;/a>&lt;/td>
+&lt;td>2nd Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Yanping North and South Roads&lt;/td>
+&lt;td>3rd Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Chongqing North and South Roads&lt;/td>
+&lt;td>4th Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Chengde Road&lt;/td>
+&lt;td>5th Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Zhongshan North and South Roads&lt;/td>
+&lt;td>6th Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Linsen North and South Roads&lt;/td>
+&lt;td>7th Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="http://localhost:1313/posts/jinshan">Jinshan North and South Roads&lt;/a>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Songjiang Road ↔ Xinsheng North and South Roads&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Jianguo North and South Roads&lt;/td>
+&lt;td>10th Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="http://localhost:1313/posts/fuxing">Fuxing North and South Roads&lt;/a>&lt;/td>
+&lt;td>11th Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Da&amp;rsquo;an Road&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="http://localhost:1313/posts/dunhua">Dunhua North and South Roads&lt;/a>&lt;/td>
+&lt;td>12th Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Anhe Road&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="http://localhost:1313/posts/guangfu">Guangfu North and South Roads&lt;/a>&lt;/td>
+&lt;td>13th Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Keelung Road&lt;/td>
+&lt;td>14th Ave.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="http://localhost:1313/posts/songren">Songren Road&lt;/a>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h1 id="major-eastwest-roads">Major East–West Roads&lt;/h1>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Road&lt;/th>
+&lt;th>No.&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>Tingzhou Road&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Xinhai Road&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Heping East and West Roads&lt;/td>
+&lt;td>1st Blvd.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="http://localhost:1313/posts/aiguo">Aiguo East and West Roads&lt;/a>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="http://localhost:1313/posts/xinyi">Xinyi Road&lt;/a>&lt;/td>
+&lt;td>2nd Blvd.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="http://localhost:1313/posts/renai">Ren&amp;rsquo;ai Road ↔ Ketagalan Boulevard&lt;/a>&lt;/td>
+&lt;td>3rd Blvd.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Zhongxiao East and West Roads&lt;/td>
+&lt;td>4th Blvd.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Bade Road&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Civic Boulevard&lt;/td>
+&lt;td>5th Blvd.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Chang&amp;rsquo;an East and West Roads&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Nanjing East and West Roads&lt;/td>
+&lt;td>7th Blvd.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Minsheng East and West Roads&lt;/td>
+&lt;td>8th Blvd.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Minquan East and West Roads&lt;/td>
+&lt;td>9th Blvd.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Minzu East and West Roads&lt;/td>
+&lt;td>10th Blvd.&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>To be continued.&lt;/p></description></item><item><title>Time Management</title><link>http://localhost:1313/en/posts/time/</link><pubDate>Fri, 11 Dec 2026 07:00:00 +0800</pubDate><guid>http://localhost:1313/en/posts/time/</guid><description>&lt;blockquote>
 &lt;p>&amp;ldquo;Time is relative. It only becomes meaningful when we do something with it.&amp;rdquo; — Albert Einstein&lt;/p>&lt;/blockquote>
 &lt;ul>
 &lt;li>
@@ -136,7 +288,7 @@ tocList.appendChild(li);
 alt="My photo"
 style="display: block; margin: 0 auto; width: 75%; max-width: 100%; height: auto;">&lt;/p>
 &lt;p>Hello! My name is Max Chiang. I was born in Taichung, Taiwan. I&amp;rsquo;m 19 years old, and studying piano at &lt;a href="https://music.utaipei.edu.tw/">the University of Taipei&lt;/a>🎹&lt;/p>
-&lt;p>I &lt;a href="http://localhost:1313/posts/morning">go to bed at 9pm&lt;/a>, and wake up at 5am. I&amp;rsquo;ll &lt;a href="http://localhost:1313/posts/taipei-trip">take a walk&lt;/a> and exercise every day. My everyday life is simple, fulfilling, and cozy!&lt;/p>
+&lt;p>I &lt;a href="http://localhost:1313/posts/morning">go to bed at 9pm&lt;/a>, and wake up at 5am. I&amp;rsquo;ll &lt;a href="http://localhost:1313/en/posts/taipei-trip/">take a walk&lt;/a> and exercise every day. My everyday life is simple, fulfilling, and cozy!&lt;/p>
 &lt;p>I&amp;rsquo;m interested in reading books(not practicing the piano🥲 I love &lt;a href="http://localhost:1313/posts/diamond-sutra">philosophy&lt;/a>, &lt;a href="http://localhost:1313/posts/proust">literature&lt;/a> and everyone&amp;rsquo;s blog👀&lt;/p>
 &lt;p>I never scroll on my phone, and I hate algorithm and short dopamine stimulate.&lt;/p>
 &lt;p>If you have anything to say, it&amp;rsquo;s fine to mail me at carrot603@proton.me Even just say hello (plzzzz&amp;hellip;🥺&lt;/p>
@@ -146,7 +298,7 @@ style="display: block; margin: 0 auto; width: 75%; max-width: 100%; height: auto
 &lt;div class="highlight">&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-text" data-lang="text">&lt;span style="display:flex;">&lt;span>https://carrot.tw/en/index.xml
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;hr>
 &lt;p>來玩玩終界龍！&lt;/p>
-&lt;div id="wc3d-dragon-en" data-lang="en" data-posts='[{&amp;#34;d&amp;#34;:&amp;#34;2026-12-11&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Time Management&amp;#34;,&amp;#34;ts&amp;#34;:1796943600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/time/&amp;#34;,&amp;#34;w&amp;#34;:177},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-10&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Why Business Books Are Useless&amp;#34;,&amp;#34;ts&amp;#34;:1796864400,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/business-book/&amp;#34;,&amp;#34;w&amp;#34;:704},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-09&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;On AI&amp;#34;,&amp;#34;ts&amp;#34;:1796763600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/ai/&amp;#34;,&amp;#34;w&amp;#34;:1268},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;About&amp;#34;,&amp;#34;ts&amp;#34;:1796734800,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/about/&amp;#34;,&amp;#34;w&amp;#34;:169},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Hello World&amp;#34;,&amp;#34;ts&amp;#34;:1796715000,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/hello/&amp;#34;,&amp;#34;w&amp;#34;:19},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;/now&amp;#34;,&amp;#34;ts&amp;#34;:1796680800,&amp;#34;u&amp;#34;:&amp;#34;/en/now/&amp;#34;,&amp;#34;w&amp;#34;:212}]' style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;margin:30px 0;">
+&lt;div id="wc3d-dragon-en" data-lang="en" data-posts='[{&amp;#34;d&amp;#34;:&amp;#34;2026-12-12&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Exploring Taipei&amp;#34;,&amp;#34;ts&amp;#34;:1797033600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/taipei-trip/&amp;#34;,&amp;#34;w&amp;#34;:393},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-11&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Time Management&amp;#34;,&amp;#34;ts&amp;#34;:1796943600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/time/&amp;#34;,&amp;#34;w&amp;#34;:177},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-10&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Why Business Books Are Useless&amp;#34;,&amp;#34;ts&amp;#34;:1796864400,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/business-book/&amp;#34;,&amp;#34;w&amp;#34;:704},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-09&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;On AI&amp;#34;,&amp;#34;ts&amp;#34;:1796763600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/ai/&amp;#34;,&amp;#34;w&amp;#34;:1268},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;About&amp;#34;,&amp;#34;ts&amp;#34;:1796734800,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/about/&amp;#34;,&amp;#34;w&amp;#34;:169},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Hello World&amp;#34;,&amp;#34;ts&amp;#34;:1796715000,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/hello/&amp;#34;,&amp;#34;w&amp;#34;:19},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;/now&amp;#34;,&amp;#34;ts&amp;#34;:1796680800,&amp;#34;u&amp;#34;:&amp;#34;/en/now/&amp;#34;,&amp;#34;w&amp;#34;:212}]' style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;margin:30px 0;">
 &lt;div class="wc3d-tabs" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">&lt;/div>
 &lt;div class="wc3d-stats" style="display:flex;gap:16px;flex-wrap:wrap;color:var(--secondary);margin-bottom:8px;">&lt;/div>
 &lt;div class="wc3d-canvas" style="position:relative;width:100%;height:clamp(320px,48vw,520px);touch-action:pan-y;cursor:grab;">

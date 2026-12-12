@@ -5,6 +5,10 @@ title = '我是高麗菜'
 tags = ["blog","網路","散文"]
 +++
 {{< note >}}
+我其實是[大白菜]((/posts/cabbage/)啦！一直搞混……
+{{< /note >}}
+
+{{< note >}}
 我其實是[大白菜](/posts/cabbage/)啦！一直搞混……
 {{< /note >}}
 

@@ -79,6 +79,8 @@ tags = ["散文","about"]
 
 ### 2026-12-08
 
+成功登錄 [Pixel Area](/posts/pixel-area/)！### 2026-12-08
+
 成功登錄 [Pixel Area](/posts/pixel-area/)！
 
 ### 2026-12-09
