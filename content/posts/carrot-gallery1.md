@@ -8,6 +8,7 @@ tags = ["蘿蔔","散文","相簿"]
 
 <div class="gallery">
 
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-12-12-4.jpg" alt="2026-12-12<br>臺北地下街">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-11-06-2.jpg" alt="2026-11-06<br>爸爸送我的 mojo！">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-11-01-13.jpg" alt="2026-11-01<br>媽媽去日本拍給我的(4)">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-11-01-12.jpg" alt="2026-11-01<br>媽媽去日本拍給我的(3)">
