@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-tw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 · 種植中</title>
+<style>
+  /* 變數沿用站上的 --theme / --primary / --secondary / --border，沒有時使用下方預設值 */
+  :root {
+    --bg: var(--theme, #ffffff);
+    --fg: var(--primary, #1f1f1f);
+    --fg2: var(--secondary, #6b6b6b);
+    --line: var(--border, #dcdcdc);
+    --hole: #1b1b1b;
+    --hole-inner: #000;
+    --accent: #e5484d;
+  }
+  .dark, :root[data-theme="dark"] {
+    --bg: var(--theme, #1d1e20);
+    --fg: var(--primary, #dadadb);
+    --fg2: var(--secondary, #9b9c9d);
+    --line: var(--border, #333);
+    --hole: #0a0a0a;
+    --hole-inner: #000;
+    --accent: #ff7a7f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not(.light):not([data-theme="light"]) {
+      --bg: var(--theme, #1d1e20);
+      --fg: var(--primary, #dadadb);
+      --fg2: var(--secondary, #9b9c9d);
+      --line: var(--border, #333);
+      --hole: #0a0a0a;
+      --hole-inner: #000;
+      --accent: #ff7a7f;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: system-ui, -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  }
+  .wrap {
+    width: min(640px, 100%);
+    padding: 24px 16px 40px;
+    text-align: center;
+  }
+  svg { width: 100%; height: auto; overflow: visible; }
+
+  .dash {
+    fill: none;
+    stroke: var(--fg);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 9 8;
+    animation: march 1.6s linear infinite;
+  }
+  .dash.thin { stroke-width: 2; stroke-dasharray: 5 7; }
+  .dash.red { stroke: var(--accent); }
+  .digit {
+    font: 700 170px/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    fill: none;
+    stroke: var(--fg);
+    stroke-width: 3;
+    stroke-dasharray: 10 9;
+    stroke-linejoin: round;
+    animation: march 2.4s linear infinite;
+  }
+  .ground { stroke: var(--fg); stroke-width: 3; stroke-linecap: round; fill: none; }
+  .soil { stroke: var(--fg2); stroke-width: 2.5; stroke-linecap: round; fill: none; }
+  .hole-back { fill: var(--hole); stroke: var(--fg); stroke-width: 3; }
+  .hole-inner { fill: var(--hole-inner); }
+  .hole-front { fill: var(--hole); }
+  .rim { fill: none; stroke: var(--fg); stroke-width: 3; stroke-linecap: round; }
+
+  .radish { transform-origin: 300px 250px; animation: bob 3.2s ease-in-out infinite; }
+  .leaf { transform-origin: 300px 142px; animation: sway 4s ease-in-out infinite; }
+  .leaf.l2 { animation-delay: -1.3s; }
+  .leaf.l3 { animation-delay: -2.6s; }
+  .sprout { transform-origin: bottom; animation: sway 3.5s ease-in-out infinite; }
+
+  @keyframes march { to { stroke-dashoffset: -34; } }
+  @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+  @keyframes sway { 0%,100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+
+  h1 { margin: 4px 0 8px; font-size: 1.5rem; letter-spacing: .02em; }
+  p { margin: 0 0 22px; color: var(--fg2); line-height: 1.7; font-size: .98rem; }
+  a.back {
+    display: inline-block;
+    padding: 9px 20px;
+    border: 1.5px dashed var(--fg);
+    border-radius: 999px;
+    color: var(--fg);
+    text-decoration: none;
+    font-size: .95rem;
+    transition: background .2s, color .2s, border-style .2s;
+  }
+  a.back:hover { background: var(--fg); color: var(--bg); border-style: solid; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <svg viewBox="0 0 600 340" role="img" aria-label="404：一個洞，旁邊有一顆虛線畫成的蘿蔔，這裡還在種植中">
+    <defs>
+      <!-- 蘿蔔只顯示在洞口前緣以上，看起來像從洞裡長出來 -->
+      <clipPath id="above">
+        <rect x="0" y="0" width="600" height="252"/>
+      </clipPath>
+    </defs>
+
+    <!-- 兩個 4 -->
+    <text class="digit" x="28" y="252">4</text>
+    <text class="digit" x="372" y="252">4</text>
+
+    <!-- 地面 -->
+    <path class="ground" d="M10 252 H600"/>
+    <path class="soil" d="M30 272 h14 M70 286 h10 M120 270 h16 M170 288 h10 M430 272 h14 M480 288 h12 M530 270 h10 M565 286 h14"/>
+
+    <!-- 洞（當作 0） -->
+    <ellipse class="hole-back" cx="300" cy="252" rx="92" ry="24"/>
+    <ellipse class="hole-inner" cx="300" cy="256" rx="70" ry="15"/>
+
+    <!-- 蘿蔔 -->
+    <g clip-path="url(#above)">
+      <g class="radish">
+        <!-- 葉子 -->
+        <g class="leaf">
+          <path class="dash" d="M300 142 C296 105 268 80 236 66 C240 98 262 128 300 142 Z"/>
+          <path class="dash thin" d="M296 130 C284 108 266 90 246 76"/>
+        </g>
+        <g class="leaf l2">
+          <path class="dash" d="M300 142 C300 98 300 62 300 34 C318 66 318 108 300 142 Z"/>
+          <path class="dash thin" d="M300 128 V56"/>
+        </g>
+        <g class="leaf l3">
+          <path class="dash" d="M300 142 C304 105 332 80 364 66 C360 98 338 128 300 142 Z"/>
+          <path class="dash thin" d="M304 130 C316 108 334 90 354 76"/>
+        </g>
+        <!-- 身體 -->
+        <path class="dash red" d="M300 140 C364 140 376 208 334 250 C318 268 308 290 300 312 C292 290 282 268 266 250 C224 208 236 140 300 140 Z"/>
+        <!-- 身體上的紋路 -->
+        <path class="dash thin" d="M262 178 C270 170 282 168 292 170 M316 190 C326 194 334 202 338 212 M278 214 C284 222 288 232 290 242"/>
+      </g>
+    </g>
+
+    <!-- 洞口前緣，蓋住蘿蔔下半部 -->
+    <path class="hole-front" d="M208 252 A92 24 0 0 0 392 252 Z"/>
+    <path class="rim" d="M208 252 A92 24 0 0 0 392 252"/>
+
+    <!-- 小芽 -->
+    <g class="sprout" style="transform-origin:160px 252px">
+      <path class="dash thin" d="M160 252 V232 M160 238 C150 236 146 228 146 222 C154 222 160 228 160 238 M160 234 C170 232 174 224 174 218 C166 218 160 224 160 234"/>
+    </g>
+    <g class="sprout" style="transform-origin:448px 252px; animation-delay:-1.8s">
+      <path class="dash thin" d="M448 252 V236 M448 242 C440 240 437 234 437 229 C443 229 448 233 448 242"/>
+    </g>
+  </svg>
+
+  <h1 id="t">404　這裡還在種植中</h1>
+  <p id="d">你要找的頁面還沒長出來。<br>先回首頁逛逛，等它發芽吧！</p>
+  <a class="back" id="b" href="/">回到首頁</a>
+</main>
+
+<script>
+  (function () {
+    var lang = (document.documentElement.lang || '').toLowerCase();
+    var isEn = lang.indexOf('en') === 0 || location.pathname.indexOf('/en/') === 0;
+    if (!isEn) return;
+    document.title = '404 · Still growing';
+    document.getElementById('t').textContent = '404  Still growing here';
+    document.getElementById('d').innerHTML = 'This page hasn\u2019t sprouted yet. Maybe it\u2019s still underground.<br>Head back home and check again later.';
+    var b = document.getElementById('b');
+    b.textContent = 'Back to home';
+    b.href = '/en/';
+  })();
+</script>
+</body>
+</html>
