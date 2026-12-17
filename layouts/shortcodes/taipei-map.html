@@ -1,7 +1,7 @@
 {{- $ratio := .Get "ratio" | default "4/3" -}}
 <div style="position:relative; width:100%; aspect-ratio:{{ $ratio }}; min-height:420px; border:1px solid #ddd; border-radius:8px; overflow:hidden; margin:1.5em 0;">
   <iframe
-    src="{{ "map/taipei.html" | relURL }}?embed=1"
+    src="{{ "map/taipei/" | relURL }}?embed=1"
     title="台北地標地圖"
     loading="lazy"
     style="position:absolute; inset:0; width:100%; height:100%; border:0;">
