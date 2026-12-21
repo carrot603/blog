@@ -31,13 +31,14 @@ tags = ["蘿蔔","散文","相簿"]
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-01-28.jpg" alt="2026-01-28<br>美麗華門口，給小朋友玩的氣球城堡。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-01-18.jpg" alt="2026-01-18<br>出自《圖解大人生存指南》P. 173">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2025-11-29 22.06.25.jpg" alt="2025-11-29<br>阿公做的給空氣鳳梨的架子，做成蘿蔔簡直神來一筆！">
-<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2025-07-09.jpg" alt="2025-07-09<br>書影">
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2025-10-03.jpg" alt="2025-10-03<br>書影，在南屯分館。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2025-07-09.jpg" alt="2025-07-09<br>書影">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20250606.jpg" alt="2025-06-06<br>Mojo 超巨大蘿蔔到貨。">
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2025-05-22.jpg" alt="2025-05-22<br>書影，大概在遠百誠品看到的。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20250205.jpg" alt="2025-02-05<br>樂高大蘿蔔。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20250205-1.jpg" alt="2025-02-05<br>某餐廳的噴瓶。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20250103.jpg" alt="2025-01-03<br>阿嬤給的好彩頭。">
-<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20241229.jpg" alt="2024-12-29<br>書影。">
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20241229.jpg" alt="2024-12-29<br>書影，在國資圖拍的。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20241226.jpg" alt="2024-12-26<br>有人在日本拍傳給我的。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20241204.jpg" alt="2024-12-04<br>捷運上的廣告，上面有白蘿蔔。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20240930.jpg" alt="2024-09-30<br>家政課做蘿蔔披薩。">
@@ -63,7 +64,7 @@ tags = ["蘿蔔","散文","相簿"]
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20231119.jpg" alt="2023-11-19<br>中港澄清醫院大廳。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20231104.jpg" alt="2023-11-04<br>家樂福生鮮區。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20231018.jpg" alt="2023-10-18<br>爸爸買的寶寶蘿蔔鞋。">
-<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20231014.jpg" alt="2023-10-14<br>書影。">
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20231014.jpg" alt="2023-10-14<br>書影，在國資圖拍的。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20231009.jpg" alt="2023-10-09<br>某間餐廳牆面。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20230919.jpg" alt="2023-09-19<br>蘿蔔的小窩。">
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20230912.png" alt="2023-09-12<br>Instagram 上截圖的，原本是暫停在哪就吃什麼的影片。">
