@@ -3,35 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>都市設計與美學——期末地圖作業</title>
-
+<title>第十五組．都市走讀觀察紀錄</title>
+<link rel="icon" href="/favicon.png">
+ 
 <!-- Leaflet（開源地圖函式庫） -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-
+ 
 <style>
   * { box-sizing: border-box; }
   html, body { height: 100%; margin: 0; font-family: -apple-system, "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
   #app { display: flex; height: 100%; }
-
+ 
   /* 左側選單 */
-  #sidebar { width: 220px; flex: none; padding: 16px; background: #fafafa; border-right: 1px solid #ddd; overflow-y: auto; }
+  #sidebar { width: 230px; flex: none; padding: 16px; background: #fafafa; border-right: 1px solid #ddd; overflow-y: auto; }
   #sidebar h1 { font-size: 18px; margin: 0 0 14px; }
   .group { margin-bottom: 14px; }
   .group label { display: flex; align-items: center; gap: 8px; padding: 4px 0; cursor: pointer; font-size: 15px; }
   .group .children { margin-left: 22px; }
   .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.35); }
   .count { color: #888; font-size: 12px; margin-left: auto; }
-
+ 
+  /* 極簡圓形圖示（選單與地圖共用） */
+  .badge { display: inline-flex; align-items: center; justify-content: center; flex: none; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.35); }
+  .el-marker { background: none; border: 0; }
+  .el-marker .badge { transition: transform .12s; }
+  .el-marker:hover .badge { transform: scale(1.2); }
+ 
   #map { flex: 1; }
-
+ 
   /* 滑鼠移上去的小預覽 */
   .leaflet-tooltip.preview { padding: 6px; text-align: center; border-radius: 8px; }
   .preview img { display: block; width: 160px; height: 110px; object-fit: cover; border-radius: 4px; margin-bottom: 4px; background: #eee; }
   .preview .noimg { width: 160px; height: 110px; display: flex; align-items: center; justify-content: center; background: #eee; color: #999; font-size: 12px; border-radius: 4px; margin-bottom: 4px; }
   .preview b { font-size: 13px; }
   .preview small { display: block; color: #666; }
-
+ 
   /* 點擊後的完整圖片視窗 */
   #modal { position: fixed; inset: 0; background: rgba(0,0,0,.7); display: none; align-items: center; justify-content: center; z-index: 2000; padding: 16px; }
   #modal.open { display: flex; }
@@ -44,7 +51,7 @@
   #modal .text p { margin: 0; line-height: 1.6; color: #333; }
   #close { position: absolute; z-index: 3; top: 8px; right: 8px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: rgba(0,0,0,.6); color: #fff; font-size: 22px; line-height: 1; cursor: pointer; }
   #close:hover { background: rgba(0,0,0,.85); }
-
+ 
   /* 多張圖片：前後按鈕與張數 */
   #modal .stage { position: relative; }
   .nav { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 56px; border: 0; background: rgba(0,0,0,.45); color: #fff; font-size: 28px; line-height: 1; cursor: pointer; z-index: 2; }
@@ -52,7 +59,7 @@
   .nav.prev { left: 0; border-radius: 0 8px 8px 0; }
   .nav.next { right: 0; border-radius: 8px 0 0 8px; }
   .counter { position: absolute; left: 10px; bottom: 10px; z-index: 2; background: rgba(0,0,0,.6); color: #fff; font-size: 12px; padding: 2px 8px; border-radius: 10px; }
-
+ 
   /* 手機：選單移到上方 */
   @media (max-width: 640px) {
     #app { flex-direction: column; }
@@ -63,82 +70,118 @@
 </style>
 </head>
 <body>
-
+ 
 <div id="app">
   <div id="sidebar">
-    <h1>都市走讀觀察紀錄</h1>
+    <h1>都市設計與美學地圖</h1>
     <div id="menu"></div>
   </div>
   <div id="map"></div>
 </div>
-
+ 
 <div id="modal">
   <div class="box">
     <button id="close" aria-label="關閉">×</button>
     <div id="modal-content"></div>
   </div>
 </div>
-
+ 
 <script>
-/* ============================================================
-   1. 分類設定（顏色、名稱）
-   ============================================================ */
-const CATEGORIES = {
-  elements: { label: "五元素", color: "#2563eb" },  // 藍
-  beauty:   { label: "美麗",   color: "#e11d85" },  // 桃紅
-  ugly:     { label: "醜陋",   color: "#d97706" }   // 橘
-};
 
-/* 左側選單的結構：group 可以有子項目 */
+const BLUE = "#2563eb";
+ 
+const CATEGORIES = {
+  // ---- 五元素（Kevin Lynch 的城市意象五元素）----
+  paths: {
+    group: "五元素", label: "通道 Paths", color: BLUE,
+    // 簡單的道路：透視的兩條路緣 + 中線虛線
+    icon: '<path d="M6 21L10 3M18 21L14 3"/><path d="M12 20v-3M12 14v-3M12 8v-3"/>'
+  },
+  edges: {
+    group: "五元素", label: "邊界 Edges", color: BLUE,
+    // 牆壁：磚牆
+    icon: '<rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 9.7H21M3 14.3H21M12 5V9.7M8 9.7V14.3M16 9.7V14.3M12 14.3V19"/>'
+  },
+  districts: {
+    group: "五元素", label: "區域 Districts", color: BLUE,
+    // 土地、方塊：等角的立體方塊
+    icon: '<path d="M12 4L21 9L12 14L3 9Z"/><path d="M3 9V14L12 19L21 14V9M12 14V19"/>'
+  },
+  nodes: {
+    group: "五元素", label: "節點 Nodes", color: BLUE,
+    // 閃亮亮的點：中心圓點 + 放射光芒
+    icon: '<circle cx="12" cy="12" r="3" fill="#fff" stroke="none"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2 2M16.4 16.4l2 2M18.4 5.6l-2 2M7.6 16.4l-2 2"/>'
+  },
+  landmarks: {
+    group: "五元素", label: "地標 Landmarks", color: BLUE,
+    // 傳統地圖的圖標：定位針
+    icon: '<path d="M12 21C12 21 5 14.5 5 9.5a7 7 0 0 1 14 0C19 14.5 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/>'
+  },
+ 
+  // ---- 美醜 ----
+  beauty: { label: "美麗", color: "#d97706" },  
+  ugly:   { label: "醜陋", color: "#6F4E37" }   
+};
+ 
+/* 左側選單的結構：有多個 cats 的就是一個群組（上面有總開關） */
 const MENU = [
-  { label: "五元素", cats: ["elements"] },
+  { label: "五元素", cats: ["paths", "edges", "districts", "nodes", "landmarks"] },
   { label: "美醜",   cats: ["beauty", "ugly"] }
 ];
 
 const PLACES = [
   /* ---------- 五元素 ---------- */
-  { cat: "elements", sub: "通道 Paths",     name: "大安森林公園", lat: 25.033341, lng: 121.537223, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map.jpg",   desc: "大安森林公園步道。" },
-  { cat: "elements", sub: "通道 Paths",     name: "文湖線（忠孝復興）", lat: 25.034711, lng: 121.548262, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/fuxing-5.jpg",      desc: "忠孝復興路口的文湖線捷運軌道。" },
-  { cat: "elements", sub: "邊界 Edges",     name: "復興北路地下道",       lat: 25.06638,  lng: 121.5443,   img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/fuxing-7.jpg",        desc: "復興北路地下道。" },
-  { cat: "elements", sub: "區域 Districts", name: "附中校園",     lat: 25.036220, lng: 121.541263, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-1.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-9.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-10.jpg"],   desc: "附中校園一隅。" },
-  { cat: "elements", sub: "區域 Districts", name: "大安森林公園", lat: 25.033341, lng: 121.537223, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-2.jpg", desc: "大安森林公園一隅。" },
-  { cat: "elements", sub: "節點 Nodes",     name: "捷運中正紀念堂站",   lat: 25.035029, lng: 121.520895, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-3.jpg",         desc: "捷運中正紀念堂站。" },
-  { cat: "elements", sub: "節點 Nodes",     name: "凱達格蘭大道圓環（東門）", lat: 25.039254, lng: 121.516776, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-08-29-3.jpg", desc: "凱達格蘭大道圓環，中間是東門（景福門）。" },
-  { cat: "elements", sub: "地標 Landmarks", name: "中正紀念堂",   lat: 25.035029, lng: 121.520895, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/xinyi-13.jpg",     desc: "中正紀念堂。" },
-  { cat: "elements", sub: "地標 Landmarks", name: "臺北 101",     lat: 25.033183, lng: 121.563759, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/xinyi-5.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/101-2.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/101-3.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/101-4.jpg"],        desc: "臺北 101，附上觀景臺風景照。" },
+  { cat: "paths", sub: "通道 Paths",     name: "大安森林公園", lat: 25.033341, lng: 121.537223, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map.jpg",   desc: "大安森林公園步道。以連續綠帶與喬木遮蔭串聯步行路徑，兼具一致性、微氣候降溫與海綿城市滲透機能。" },
+  { cat: "paths", sub: "通道 Paths",     name: "文湖線（忠孝復興）", lat: 25.041722, lng: 121.543716, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/fuxing-5.jpg",      desc: "忠孝復興路口的文湖線捷運軌道。對街道天際線與造成一定切割。" },
+  { cat: "edges", sub: "邊界 Edges",     name: "復興北路地下道",       lat: 25.06638,  lng: 121.5443,   img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/fuxing-7.jpg",        desc: "復興北路地下道。但封閉式穿越也強化了車本位邊界，削弱地面層步行連續性。" },
+  { cat: "edges", sub: "邊界 Edges",     name: "國家鐵道博物館",       lat: 25.045336,  lng: 121.560442,   imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-11.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-12.jpg"],        desc: "復興北路地下道。以歷史紋理保存與空間再利用為核心，讓既有工業遺構轉化為具文化厚度的都市邊界。" },
+  { cat: "districts", sub: "區域 Districts", name: "附中校園",     lat: 25.034558, lng: 121.540713, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-1.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-9.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-10.jpg"],   desc: "附中校園一隅。校舍量體與植栽形成明確區域認同，新舊建築並列時更仰賴秩序與退縮來維持整體和諧。" },
+  { cat: "districts", sub: "區域 Districts", name: "大安森林公園", lat: 25.033341, lng: 121.537223, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-2.jpg", desc: "大安森林公園一隅。高完整度的自然綠地區塊，有效緩解都市熱島效應並提供高可及性的公共休憩場域。" },
+  { cat: "nodes", sub: "節點 Nodes",     name: "捷運中正紀念堂站",   lat: 25.033838, lng: 121.517761, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-3.jpg",         desc: "捷運中正紀念堂站，大眾運輸轉乘節點。" },
+  { cat: "nodes", sub: "節點 Nodes",     name: "凱達格蘭大道圓環（東門）", lat: 25.039254, lng: 121.516776, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-08-29-3.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/xinyi-11.jpg"], desc: "凱達格蘭大道圓環，中間是東門（景福門）。以歷史城門作為視覺焦點與軸線收束，強化生動性與場所記憶。" },
+  { cat: "landmarks", sub: "地標 Landmarks", name: "中正紀念堂",   lat: 25.034678, lng: 121.521731, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/xinyi-13.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-13.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/xinyi-14.jpg"],     desc: "中正紀念堂。對稱構圖與宏偉尺度建立強烈秩序與儀式感，搭配廣場開闊視距突顯地標性。" },
+  { cat: "landmarks", sub: "地標 Landmarks", name: "臺北 101",     lat: 25.033183, lng: 121.563759, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/101-8.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/101-2.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/101-3.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/101-4.jpg"],        desc: "臺北 101，附上觀景臺風景照。" },
 
   /* ---------- 美麗 ---------- */
-  { cat: "beauty", name: "附中演奏廳",       lat: 25.0340613, lng: 121.5416817, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-5.jpg",   desc: "附中演奏廳。" },
-  { cat: "beauty", name: "總統府",           lat: 25.039999,  lng: 121.5068884, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-08-29-5.jpg",   desc: "總統府。" },
-  { cat: "beauty", name: "臺北文創大樓",         lat: 25.0436785, lng: 121.5607001, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-09-05-2.jpg", desc: "臺北文創大樓，內有知名的松菸誠品。" },
-  { cat: "beauty", name: "國家圖書館",       lat: 25.0385088, lng: 121.5151598, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-09-09.jpg",            desc: "國家圖書館，內部挑高，光線自然洩下，視野開闊。" },
-  { cat: "beauty", name: "陶朱隱園、富邦 A25", lat: 25.039005, lng: 121.568255,  img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20260816-3.jpg",     desc: "陶朱隱園、富邦 A25。" },
-  { cat: "beauty", name: "台灣台北聖殿",     lat: 25.0311419, lng: 121.5272078, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/aiguo-3.jpg",         desc: "台灣台北聖殿。" },
-  { cat: "beauty", name: "敦南藝術館", lat: 25.0281216, lng: 121.5484066, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-09-15-4.jpg",  desc: "敦南藝術館，屋頂裝飾耀眼奪目。" },
-  { cat: "beauty", name: "復興南路",         lat: 25.0308811, lng: 121.5438644, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/fuxing-3.jpg",    desc: "" },
-  // diamond tower（還沒有座標，補上後取消註解）
-  // { cat: "beauty", name: "Diamond Tower", lat: 0, lng: 0, img: "/diamond-tower.jpg", desc: "" },
-  // 信義聯勤（還沒有座標，補上後取消註解）
-  // { cat: "beauty", name: "信義聯勤", lat: 0, lng: 0, img: "/xinyi-jlc.jpg", desc: "" },
+  { cat: "beauty", name: "附中演奏廳",       lat: 25.036650, lng: 121.540587, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-5.jpg",   desc: "量體與機能定位明確，在既有校園紋理中透過聚焦的文化界面提升視覺質感。" },
+  { cat: "beauty", name: "總統府",           lat: 25.040024,  lng: 121.512198, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-08-29-5.jpg",   desc: "高度對稱、比例嚴謹與立面細部重複構成強烈的統一性與歷史代表性。" },
+  { cat: "beauty", name: "臺北文創大樓",         lat: 25.0436785, lng: 121.5607001, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-09-05-2.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/eslite-5.jpg"], desc: "內有知名的松菸誠品。透過立面分節與開放底層整合文化商業，兼顧變化性與公共可及性。" },
+  { cat: "beauty", name: "國家圖書館",       lat: 25.037591, lng: 121.516608, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-09-09-3.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-09-09.jpg"],            desc: "內部挑高，光線自然洩下，視野開闊。" },
+  { cat: "beauty", name: "陶朱隱園、富邦 A25", lat: 25.039005, lng: 121.568255,  img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20260816-3.jpg",     desc: "以旋轉／退縮量體與立體綠化回應微氣候，在變化性與高密度美學間尋求平衡。" },
+  { cat: "beauty", name: "台灣台北聖殿",     lat: 25.0311419, lng: 121.5272078, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/aiguo-3.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/jinshan-2.jpg"],         desc: "純淨色彩與垂直向心造型形成高度一致性與神聖感，在街區中具鮮明辨識度。" },
+  { cat: "beauty", name: "敦南藝術館", lat: 25.0281216, lng: 121.5484066, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-09-15-4.jpg",  desc: "屋頂裝飾耀眼奪目。以聚焦的視覺亮點提升生動性，惟需注意與周圍街廓色彩的和諧度。" },
+  { cat: "beauty", name: "復興南路",         lat: 25.0308811, lng: 121.5438644, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/fuxing-3.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/fuxing-1.jpg"],    desc: "行道樹韻律與道路軸線帶來連貫視覺節奏，展現街道尺度下較為舒展的綠意秩序。" },
+  { cat: "beauty", name: "松山機場",         lat: 25.0622906, lng: 121.5508578, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-09-15-7.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/guangfu4.jpg"],    desc: "" },
+  { cat: "beauty", name: "國家音樂廳",       lat: 25.036982, lng: 121.519132, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/xinyi-10.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-10-04.jpg"],            desc: "" },
+  { cat: "beauty", name: "華山 1914 文創園區",       lat: 25.043925, lng: 121.529241, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/jinshan-5.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/jinshan-6.jpg"],            desc: "" },
 
   /* ---------- 醜陋 ---------- */
-  { cat: "ugly", name: "中正紀念堂（地面積水）", lat: 25.035029,  lng: 121.520895,  img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-6.jpg",     desc: "中正紀念堂，地面積水。" },
-  { cat: "ugly", name: "建國高架（行天宮）",     lat: 25.0579703, lng: 121.5365019, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-7.jpg", desc: "民生東路與建國高架口，高架橋阻礙視線。" },
-  { cat: "ugly", name: "附中老校舍",             lat: 25.036220,  lng: 121.541263,  img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-8.jpg",  desc: "附中老校舍。" },
-  { cat: "ugly", name: "松江路",                 lat: 25.0610739, lng: 121.533349,  img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-11-24-3.jpg",     desc: "松江路上老房屋。" },
-  { cat: "ugly", name: "松仁路",                 lat: 25.0227414, lng: 121.5705235, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20260816.jpg",   desc: "松仁路上老房屋。" },
-  { cat: "ugly", name: "中華路",                 lat: 25.0246482, lng: 121.5085216, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/chunghua-2.jpg",  desc: "中華路上老社區，選舉帆布廣告給人壓迫感。" },
-  { cat: "ugly", name: "福德街",                 lat: 25.0397553, lng: 121.5893164, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/xinyi-3.jpg",     desc: "福德街上老房屋。" }
+  { cat: "ugly", name: "中正紀念堂（地面積水）", lat: 25.036231,  lng: 121.518858,  img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-6.jpg",     desc: "排水與海綿透水機能不足導致地表積水，削弱莊嚴景觀的完整性與使用品質。" },
+  { cat: "ugly", name: "建國高架（行天宮）",     lat: 25.0579703, lng: 121.5365019, img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-7.jpg", desc: "民生東路與建國高架口，高架橋阻礙視線。車本位立體構造壓縮街道峽谷與天空視廊，形成明顯的視覺阻隔。" },
+  { cat: "ugly", name: "附中老校舍",             lat: 25.036220,  lng: 121.541263,  imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-8.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-14.jpg", "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/taipei-map-15.jpg"],  desc: "立面老化與維護缺口反映破敗感，凸顯防災更新與空間美質修復的必要性。" },
+  { cat: "ugly", name: "松江路",                 lat: 25.0610739, lng: 121.533349,  img: "https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/2026-11-24-3.jpg",     desc: "松江路上老房屋。外掛設備、立面拼貼與屋況落差削弱整體秩序，呈現典型的街道凌亂與老化。" },
+  { cat: "ugly", name: "松仁路",                 lat: 25.0227414, lng: 121.5705235, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20260816.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/20260816-1.jpg"],   desc: "松仁路上老房屋。缺乏立面與色彩管制導致視覺零碎，與周邊現代開發形成較強的失調對比。" },
+  { cat: "ugly", name: "中華路",                 lat: 25.0246482, lng: 121.5085216, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/chunghua-2.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/chunghua-1.jpg"],  desc: "中華路上老社區，選舉帆布廣告給人壓迫感，干擾建築比例與天際線，加劇視覺雜訊與壓迫。" },
+  { cat: "ugly", name: "福德街",                 lat: 25.0397553, lng: 121.5893164, imgs: ["https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/xinyi-3.jpg","https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/xinyi-2.jpg"],     desc: "福德街上老房屋，管線、違章、加蓋與窄巷尺度交織，呈現高密度老舊街區常見的凌亂與微氣候悶熱感。" }
 ];
 
-/* ============================================================
-   3. 以下是程式邏輯，一般不用改
-   ============================================================ */
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
 
-// 地圖
+// 圓形圖示（選單與地圖共用）
+function badge(cat, size) {
+  const g = Math.round(size * 0.62);
+  return '<span class="badge" style="width:' + size + 'px;height:' + size + 'px;background:' + cat.color + '">' +
+    '<svg viewBox="0 0 24 24" width="' + g + '" height="' + g + '" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+    cat.icon + '</svg></span>';
+}
+
+// 舊資料相容：cat: "elements" + sub: "通道 Paths" 這種寫法會自動轉成新分類
+const SUB_TO_CAT = [["通道", "paths"], ["邊界", "edges"], ["區域", "districts"], ["節點", "nodes"], ["地標", "landmarks"]];
+
 // 網址加上 ?embed=1 時為「嵌入文章」模式：滾輪不會劫持頁面捲動，點一下地圖後才啟用滾輪縮放
 const EMBED = new URLSearchParams(location.search).has("embed");
+
+// 地圖
 const map = L.map("map", { scrollWheelZoom: !EMBED }).setView([25.04, 121.54], 13);
 if (EMBED) {
   map.on("click focus", () => map.scrollWheelZoom.enable());
@@ -150,7 +193,7 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 }).addTo(map);
 
 // 座標完全相同的點（例如中正紀念堂同時屬於好幾類）會自動錯開一點點，避免疊在一起
-const OFFSET = 0.00018;               // 約 20 公尺
+const OFFSET = 0.00027;               // 約 30 公尺
 const seen = {};
 function spread(p) {
   const key = p.lat.toFixed(5) + "," + p.lng.toFixed(5);
@@ -167,6 +210,10 @@ Object.keys(CATEGORIES).forEach(k => { layers[k] = L.layerGroup().addTo(map); co
 
 const allLatLngs = [];
 PLACES.forEach(p => {
+  if (p.cat === "elements") {
+    const m = SUB_TO_CAT.find(([key]) => (p.sub || "").includes(key));
+    if (m) p.cat = m[1];
+  }
   p.imgs = p.imgs || (p.img ? [p.img] : []);   // 統一成陣列：img 單張、imgs 多張都可以
   const cat = CATEGORIES[p.cat];
   if (!cat) { console.warn("未知分類：", p); return; }
@@ -174,21 +221,28 @@ PLACES.forEach(p => {
   allLatLngs.push(ll);
   counts[p.cat]++;
 
-const marker = L.circleMarker(ll, {
-  radius: 13.5, color: "#fff", weight: 3, fillColor: cat.color, fillOpacity: 1   // radius 9 → 13.5（外框 weight 2 → 3 讓比例一致）
-});
+  let marker;
+  if (cat.icon) {
+    // 五元素：圓形底 + 白色線條圖示
+    marker = L.marker(ll, {
+      icon: L.divIcon({ className: "el-marker", html: badge(cat, 32), iconSize: [32, 32], iconAnchor: [16, 16] })
+    });
+  } else {
+    // 美麗／醜陋：單純圓點
+    marker = L.circleMarker(ll, { radius: 13.5, color: "#fff", weight: 3, fillColor: cat.color, fillOpacity: 1 });
+    marker.on("mouseover", () => marker.setRadius(18));
+    marker.on("mouseout",  () => marker.setRadius(13.5));
+  }
 
   const thumb = p.thumb || p.imgs[0];          // 預覽固定用第一張
   const previewHtml =
     '<div class="preview">' +
       (thumb ? '<img src="' + esc(thumb) + '" alt="">' : '<div class="noimg">尚無圖片</div>') +
       '<b>' + esc(p.name) + '</b>' +
-      (p.sub ? '<small>' + esc(p.sub) + '</small>' : '<small>' + esc(cat.label) + '</small>') +
+      '<small>' + esc(p.sub || cat.label) + '</small>' +
     '</div>';
 
-marker.bindTooltip(previewHtml, { direction: "top", offset: [0, -12], className: "preview" });  // 原本 [0, -8]
-marker.on("mouseover", () => marker.setRadius(18));    // 原本 12
-marker.on("mouseout",  () => marker.setRadius(13.5));  // 原本 9，要和上面的 radius 一致
+  marker.bindTooltip(previewHtml, { direction: "top", offset: [0, cat.icon ? -18 : -12], className: "preview" });
   marker.on("click", () => openModal(p, cat));
   marker.addTo(layers[p.cat]);
 });
@@ -202,10 +256,10 @@ MENU.forEach(group => {
   wrap.className = "group";
 
   const cbs = [];
-  const addRow = (container, label, color, cats, count) => {
+  const addRow = (container, label, cat, count) => {
     const row = document.createElement("label");
-    row.innerHTML = '<input type="checkbox" checked>' +
-      (color ? '<span class="dot" style="background:' + color + '"></span>' : "") +
+    const mark = !cat ? "" : cat.icon ? badge(cat, 22) : '<span class="dot" style="background:' + cat.color + '"></span>';
+    row.innerHTML = '<input type="checkbox" checked>' + mark +
       '<span>' + esc(label) + '</span>' +
       (count != null ? '<span class="count">' + count + '</span>' : "");
     container.appendChild(row);
@@ -215,11 +269,11 @@ MENU.forEach(group => {
   if (group.cats.length === 1) {
     // 單一分類：一個勾選框
     const k = group.cats[0];
-    const cb = addRow(wrap, CATEGORIES[k].label, CATEGORIES[k].color, [k], counts[k]);
+    const cb = addRow(wrap, CATEGORIES[k].label, CATEGORIES[k], counts[k]);
     cb.addEventListener("change", () => setLayer(k, cb.checked));
   } else {
     // 群組：上面一個總開關，下面多個子項目
-    const parent = addRow(wrap, group.label, null, group.cats, null);
+    const parent = addRow(wrap, group.label, null, null);
     const kids = document.createElement("div");
     kids.className = "children";
     wrap.appendChild(kids);
@@ -230,7 +284,7 @@ MENU.forEach(group => {
       parent.indeterminate = on > 0 && on < cbs.length;
     };
     group.cats.forEach(k => {
-      const cb = addRow(kids, CATEGORIES[k].label, CATEGORIES[k].color, [k], counts[k]);
+      const cb = addRow(kids, CATEGORIES[k].label, CATEGORIES[k], counts[k]);
       cbs.push(cb);
       cb.addEventListener("change", () => { setLayer(k, cb.checked); refreshParent(); });
     });
@@ -249,19 +303,19 @@ function setLayer(k, on) {
 // 點擊後的視窗
 const modal = document.getElementById("modal");
 const modalContent = document.getElementById("modal-content");
-
 let current = null, idx = 0;
 
 function openModal(p, cat) {
   current = p; idx = 0;
   const n = p.imgs.length;
+  const tag = cat.group ? cat.group + "・" + cat.label : (p.sub ? cat.label + "・" + p.sub : cat.label);
   modalContent.innerHTML =
     '<div class="stage">' +
       (n ? '<img id="m-img" alt="' + esc(p.name) + '">' : '<div class="noimg">尚無圖片</div>') +
       (n > 1 ? '<button class="nav prev" aria-label="上一張">‹</button><button class="nav next" aria-label="下一張">›</button><span class="counter" id="m-count"></span>' : '') +
     '</div>' +
     '<div class="text">' +
-      '<span class="tag" style="background:' + cat.color + '">' + esc(p.sub ? cat.label + "・" + p.sub : cat.label) + '</span>' +
+      '<span class="tag" style="background:' + cat.color + '">' + esc(tag) + '</span>' +
       '<h2>' + esc(p.name) + '</h2>' +
       '<p>' + (p.desc ? esc(p.desc) : '（尚未填寫說明）') + '</p>' +
     '</div>';
