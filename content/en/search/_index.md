@@ -1,5 +1,5 @@
 ---
-title: "搜尋"
+title: "search"
 layout: "search"
 
 outputs:

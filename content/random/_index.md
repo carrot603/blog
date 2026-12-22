@@ -1,5 +1,5 @@
 ---
-title: "隨機漫步"
+title: "隨機"
 layout: "list"
 type: "random"
 ---
