@@ -10,10 +10,11 @@ tags = ["about","blog"]
 
 <img src="/favicon.png" style="width: 128px; max-width: 100%; height: auto;" alt="蘿蔔像素畫">
 
-其實當初生成 favicon 時，就有現成的 32x32 版本了。不過那個糊到爸媽都認不出來（？還是畫大一點比較好加工。
+其實當初生成 favicon 時，就有現成的 32x32 版本了。不過那個糊到連爸媽都認不出來（？還是畫大一點比較好加工。
 
 打鐵趁熱，畫了一張[卡牌](https://yangbear.bearblog.dev/toranpu-no-himitsu/)，抽到的人可以享有一年份的免費蘿蔔🥕（這樣是好事還是壞事呢？）
 
-為了畫字母苦惱許久！一查才發現有 [Pixel Font Generator](https://spritelab.dev/tools/pixel-font-generator)，非常方便。歡迎想帶我繼續入坑的人，推薦更多工具給我。
 
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/pixel-kumacard.jpg" alt="蘿蔔像素畫">
+
+為了畫字母苦惱許久！一查才發現有 [Pixel Font Generator](https://spritelab.dev/tools/pixel-font-generator)，非常方便。歡迎想帶我繼續入坑的人，推薦更多工具給我。
