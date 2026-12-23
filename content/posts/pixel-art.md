@@ -2,7 +2,7 @@
 date = '2026-12-23T16:20:00+08:00'
 draft = false
 title = 'Pixel Art'
-tags = ["about","blog"]
+tags = ["about","blog","pixel"]
 +++
 <img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/pixel.jpg" style="width: 256px; max-width: 100%; height: auto;" alt="蘿蔔像素畫">
 
