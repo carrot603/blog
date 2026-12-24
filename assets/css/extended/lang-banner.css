@@ -113,7 +113,7 @@
   font-size: 0.88rem;
   font-weight: 500;
   font-family: inherit;
-  color: #1a73e8;
+  color: #66b2ff;
   cursor: pointer;
   text-decoration: none;
 }
@@ -130,8 +130,8 @@
 .lang-banner-close {
   position: static;
   transform: none;
-  width: 26px;
-  height: 26px;
+  width: 44px;
+  height: 44px;
   display: inline-flex;
   align-items: center;
   justify-content: center;

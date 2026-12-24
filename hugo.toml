@@ -38,7 +38,7 @@ defaultContentLanguageInSubdir = false
   term = ["HTML"]
 
 [params]
-
+  description = "你好我是蘿蔔，這裡是一個關於日常、音樂和閱讀的部落格"
   displayFullLangName = true
   defaultTheme = "dark"
   ShowReadingTime = true   
