@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>404 · 種植中</title>
+<meta name="robots" content="noindex">
+<script>
+  /* 跟著主站的深淺色切換（PaperMod 把偏好存在 localStorage 的 pref-theme）；沒有偏好就跟系統 */
+  try { var pt = localStorage.getItem("pref-theme"); if (pt === "dark" || pt === "light") document.documentElement.setAttribute("data-theme", pt); } catch (e) {}
+</script>
 <style>
   /* 變數沿用站上的 --theme / --primary / --secondary / --border，沒有時使用下方預設值 */
   :root {
@@ -13,6 +18,8 @@
     --line: var(--border, #dcdcdc);
     --hole: #1b1b1b;
     --hole-inner: #000;
+    --carrot: #ff8a3d;
+    --leaf: #67a354;
     --accent: #e5484d;
   }
   .dark, :root[data-theme="dark"] {
@@ -61,10 +68,16 @@
     stroke-linecap: round;
     stroke-linejoin: round;
     stroke-dasharray: 9 8;
-    animation: march 1.6s linear infinite;
   }
   .dash.thin { stroke-width: 2; stroke-dasharray: 5 7; }
+  /* 蘿蔔：靜態虛線外觀；想要實心版本，把 <g class="radish"> 改成 <g class="radish solid"> */
+  .dash.body { fill: var(--carrot); fill-opacity: .16; stroke: var(--carrot); }
+  .dash.lobe { fill: var(--leaf); fill-opacity: .16; stroke: var(--leaf); }
+  .dash.vein { stroke: var(--leaf); }
+  .dash.wrinkle { stroke: var(--carrot); }
   .dash.red { stroke: var(--accent); }
+  .solid .dash { stroke-dasharray: none; fill-opacity: 1; }
+  .solid .dash.thin { display: none; }
   .digit {
     font: 700 170px/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
     fill: none;
@@ -72,7 +85,6 @@
     stroke-width: 3;
     stroke-dasharray: 10 9;
     stroke-linejoin: round;
-    animation: march 2.4s linear infinite;
   }
   .ground { stroke: var(--fg); stroke-width: 3; stroke-linecap: round; fill: none; }
   .soil { stroke: var(--fg2); stroke-width: 2.5; stroke-linecap: round; fill: none; }
@@ -80,19 +92,6 @@
   .hole-inner { fill: var(--hole-inner); }
   .hole-front { fill: var(--hole); }
   .rim { fill: none; stroke: var(--fg); stroke-width: 3; stroke-linecap: round; }
-
-  .radish { transform-origin: 300px 250px; animation: bob 3.2s ease-in-out infinite; }
-  .leaf { transform-origin: 300px 142px; animation: sway 4s ease-in-out infinite; }
-  .leaf.l2 { animation-delay: -1.3s; }
-  .leaf.l3 { animation-delay: -2.6s; }
-  .sprout { transform-origin: bottom; animation: sway 3.5s ease-in-out infinite; }
-
-  @keyframes march { to { stroke-dashoffset: -34; } }
-  @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
-  @keyframes sway { 0%,100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
-  @media (prefers-reduced-motion: reduce) {
-    * { animation: none !important; }
-  }
 
   h1 { margin: 4px 0 8px; font-size: 1.5rem; letter-spacing: .02em; }
   p { margin: 0 0 22px; color: var(--fg2); line-height: 1.7; font-size: .98rem; }
@@ -104,14 +103,13 @@
     color: var(--fg);
     text-decoration: none;
     font-size: .95rem;
-    transition: background .2s, color .2s, border-style .2s;
   }
   a.back:hover { background: var(--fg); color: var(--bg); border-style: solid; }
 </style>
 </head>
 <body>
 <main class="wrap">
-  <svg viewBox="0 0 600 340" role="img" aria-label="404：一個洞，旁邊有一顆虛線畫成的蘿蔔，這裡還在種植中">
+  <svg viewBox="0 0 600 340" role="img" aria-label="404：一個洞，洞口冒出一根用虛線畫成的蘿蔔，這裡還在種植中">
     <defs>
       <!-- 蘿蔔只顯示在洞口前緣以上，看起來像從洞裡長出來 -->
       <clipPath id="above">
@@ -134,23 +132,22 @@
     <!-- 蘿蔔 -->
     <g clip-path="url(#above)">
       <g class="radish">
-        <!-- 葉子 -->
+        <!-- 身體（依 logo 描出輪廓） -->
+        <path class="dash body" d="M294.1 94.4 L293.7 94.8 L290.3 94.8 L289.9 95.3 L287.8 95.3 L287.4 95.7 L281.9 96.1 L281.5 96.5 L280.3 96.5 L277.3 97.8 L276.1 97.8 L275.6 98.2 L272.3 99.0 L271.0 99.9 L270.2 99.9 L268.9 100.7 L268.1 100.7 L259.7 105.3 L256.7 108.3 L256.3 108.3 L253.0 111.6 L252.5 112.5 L251.7 112.9 L250.9 114.6 L249.2 116.3 L248.8 117.5 L247.9 118.4 L245.0 124.2 L245.0 125.1 L244.1 126.3 L243.7 128.9 L242.9 130.5 L242.5 133.9 L242.0 134.3 L242.0 136.4 L241.6 136.8 L241.6 140.2 L241.2 140.6 L241.2 142.7 L240.8 143.1 L240.8 155.3 L241.2 155.7 L241.2 163.3 L241.6 163.7 L241.6 167.9 L242.0 168.3 L242.0 170.9 L242.5 171.3 L242.5 173.8 L242.9 174.2 L243.3 179.7 L243.7 180.1 L243.7 181.8 L244.1 182.2 L244.1 183.9 L244.6 184.3 L245.0 188.5 L245.8 190.2 L245.8 191.9 L246.2 192.3 L246.2 194.0 L246.7 194.4 L247.1 198.6 L248.3 201.5 L248.3 202.8 L248.8 203.2 L248.8 204.5 L249.2 204.9 L249.2 206.6 L249.6 207.0 L249.6 208.2 L250.0 208.7 L250.0 209.9 L250.4 210.3 L251.3 215.0 L252.5 217.9 L252.5 219.2 L253.0 219.6 L253.4 222.1 L254.6 225.0 L254.6 226.3 L255.1 226.7 L255.5 228.8 L256.3 230.1 L257.2 233.9 L258.0 235.1 L258.4 237.2 L259.3 238.5 L260.1 241.8 L260.9 243.1 L260.9 243.9 L261.4 244.4 L261.8 246.5 L262.6 247.7 L262.6 248.6 L263.5 249.8 L263.5 250.7 L271.4 266.6 L272.3 267.5 L277.3 275.4 L278.6 276.7 L278.6 277.1 L285.7 284.3 L288.2 285.5 L289.1 286.4 L289.9 286.4 L292.0 287.6 L292.9 287.6 L294.5 288.5 L301.7 289.3 L302.1 288.9 L304.2 288.9 L304.6 288.5 L305.9 288.5 L308.8 286.8 L309.7 286.8 L311.3 285.9 L313.9 283.8 L314.3 283.8 L317.2 280.9 L317.6 280.9 L318.5 279.6 L318.9 279.6 L318.9 279.2 L320.6 277.5 L320.6 277.1 L321.8 275.9 L321.8 275.4 L323.1 274.2 L323.9 272.5 L325.6 270.8 L326.0 269.6 L326.9 268.7 L328.1 265.8 L329.0 264.9 L331.1 260.3 L331.9 259.5 L332.8 257.8 L332.8 257.0 L334.9 253.2 L334.9 252.3 L337.8 246.5 L337.8 245.6 L339.1 243.1 L339.1 242.3 L339.9 241.0 L339.9 240.2 L340.3 239.7 L342.0 233.9 L342.8 232.6 L342.8 231.8 L343.3 231.3 L343.3 230.5 L343.7 230.1 L343.7 229.2 L344.9 226.3 L344.9 224.6 L345.4 224.2 L345.4 223.4 L346.6 220.4 L346.6 219.2 L347.9 216.2 L348.3 213.3 L349.6 210.3 L350.0 207.0 L350.4 206.6 L350.8 204.0 L351.2 203.6 L351.2 201.9 L351.7 201.5 L351.7 199.8 L352.1 199.4 L352.1 198.2 L352.5 197.7 L352.5 196.5 L352.9 196.1 L353.3 192.3 L353.8 191.9 L353.8 190.6 L354.2 190.2 L354.2 188.5 L354.6 188.1 L354.6 186.4 L355.0 186.0 L355.0 183.9 L355.4 183.5 L355.4 181.8 L355.9 181.4 L355.9 180.1 L356.3 179.7 L356.3 177.2 L356.7 176.7 L356.7 174.6 L357.1 174.2 L357.1 170.9 L357.5 170.4 L357.5 167.5 L358.0 167.1 L358.0 163.7 L358.4 163.3 L358.4 158.7 L358.8 158.3 L358.8 143.6 L358.4 143.1 L358.4 139.4 L358.0 138.9 L358.0 135.6 L357.5 135.2 L357.5 133.5 L357.1 133.1 L357.1 131.8 L356.7 131.4 L356.7 130.5 L356.3 130.1 L354.6 124.2 L353.8 123.0 L353.8 122.1 L352.9 120.5 L352.1 119.6 L351.7 118.4 L350.8 117.5 L349.1 114.6 L347.9 113.3 L347.9 112.9 L342.0 107.0 L341.6 107.0 L340.3 105.8 L337.8 104.5 L336.5 103.2 L335.3 102.8 L334.4 102.0 L332.8 101.6 L329.0 99.5 L328.1 99.5 L325.6 98.2 L324.4 98.2 L322.7 97.4 L321.4 97.4 L321.0 96.9 L319.7 96.9 L319.3 96.5 L317.2 96.5 L315.5 95.7 L313.4 95.7 L313.0 95.3 L309.7 95.3 L309.2 94.8 L303.4 94.8 L302.9 94.4 Z"/>
+        <path class="dash thin wrinkle" d="M268 160 h14 M322 188 h12 M276 218 h10"/>
+        <!-- 葉子：左、中、右三片 -->
         <g class="leaf">
-          <path class="dash" d="M300 142 C296 105 268 80 236 66 C240 98 262 128 300 142 Z"/>
-          <path class="dash thin" d="M296 130 C284 108 266 90 246 76"/>
+          <path class="dash lobe" d="M264.7 50.7 L264.3 51.2 L263.0 51.2 L261.8 52.0 L260.9 52.0 L259.3 52.8 L255.9 55.8 L255.9 56.2 L254.2 58.3 L253.0 61.2 L253.0 62.9 L252.5 63.3 L252.5 68.4 L253.0 68.8 L253.0 70.1 L253.4 70.5 L254.2 73.8 L255.1 75.1 L255.1 75.9 L255.9 76.8 L257.6 80.1 L260.5 83.5 L260.5 83.9 L268.9 91.9 L269.8 92.3 L272.3 92.3 L272.7 91.9 L274.0 91.9 L275.6 91.1 L276.9 91.1 L277.3 90.6 L278.6 90.6 L279.4 90.2 L279.4 54.9 L276.1 53.3 L275.2 52.4 L274.4 52.4 L271.0 50.7 Z"/>
+          <path class="dash thin vein" d="M263 66 L272 88"/>
         </g>
         <g class="leaf l2">
-          <path class="dash" d="M300 142 C300 98 300 62 300 34 C318 66 318 108 300 142 Z"/>
-          <path class="dash thin" d="M300 128 V56"/>
+          <path class="dash lobe" d="M293.7 32.7 L289.5 35.2 L285.7 39.4 L282.8 45.7 L282.8 47.4 L282.4 47.8 L282.4 49.5 L281.9 49.9 L281.5 55.4 L281.1 55.8 L280.3 55.8 L279.8 55.4 L279.8 90.2 L282.4 89.8 L282.8 89.4 L289.1 89.0 L289.5 88.5 L294.1 88.5 L294.5 88.1 L308.0 88.1 L308.4 88.5 L312.6 88.5 L313.0 89.0 L314.3 89.0 L314.7 89.4 L316.8 89.4 L317.2 89.8 L318.5 89.8 L319.3 90.2 L319.3 56.2 L318.9 56.2 L318.1 55.4 L317.6 49.1 L317.2 48.6 L317.2 47.0 L316.8 46.5 L316.0 43.2 L314.3 39.8 L312.2 37.3 L312.2 36.9 L310.5 35.2 L306.3 32.7 L303.8 32.3 L303.4 31.8 L296.6 31.8 L296.2 32.3 Z"/>
+          <path class="dash thin vein" d="M300 48 V86"/>
         </g>
         <g class="leaf l3">
-          <path class="dash" d="M300 142 C304 105 332 80 364 66 C360 98 338 128 300 142 Z"/>
-          <path class="dash thin" d="M304 130 C316 108 334 90 354 76"/>
+          <path class="dash lobe" d="M335.3 50.7 L329.4 50.7 L329.0 51.2 L326.0 51.6 L321.8 53.7 L321.0 54.5 L320.6 54.5 L319.7 55.8 L319.7 90.2 L320.6 90.6 L322.7 90.6 L323.1 91.1 L325.6 91.5 L326.0 91.9 L327.3 91.9 L327.7 92.3 L329.8 92.3 L330.7 91.9 L334.0 89.0 L334.4 89.0 L334.9 88.1 L335.7 87.7 L337.8 85.2 L338.2 85.2 L338.2 84.8 L339.9 83.1 L340.7 81.4 L342.8 78.9 L343.7 76.8 L344.5 75.9 L345.4 74.3 L345.4 73.4 L346.6 70.5 L346.6 68.8 L347.0 68.4 L347.0 62.9 L346.6 62.5 L346.2 59.6 L344.5 56.6 L341.6 53.7 L338.6 52.0 L337.8 52.0 Z"/>
+          <path class="dash thin vein" d="M337 66 L328 88"/>
         </g>
-        <!-- 身體 -->
-        <path class="dash red" d="M300 140 C364 140 376 208 334 250 C318 268 308 290 300 312 C292 290 282 268 266 250 C224 208 236 140 300 140 Z"/>
-        <!-- 身體上的紋路 -->
-        <path class="dash thin" d="M262 178 C270 170 282 168 292 170 M316 190 C326 194 334 202 338 212 M278 214 C284 222 288 232 290 242"/>
       </g>
     </g>
 
@@ -159,10 +156,10 @@
     <path class="rim" d="M208 252 A92 24 0 0 0 392 252"/>
 
     <!-- 小芽 -->
-    <g class="sprout" style="transform-origin:160px 252px">
+    <g class="sprout">
       <path class="dash thin" d="M160 252 V232 M160 238 C150 236 146 228 146 222 C154 222 160 228 160 238 M160 234 C170 232 174 224 174 218 C166 218 160 224 160 234"/>
     </g>
-    <g class="sprout" style="transform-origin:448px 252px; animation-delay:-1.8s">
+    <g class="sprout">
       <path class="dash thin" d="M448 252 V236 M448 242 C440 240 437 234 437 229 C443 229 448 233 448 242"/>
     </g>
   </svg>
