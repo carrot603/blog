@@ -1,15 +1,17 @@
 +++
 date = '2027-01-30T05:00:00+08:00'
 draft = false
-title = '打破第四道牆'
+title = '打破第四面牆'
 tags = ["文字遊戲","AI","散文"]
 aiAssisted = true
 +++
 {{< wall >}}
 
+就是字面意思。
+
 <span style="display: inline-block; transform: rotate(180deg);">反過來說</span>
 
-就是字面意思。
+I'm watching you👀
 
 我最討厭兩種人：  
 第一種是話只說一半的人

@@ -36,18 +36,14 @@ https://carrot.tw/index.xml
 你也可以從這些方面了解我：
 
 [《金剛經》教我的人生智慧](/posts/diamond-sutra)  
-[數位生活](/posts/digital-life)  
-[網站大事記](log.md)  
-[商管書無用論](/posts/business-book)  
 [《追憶似水年華》](/posts/proust)  
+[《巨人思維》](/posts/bigman/)  
+[臺北走透透](/posts/taipei-trip/)  
+[數位生活](/posts/digital-life)  
 [核心思想](/posts/core-idea)  
 [北漂生活](/posts/taipei)  
-[知識圖譜](/graph)  
-[臺北走透透](/posts/taipei-trip/)  
-[開學日](/posts/2026-09-07-1)  
+[商管書無用論](/posts/business-book)  
 [/when-i-die](/posts/when-i-die)  
-[柱狀圖](/posts/word-count/)  
-[《巨人思維》](/posts/bigman/)
 
 ---
 
