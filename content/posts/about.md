@@ -2,7 +2,7 @@
 date = '2026-10-02T05:00:00+08:00'
 draft = false
 title = '關於'
-tags = ["about"]
+tags = ["about","slash pages"]
 +++
 {{< note >}}
 💡本頁面正式掛上主選單，日後將不定期更新。
@@ -37,7 +37,7 @@ https://carrot.tw/index.xml
 
 [《金剛經》教我的人生智慧](/posts/diamond-sutra)  
 [數位生活](/posts/digital-life)  
-[網站大事記](/posts/blog-milestone)  
+[網站大事記](log.md)  
 [商管書無用論](/posts/business-book)  
 [《追憶似水年華》](/posts/proust)  
 [核心思想](/posts/core-idea)  

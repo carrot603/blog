@@ -30,7 +30,7 @@ tags = ["about"]
 
 [《金剛經》教我的人生智慧](/posts/diamond-sutra)  
 [數位生活](/posts/digital-life)  
-[網站大事記](/posts/blog-milestone)  
+[網站大事記](log.md)  
 [商管書無用論](/posts/business-book)  
 [核心思想](/posts/core-idea)  
 [北漂生活](/posts/taipei)  

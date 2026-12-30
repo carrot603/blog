@@ -150,7 +150,7 @@ carrot
 - 13: 網站功能介紹
 - 14: /series
 - 16: /now
-- 18: [網站大事記](/posts/blog-milestone)
+- 18: [網站大事記](log.md)
 - 20: [/categories](/categories)
 - 22: /search
 - 27: [🥕](/posts/carrot)

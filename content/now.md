@@ -2,6 +2,7 @@
 date = '2026-06-26T06:00:00+08:00'
 draft = false
 title = '/now'
+tags = ["about","slash pages"]
 +++
 {{< note >}}
 💡 這是我的 /now 頁面，最後更新於：2026-11-01。

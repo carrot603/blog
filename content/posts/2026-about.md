@@ -36,7 +36,7 @@ https://carrot.tw/index.xml
 你也可以從這些方面了解我：
 
 [數位生活](/posts/digital-life)  
-[網站大事記](/posts/blog-milestone)  
+[網站大事記](log.md)  
 [《金剛經》教我的人生智慧](/posts/diamond-sutra)  
 [核心思想](/posts/core-idea)  
 [/when-i-die](/posts/when-i-die)  
