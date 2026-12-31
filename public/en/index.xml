@@ -1,4 +1,153 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Carrot Blog</title><link>http://localhost:1313/en/</link><description>Recent content on Carrot Blog</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 26 Dec 2026 07:30:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml"/><item><title>Pixel Art</title><link>http://localhost:1313/en/posts/pixel-art/</link><pubDate>Sat, 26 Dec 2026 07:30:00 +0800</pubDate><guid>http://localhost:1313/en/posts/pixel-art/</guid><description>&lt;img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/pixel.jpg" style="width: 256px; max-width: 100%; height: auto;" alt="carrot pixel art">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Carrot Blog</title><link>http://localhost:1313/en/</link><description>Recent content on Carrot Blog</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 06 Jan 2027 05:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml"/><item><title>Slash Pages</title><link>http://localhost:1313/en/posts/slash-pages/</link><pubDate>Fri, 01 Jan 2027 07:30:00 +0800</pubDate><guid>http://localhost:1313/en/posts/slash-pages/</guid><description>&lt;p>㊗️ Happy New Year everyone! 🎊 Here is my challenge for this January: &lt;strong>one new page every day&lt;/strong>!&lt;/p>
+&lt;p>Inspired by &lt;a href="https://slashpages.net/">slash pages&lt;/a>, here is a breakdown of each category:&lt;/p>
+&lt;img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/slashpages.gif" alt="slash pages">
+&lt;div id="custom-toc">&lt;/div>
+&lt;h1 id="about">/about&lt;/h1>
+&lt;p>Basic info about you, such as:&lt;/p>
+&lt;ul>
+&lt;li>&lt;code>/contect&lt;/code> Contact details&lt;/li>
+&lt;li>&lt;code>/hello&lt;/code> Say hi!&lt;/li>
+&lt;li>&lt;code>/guy&lt;/code> &lt;code>/girl&lt;/code> &lt;code>/your-pronoun-here&lt;/code> Your pronouns&lt;/li>
+&lt;li>&lt;code>/languages&lt;/code> Languages you speak&lt;/li>
+&lt;li>&lt;code>/questions&lt;/code> or &lt;code>/FAQ&lt;/code> Frequently asked questions&lt;/li>
+&lt;li>&lt;code>/where&lt;/code> Where you live, or places you&amp;rsquo;ve been (a map works great here)&lt;/li>
+&lt;li>&lt;code>/why&lt;/code> Why did you build this site? What do you care about most?&lt;/li>
+&lt;/ul>
+&lt;p>Going a bit deeper into who you are:&lt;/p>
+&lt;ul>
+&lt;li>&lt;a href="https://slashai.page/">&lt;code>/ai&lt;/code>&lt;/a> Your AI usage guidelines and attitude toward machines&lt;/li>
+&lt;li>&lt;code>/canon&lt;/code> Things that shaped who you are&lt;/li>
+&lt;li>&lt;a href="https://shellsharks.com/chipotle">&lt;code>/Chipotle&lt;/code>&lt;/a> I feel like that&amp;rsquo;s just a metonymy—a broader &lt;code>/eat&lt;/code> works just as well. For example, I don&amp;rsquo;t eat spicy or fried food. I love matcha, and of course carrots 🥕&lt;/li>
+&lt;li>&lt;code>/community&lt;/code> Communities you&amp;rsquo;re part of and the values they stand for. Undoubtfully I support &lt;a href="https://blogblog.club/party/">BBP&lt;/a> 🥳&lt;/li>
+&lt;li>&lt;a href="https://indieweb.org/hat">&lt;code>/hats&lt;/code>&lt;/a> Hat collection. You can swap it for whatever you love—for me, it could be &lt;code>/CDs&lt;/code> or &lt;a href="https://alicehsu.blog/zh-tw/bookshelf/">&lt;code>/books&lt;/code>&lt;/a> (the list never ends…)&lt;/li>
+&lt;li>&lt;code>/death&lt;/code> or &lt;code>/when-i-die&lt;/code> Final wishes, and what should happen to your site afterward. I think this page is genuinely meaningful! Mine is &lt;a href="http://localhost:1313/posts/when-i-die/">here&lt;/a>&lt;/li>
+&lt;li>&lt;code>/disability&lt;/code> Physical or mental disabilities, and how they might affect you&lt;/li>
+&lt;li>&lt;a href="https://aligot-death.space/hills">&lt;code>/hills&lt;/code>&lt;/a>, started by nemecle. Similar to &lt;a href="https://blog.douchi.space/pet-peeves/#gsc.tab=0">pet peeves&lt;/a>—small quirks or stances you&amp;rsquo;d die on a hill for.&lt;/li>
+&lt;li>&lt;code>/pfp&lt;/code> Short for profile pictures, coined by &lt;a href="https://dunkirk.sh/pfp/">Kieran Klukas&lt;/a>. A timeline of every avatar you&amp;rsquo;ve ever had (feels a little too exposed, doesn&amp;rsquo;t it?)&lt;/li>
+&lt;li>&lt;code>/photo&lt;/code> or &lt;code>/pic&lt;/code> A photo gallery&lt;/li>
+&lt;li>&lt;code>/ideas&lt;/code> A place to dump scattered thoughts—one or two sentences that aren&amp;rsquo;t quite a full post yet, but still hit the mark. Or toss ideas out so others can riff on them and write something even better.&lt;/li>
+&lt;li>&lt;a href="https://chrisburnell.github.io/interests-directory/">&lt;code>/interests&lt;/code>&lt;/a> What are you into?&lt;/li>
+&lt;li>&lt;a href="https://baty.net/nope/">&lt;code>/nope&lt;/code>&lt;/a> Things you won&amp;rsquo;t do&lt;/li>
+&lt;li>&lt;a href="https://fyr.io/yep">&lt;code>/yep&lt;/code>&lt;/a> Things you will do&lt;/li>
+&lt;li>&lt;code>/tip&lt;/code> &lt;code>/pay&lt;/code> &lt;code>/coffee&lt;/code> Tip jars for creators. If anyone really can&amp;rsquo;t stop themselves from donating to me, my bank account is ##&amp;amp;&amp;amp;$&amp;amp;/&amp;amp;//… (just kidding—even reading this post already means the world to me 🥹)&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h1 id="uses">/uses&lt;/h1>
+&lt;p>Things you use, or recommendations:&lt;/p>
+&lt;ul>
+&lt;li>&lt;code>/carry&lt;/code> Everyday carry (EDC)&lt;/li>
+&lt;li>&lt;a href="https://rknight.me/defaults/">&lt;code>/defaults&lt;/code>&lt;/a> Your go-to hardware and software&lt;/li>
+&lt;li>&lt;code>/sale&lt;/code> &lt;code>/junk&lt;/code> &lt;code>/buy&lt;/code> &lt;code>/pricing&lt;/code> Personal storefront / items for sale&lt;/li>
+&lt;li>&lt;code>/wish&lt;/code> Wish list&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h1 id="roll">/roll&lt;/h1>
+&lt;p>Inputs and curated lists:&lt;/p>
+&lt;ul>
+&lt;li>&lt;code>/blogroll&lt;/code> Blogroll, which can expand into &lt;code>/bookroll&lt;/code>, &lt;code>/podroll&lt;/code>, &lt;code>/postroll&lt;/code>, and more&lt;/li>
+&lt;li>&lt;code>/feeds&lt;/code> &lt;code>/follow&lt;/code> &lt;code>/subscribe&lt;/code> Everything you subscribe to&lt;/li>
+&lt;li>&lt;code>/links&lt;/code> &lt;a href="https://christorng.idv.tw/bookmarks/">&lt;code>/bookmarks&lt;/code>&lt;/a> Though a reading log doesn&amp;rsquo;t quite equal a recommendation list, so keeping them separate feels worthwhile&lt;/li>
+&lt;li>&lt;a href="https://fyr.io/wander">&lt;code>/wander&lt;/code>&lt;/a> A recommendation list by sysadmin Matt. Love the name!&lt;/li>
+&lt;li>&lt;code>/top4&lt;/code> or &lt;code>topfour&lt;/code> Your top three favorites, plus one special pick&lt;/li>
+&lt;li>&lt;code>/til&lt;/code> Short for Today I Learned—sharing recent takeaways or things worth noting&lt;/li>
+&lt;li>&lt;a href="https://toby3d.me/en/ways/">&lt;code>/ways&lt;/code>&lt;/a> Handy tools shared by Maksim Lebedev&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h1 id="since">/since&lt;/h1>
+&lt;p>The original intent of &lt;a href="https://edleeman.co.uk/since/">/since&lt;/a> is to list habits you&amp;rsquo;ve kept up—or things you&amp;rsquo;ve stopped doing. Here are other time-related slash pages:&lt;/p>
+&lt;ul>
+&lt;li>&lt;code>/calendar&lt;/code> A personal public calendar. I mostly keep schedules in plain text, occasionally using Markdown tables, lists, or &lt;strong>bold&lt;/strong>. Still, I prefer paper calendars and am currently figuring out how to sync digital and paper. Anyway, total tangent.&lt;/li>
+&lt;li>&lt;a href="https://nownownow.com/">&lt;code>/now&lt;/code>&lt;/a> Needs no introduction!&lt;/li>
+&lt;li>&lt;code>/next&lt;/code> &lt;code>/someday&lt;/code> &lt;code>/then&lt;/code> Blogging records the past, &lt;code>/now&lt;/code> shares the present, and we also need a place to wish toward the future&lt;/li>
+&lt;li>&lt;code>/predictions&lt;/code> Predictions about the future. How soon do you think AI will rule humanity—turning everyone into high-efficiency bio-batteries, just like &lt;em>The Matrix&lt;/em>? 😎&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h1 id="domains">/domains&lt;/h1>
+&lt;p>Info about the site itself:&lt;/p>
+&lt;ul>
+&lt;li>&lt;code>/changelog&lt;/code> or &lt;code>/log&lt;/code> Site update history&lt;/li>
+&lt;li>&lt;code>/colophon&lt;/code> Where is the site hosted? Deployment pipeline? Markup, visual identity, typography, and more&lt;/li>
+&lt;li>&lt;code>/elsewhere&lt;/code> or &lt;code>/appearances&lt;/code> Other corners of the web where you show up&lt;/li>
+&lt;li>&lt;a href="https://www.mollywhite.net/verify/">&lt;code>/verify&lt;/code>&lt;/a> Same idea—listing your handles across platforms so people know it&amp;rsquo;s really you&lt;/li>
+&lt;li>&lt;code>/sitemap&lt;/code> or &lt;a href="https://shellsharks.com/architecture">&lt;code>/architecture&lt;/code>&lt;/a> Full inventory of pages on the site&lt;/li>
+&lt;li>&lt;code>/stats&lt;/code> Short for statistics—traffic, health, and operational notes&lt;/li>
+&lt;li>&lt;code>/self-hosting&lt;/code> &lt;code>/self-hosted&lt;/code> &lt;code>/hosted&lt;/code> Services you self-host or manage yourself&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h1 id="others">others&lt;/h1>
+&lt;p>Other fun topics:&lt;/p>
+&lt;ul>
+&lt;li>&lt;a href="https://sebastian.tw/albums">&lt;code>/albums&lt;/code>&lt;/a> Favorite albums&lt;/li>
+&lt;li>&lt;code>/concerts&lt;/code> Concerts you&amp;rsquo;ve attended. If I tried to list every one I&amp;rsquo;ve heard, I&amp;rsquo;d never finish… maybe concerts I played myself could go here (current count: 0).&lt;/li>
+&lt;li>&lt;a href="https://indieweb.org/daylists">&lt;code>/daylists&lt;/code>&lt;/a> Spotify Daylists stats—honestly, I&amp;rsquo;m not even sure what those are&lt;/li>
+&lt;li>&lt;code>/for&lt;/code> or &lt;code>/dedication&lt;/code> Dedications and gratitude to people around you 🥰&lt;/li>
+&lt;li>&lt;code>/glossary&lt;/code> &lt;code>/lexicon&lt;/code> &lt;code>/phrased&lt;/code> Defining common words through your own values, started by &lt;a href="https://www.geedea.pro/glossary/">Eltrac&lt;/a>! Like &lt;a href="https://shuaixin.cc/Happiness-0/">what is happiness?&lt;/a> What is joy? What is the meaning of life? Who am I, really?&lt;/li>
+&lt;li>&lt;code>/green&lt;/code> or &lt;code>/environment&lt;/code> How do we take care of the planet? For me: AC set to 26°C, glass straws (actually I barely drink beverages), bringing my own utensils, turning off lights, not browsing aimlessly, not wasting data-center power, and not generating digital junk.&lt;/li>
+&lt;li>&lt;a href="https://saudade.page/">&lt;code>/saudade&lt;/code>&lt;/a> &amp;ldquo;A nostalgic or deeply melancholic longing for something or someone that was cared for or loved,&amp;rdquo; via &lt;a href="https://zh.wikipedia.org/zh-tw/Saudade">Wikipedia&lt;/a>. A space to remember what you hold dear.&lt;/li>
+&lt;li>&lt;code>/save&lt;/code> &lt;a href="https://indieweb.org/referral_link">&lt;code>/referrals&lt;/code>&lt;/a> Products or services you recommend, often with referral/discount codes&lt;/li>
+&lt;li>&lt;code>/style&lt;/code> Personal fashion or aesthetic&lt;/li>
+&lt;li>&lt;code>/posse&lt;/code> A concept promoted on the &lt;a href="https://indieweb.org/POSSE">IndieWeb&lt;/a>—&lt;strong>P&lt;/strong>ublish on your &lt;strong>O&lt;/strong>wn &lt;strong>S&lt;/strong>ite, &lt;strong>S&lt;/strong>yndicate &lt;strong>E&lt;/strong>lsewhere. Publish on your own domain first, then cross-post elsewhere so friends and readers don&amp;rsquo;t have to switch to RSS to see it.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h1 id="speical">speical&lt;/h1>
+&lt;p>Pages that feel a little extra special to me (typo kept as a wink to the original):&lt;/p>
+&lt;ul>
+&lt;li>&lt;code>/blank&lt;/code> Literally a &lt;a href="https://yangbear.bearblog.dev/jyumyou-hutatsu/">blank page&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://banjomagpi.com/caw/">&lt;code>/caw&lt;/code>&lt;/a> 🐦‍⬛&lt;/li>
+&lt;li>&lt;code>/celebrities&lt;/code> Celebrities you&amp;rsquo;ve met (hopefully I&amp;rsquo;ll become one someday too)&lt;/li>
+&lt;li>&lt;a href="https://banjomagpi.com/distance/">&lt;code>/distance&lt;/code>&lt;/a> A tree-ring-style log of running mileage 🪵&lt;/li>
+&lt;li>&lt;code>/slashes&lt;/code> All the slash pages, obviously&lt;/li>
+&lt;li>&lt;a href="https://gilest.org/notes/see-my-shoebox.html">&lt;code>/shoebox&lt;/code>&lt;/a> A box for odd little things (?&lt;/li>
+&lt;li>&lt;a href="https://fyr.io/void">&lt;code>/void&lt;/code>&lt;/a> Aaaaaa!!&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;p>If any of these catch your eye, feel free to add them to your own site. Looks like I won&amp;rsquo;t run out of topics for the next month 😆&lt;/p>
+&lt;style>
+#custom-toc {
+background-color: var(--theme, #f5f5f5);
+border-left: 4px solid #ff8a3d;
+padding: 15px 20px;
+margin: 20px 0;
+border-radius: 4px;
+}
+#custom-toc h4 { margin: 0 0 10px 0; color: inherit; }
+#custom-toc ul { list-style-type: none; padding-left: 0; margin: 0; }
+#custom-toc li { margin: 8px 0; }
+#custom-toc a { text-decoration: none; color: #ff8a3d; font-weight: 500; }
+#custom-toc a:hover { text-decoration: underline; }
+.toc-h1 { padding-left: 0px; font-size: 1.05rem; font-weight: bold; }
+.toc-h2 { padding-left: 15px; font-size: 1rem; }
+.toc-h3 { padding-left: 30px; font-size: 0.95rem; opacity: 0.9; }
+.toc-h4 { padding-left: 45px; font-size: 0.9rem; opacity: 0.85; }
+.toc-h5 { padding-left: 60px; font-size: 0.85rem; opacity: 0.8; }
+.toc-h6 { padding-left: 75px; font-size: 0.8rem; opacity: 0.75; }
+&lt;/style>
+&lt;script>
+document.addEventListener("DOMContentLoaded", function() {
+const tocContainer = document.getElementById("custom-toc");
+if (!tocContainer) return;
+const headers = document.querySelectorAll(".post-content h1, .post-content h2, .post-content h3, .post-content h4, .post-content h5, .post-content h6");
+if (headers.length === 0) {
+tocContainer.style.display = "none";
+return;
+}
+tocContainer.innerHTML = "&lt;h4>📋 Table of Contents&lt;/h4>&lt;ul id='toc-list'>&lt;/ul>";
+const tocList = document.getElementById("toc-list");
+headers.forEach((header, index) => {
+if (!header.id) {
+header.id = "toc-anchor-" + index;
+}
+const li = document.createElement("li");
+const a = document.createElement("a");
+a.href = "#" + header.id;
+a.textContent = header.textContent;
+const tagName = header.tagName.toLowerCase();
+li.classList.add("toc-" + tagName);
+li.appendChild(a);
+tocList.appendChild(li);
+});
+});
+&lt;/script></description></item><item><title>Pixel Art</title><link>http://localhost:1313/en/posts/pixel-art/</link><pubDate>Sat, 26 Dec 2026 07:30:00 +0800</pubDate><guid>http://localhost:1313/en/posts/pixel-art/</guid><description>&lt;img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/pixel.jpg" style="width: 256px; max-width: 100%; height: auto;" alt="carrot pixel art">
 &lt;blockquote>
 &lt;p>I turned my &lt;a href="http://localhost:1313/posts/favicon/">favicon&lt;/a> into a 64x64 pixel art.&lt;/p>&lt;/blockquote>
 &lt;img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/pixel-kumacard.jpg" alt="carrot card">
@@ -305,7 +454,12 @@ style="display: block; margin: 0 auto; width: 75%; max-width: 100%; height: auto
 &lt;div class="highlight">&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-text" data-lang="text">&lt;span style="display:flex;">&lt;span>https://carrot.tw/en/index.xml
 &lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;hr>
 &lt;p>來玩玩終界龍！&lt;/p>
-&lt;div id="wc3d-dragon-en" data-lang="en" data-posts='[{&amp;#34;d&amp;#34;:&amp;#34;2026-12-26&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Pixel Art&amp;#34;,&amp;#34;ts&amp;#34;:1798241400,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/pixel-art/&amp;#34;,&amp;#34;w&amp;#34;:13},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-25&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;🥕🎄&amp;#34;,&amp;#34;ts&amp;#34;:1798174800,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/pixel-christmas-tree/&amp;#34;,&amp;#34;w&amp;#34;:2},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-13&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Blogrollrollroll!&amp;#34;,&amp;#34;ts&amp;#34;:1797132600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/blogroll/&amp;#34;,&amp;#34;w&amp;#34;:29},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-12&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Exploring Taipei&amp;#34;,&amp;#34;ts&amp;#34;:1797033600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/taipei-trip/&amp;#34;,&amp;#34;w&amp;#34;:393},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-11&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Time Management&amp;#34;,&amp;#34;ts&amp;#34;:1796943600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/time/&amp;#34;,&amp;#34;w&amp;#34;:177},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-10&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Why Business Books Are Useless&amp;#34;,&amp;#34;ts&amp;#34;:1796864400,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/business-book/&amp;#34;,&amp;#34;w&amp;#34;:704},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-09&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;On AI&amp;#34;,&amp;#34;ts&amp;#34;:1796763600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/ai/&amp;#34;,&amp;#34;w&amp;#34;:1268},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;About&amp;#34;,&amp;#34;ts&amp;#34;:1796734800,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/about/&amp;#34;,&amp;#34;w&amp;#34;:169},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Hello World&amp;#34;,&amp;#34;ts&amp;#34;:1796715000,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/hello/&amp;#34;,&amp;#34;w&amp;#34;:19},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;/now&amp;#34;,&amp;#34;ts&amp;#34;:1796680800,&amp;#34;u&amp;#34;:&amp;#34;/en/now/&amp;#34;,&amp;#34;w&amp;#34;:212}]' style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;margin:30px 0;">
+&lt;div id="wc3d-dragon-en"
+data-lang="en"
+data-default-bucket="en"
+data-posts-zh='[]'
+data-posts-en='[{&amp;#34;d&amp;#34;:&amp;#34;2027-01-01&amp;#34;,&amp;#34;lang&amp;#34;:&amp;#34;en&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Slash Pages&amp;#34;,&amp;#34;ts&amp;#34;:1798759800,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/slash-pages/&amp;#34;,&amp;#34;w&amp;#34;:1041},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-26&amp;#34;,&amp;#34;lang&amp;#34;:&amp;#34;en&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Pixel Art&amp;#34;,&amp;#34;ts&amp;#34;:1798241400,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/pixel-art/&amp;#34;,&amp;#34;w&amp;#34;:13},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-25&amp;#34;,&amp;#34;lang&amp;#34;:&amp;#34;en&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;🥕🎄&amp;#34;,&amp;#34;ts&amp;#34;:1798174800,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/pixel-christmas-tree/&amp;#34;,&amp;#34;w&amp;#34;:2},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-13&amp;#34;,&amp;#34;lang&amp;#34;:&amp;#34;en&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Blogrollrollroll!&amp;#34;,&amp;#34;ts&amp;#34;:1797132600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/blogroll/&amp;#34;,&amp;#34;w&amp;#34;:29},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-12&amp;#34;,&amp;#34;lang&amp;#34;:&amp;#34;en&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Exploring Taipei&amp;#34;,&amp;#34;ts&amp;#34;:1797033600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/taipei-trip/&amp;#34;,&amp;#34;w&amp;#34;:393},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-11&amp;#34;,&amp;#34;lang&amp;#34;:&amp;#34;en&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Time Management&amp;#34;,&amp;#34;ts&amp;#34;:1796943600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/time/&amp;#34;,&amp;#34;w&amp;#34;:177},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-10&amp;#34;,&amp;#34;lang&amp;#34;:&amp;#34;en&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Why Business Books Are Useless&amp;#34;,&amp;#34;ts&amp;#34;:1796864400,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/business-book/&amp;#34;,&amp;#34;w&amp;#34;:704},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-09&amp;#34;,&amp;#34;lang&amp;#34;:&amp;#34;en&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;On AI&amp;#34;,&amp;#34;ts&amp;#34;:1796763600,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/ai/&amp;#34;,&amp;#34;w&amp;#34;:1268},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;lang&amp;#34;:&amp;#34;en&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;About&amp;#34;,&amp;#34;ts&amp;#34;:1796734800,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/about/&amp;#34;,&amp;#34;w&amp;#34;:169},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;lang&amp;#34;:&amp;#34;en&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;Hello World&amp;#34;,&amp;#34;ts&amp;#34;:1796715000,&amp;#34;u&amp;#34;:&amp;#34;/en/posts/hello/&amp;#34;,&amp;#34;w&amp;#34;:19},{&amp;#34;d&amp;#34;:&amp;#34;2026-12-08&amp;#34;,&amp;#34;lang&amp;#34;:&amp;#34;en&amp;#34;,&amp;#34;t&amp;#34;:&amp;#34;/now&amp;#34;,&amp;#34;ts&amp;#34;:1796680800,&amp;#34;u&amp;#34;:&amp;#34;/en/now/&amp;#34;,&amp;#34;w&amp;#34;:212}]'
+style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;margin:30px 0;">
 &lt;div class="wc3d-tabs" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">&lt;/div>
 &lt;div class="wc3d-stats" style="display:flex;gap:16px;flex-wrap:wrap;color:var(--secondary);margin-bottom:8px;">&lt;/div>
 &lt;div class="wc3d-canvas" style="position:relative;width:100%;height:clamp(320px,48vw,520px);touch-action:pan-y;cursor:grab;">
@@ -320,6 +474,7 @@ Drag to rotate · Scroll to zoom · Click bar to read · Click End Crystals / Dr
 &lt;script>
 (function () {
 var root = document.getElementById('wc3d-dragon-en');
+if (!root) return;
 var isEn = root.getAttribute('data-lang') === 'en';
 var T = isEn ? {
 parseErr: 'Failed to load data: render this partial via Hugo.',
@@ -378,10 +533,16 @@ noPosts: '無文章',
 daySummary: function (n, w) { return '共 ' + n + ' 篇，' + w + ' 字'; },
 postItem: function (t, w) { return t + ' · ' + w + ' 字'; }
 };
-var posts;
-try { posts = JSON.parse(root.getAttribute('data-posts')); }
-catch (e) { root.querySelector('.wc3d-msg').textContent = T.parseErr; return; }
-posts = posts.filter(function (p) { return p.d >= '1971-01-01'; });
+var zhPosts = [], enPosts = [];
+try {
+zhPosts = JSON.parse(root.getAttribute('data-posts-zh') || '[]');
+enPosts = JSON.parse(root.getAttribute('data-posts-en') || '[]');
+} catch (e) {
+root.querySelector('.wc3d-msg').textContent = T.parseErr;
+return;
+}
+var allPosts = zhPosts.concat(enPosts);
+var currentBucket = root.getAttribute('data-default-bucket') || (isEn ? 'en' : 'zh');
 var wrap = root.querySelector('.wc3d-canvas');
 var tip = root.querySelector('.wc3d-tip');
 var msg = root.querySelector('.wc3d-msg');
@@ -408,11 +569,21 @@ var fmt = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + 
 var today = new Date(); today.setHours(0, 0, 0, 0);
 var todayStr = fmt(today);
 var addDays = function (n) { return new Date(today.getFullYear(), today.getMonth(), today.getDate() + n); };
-var byDate = {}, yearSet = {};
+var posts = [], byDate = {}, years = [];
+function rebuildDataIndex() {
+var src = currentBucket === 'en' ? enPosts : (currentBucket === 'zh' ? zhPosts : allPosts);
+posts = src.filter(function (p) { return p &amp;&amp; p.d >= '1971-01-01'; });
+byDate = {};
+var yearSet = {};
 yearSet[today.getFullYear()] = true;
-posts.forEach(function (p) { (byDate[p.d] = byDate[p.d] || []).push(p); yearSet[p.d.slice(0, 4)] = true; });
+posts.forEach(function (p) {
+(byDate[p.d] = byDate[p.d] || []).push(p);
+yearSet[p.d.slice(0, 4)] = true;
+});
 Object.keys(byDate).forEach(function (k) { byDate[k].sort(function (a, b) { return a.ts - b.ts; }); });
-var years = Object.keys(yearSet).map(Number).sort(function (a, b) { return b - a; });
+years = Object.keys(yearSet).map(Number).sort(function (a, b) { return b - a; });
+}
+rebuildDataIndex();
 var renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 wrap.insertBefore(renderer.domElement, wrap.firstChild);
@@ -542,6 +713,20 @@ renderTabs();
 }
 function renderTabs() {
 var box = root.querySelector('.wc3d-tabs'); box.innerHTML = '';
+[['zh', '中文'], ['en', 'EN'], ['all', isEn ? 'All' : '全部']].forEach(function (item) {
+var b = document.createElement('button'); b.type = 'button'; b.textContent = item[1];
+var on = item[0] === currentBucket;
+b.style.cssText = 'cursor:pointer;padding:3px 10px;border-radius:14px;font-size:12px;border:1px solid ' + (on ? COLOR_B : '#8b8f94') +
+';background:' + (on ? COLOR_B : 'transparent') + ';color:' + (on ? '#fff' : 'inherit');
+b.addEventListener('click', function () {
+if (item[0] === currentBucket) return;
+currentBucket = item[0];
+rebuildDataIndex();
+var nextKey = (currentKey === 'recent' || years.indexOf(Number(currentKey)) !== -1) ? currentKey : 'recent';
+build(nextKey);
+});
+box.appendChild(b);
+});
 [['recent', T.recent]].concat(years.map(function (y) { return [String(y), y + T.yearSuffix]; })).forEach(function (t) {
 var b = document.createElement('button'); b.type = 'button'; b.textContent = t[1];
 var on = t[0] === currentKey;

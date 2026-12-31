@@ -334,7 +334,7 @@
 
     <div class="wgr-modal" id="result-modal">
       <div class="wgr-modal-box">
-        <p class="wgr-modal-msg" id="modal-message">你打破的不是第四道牆</p>
+        <p class="wgr-modal-msg" id="modal-message">你打破的不是第四面牆</p>
         <button type="button" class="wgr-btn" id="retry-btn">再來一次</button>
       </div>
     </div>
@@ -426,7 +426,7 @@
           } else {
             wall.classList.add('cracked');
             shake('light');
-            setTimeout(() => openModal('你打破的不是第四道牆'), 180);
+            setTimeout(() => openModal('你打破的不是第四面牆'), 180);
           }
         });
       });

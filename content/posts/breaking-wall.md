@@ -1,5 +1,5 @@
 +++
-date = '2027-01-30T05:00:00+08:00'
+date = '2026-01-30T05:00:00+08:00'
 draft = false
 title = '打破第四面牆'
 tags = ["文字遊戲","AI","散文"]
@@ -11,10 +11,69 @@ aiAssisted = true
 
 <span style="display: inline-block; transform: rotate(180deg);">反過來說</span>
 
-I'm watching you👀
+<style>
+  .heavy { display:inline-block; transition:transform 1.2s ease-in; }
+  .heavy:hover { transform:translateY(3em) rotate(8deg); }
+</style>
 
-我最討厭兩種人：  
-第一種是話只說一半的人
+<p><span class="heavy">這句話很重</span></p>
+
+<p><span class="shy" style="display:inline-block; transition:transform .2s; cursor:pointer;">你按不到我</span></p>
+
+<script>
+  const shy = document.querySelector('.shy');
+  let away = false;
+  shy.addEventListener('pointerdown', () => {
+    away = !away;
+    shy.style.transform = away ? 'translateX(6em)' : 'translateX(0)';
+  });
+</script>
+
+<p style="font-size:8px">（這句請小聲唸）</p>
+<p style="user-select:none">這句話你帶不走</p>
+
+<p class="secret-select">彩蛋彩蛋彩蛋</p>
+<br>
+載入中<span class="loading-dots"></span>
+
+<style>
+  .loading-dots::after {
+    content: "";
+    display: inline-block;
+    width: 1.5em;       /* 固定寬度，避免點點出現時文字左右跳動 */
+    text-align: left;
+    animation: dot-cycle 1.5s steps(4, end) infinite;
+  }
+
+  @keyframes dot-cycle {
+    0%   { content: ""; }
+    25%  { content: "."; }
+    50%  { content: ".."; }
+    75%  { content: "..."; }
+    100% { content: ""; }
+  }
+</style>
+
+<br><br><br><br>
+
+<p class="secret-select">彩蛋彩蛋彩蛋</p>
+
+<br><br><br><br>
+
+聽君一席話，<span style="background-color: #333; color: #333; transition: all 0.3s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#333'">勝讀十年書</span>
+
+<p class="secret-select">彩蛋彩蛋彩蛋</p>
+
+這裡一共藏了十個彩蛋，你發現了幾個？
+
+<details style="border: 1px solid #ccc; padding: 10px; border-radius: 6px;">
+  <summary style="font-weight: bold; cursor: pointer;">需要提示嗎？</summary>
+  <p>Ctrl + F</p>
+</details>
+
+<br>
+
+這句話有七個字。
 
 有其他想法歡迎補充，這句我想了好久
 

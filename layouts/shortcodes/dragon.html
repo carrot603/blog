@@ -1,14 +1,27 @@
-{{- $isEn := eq .Site.Language.Lang "en" -}}
-{{- $uid := printf "wc3d-dragon-%s" .Site.Language.Lang -}}
-{{ $posts := slice }}
+{{- $lang := .Site.Language.Lang -}}
+{{- $isEn := eq $lang "en" -}}
+{{- $uid := printf "wc3d-dragon-%s" $lang -}}
+{{- $zhPosts := slice -}}
+{{- $enPosts := slice -}}
 {{ range .Site.RegularPages }}
   {{ if not .Date.IsZero }}
-    {{ $w := partialCached "word-count.html" .Page .Page.RelPermalink }}
-    {{ $posts = $posts | append (dict "d" (.Date.Format "2006-01-02") "ts" .Date.Unix "t" .Title "w" $w "u" .RelPermalink) }}
+    {{- $isEngPost := or (hasPrefix .RelPermalink "/en/") (hasPrefix .File.Path "en/") -}}
+    {{- $w := partialCached "word-count.html" .Page (printf "%s-%t" .Page.RelPermalink $isEngPost) -}}
+    {{- $item := dict "d" (.Date.Format "2006-01-02") "ts" .Date.Unix "t" .Title "w" $w "u" .RelPermalink "lang" (cond $isEngPost "en" "zh") -}}
+    {{ if $isEngPost }}
+      {{- $enPosts = $enPosts | append $item -}}
+    {{ else }}
+      {{- $zhPosts = $zhPosts | append $item -}}
+    {{ end }}
   {{ end }}
 {{ end }}
 
-<div id="{{ $uid }}" data-lang="{{ .Site.Language.Lang }}" data-posts='{{ $posts | jsonify }}' style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;margin:30px 0;">
+<div id="{{ $uid }}"
+     data-lang="{{ .Site.Language.Lang }}"
+     data-default-bucket="{{ if $isEn }}en{{ else }}zh{{ end }}"
+     data-posts-zh='{{ $zhPosts | jsonify }}'
+     data-posts-en='{{ $enPosts | jsonify }}'
+     style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;margin:30px 0;">
   <div class="wc3d-tabs" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;"></div>
   <div class="wc3d-stats" style="display:flex;gap:16px;flex-wrap:wrap;color:var(--secondary);margin-bottom:8px;"></div>
   <div class="wc3d-canvas" style="position:relative;width:100%;height:clamp(320px,48vw,520px);touch-action:pan-y;cursor:grab;">
@@ -24,6 +37,7 @@
 <script>
 (function () {
   var root = document.getElementById('{{ $uid }}');
+  if (!root) return;
   var isEn = root.getAttribute('data-lang') === 'en';
   var T = isEn ? {
     parseErr: 'Failed to load data: render this partial via Hugo.',
@@ -83,10 +97,17 @@
     postItem: function (t, w) { return t + ' · ' + w + ' 字'; }
   };
 
-  var posts;
-  try { posts = JSON.parse(root.getAttribute('data-posts')); }
-  catch (e) { root.querySelector('.wc3d-msg').textContent = T.parseErr; return; }
-  posts = posts.filter(function (p) { return p.d >= '1971-01-01'; });
+  var zhPosts = [], enPosts = [];
+  try {
+    zhPosts = JSON.parse(root.getAttribute('data-posts-zh') || '[]');
+    enPosts = JSON.parse(root.getAttribute('data-posts-en') || '[]');
+  } catch (e) {
+    root.querySelector('.wc3d-msg').textContent = T.parseErr;
+    return;
+  }
+  var allPosts = zhPosts.concat(enPosts);
+  var currentBucket = root.getAttribute('data-default-bucket') || (isEn ? 'en' : 'zh');
+
   var wrap = root.querySelector('.wc3d-canvas');
   var tip = root.querySelector('.wc3d-tip');
   var msg = root.querySelector('.wc3d-msg');
@@ -117,11 +138,21 @@
     var todayStr = fmt(today);
     var addDays = function (n) { return new Date(today.getFullYear(), today.getMonth(), today.getDate() + n); };
 
-    var byDate = {}, yearSet = {};
-    yearSet[today.getFullYear()] = true;
-    posts.forEach(function (p) { (byDate[p.d] = byDate[p.d] || []).push(p); yearSet[p.d.slice(0, 4)] = true; });
-    Object.keys(byDate).forEach(function (k) { byDate[k].sort(function (a, b) { return a.ts - b.ts; }); });
-    var years = Object.keys(yearSet).map(Number).sort(function (a, b) { return b - a; });
+    var posts = [], byDate = {}, years = [];
+    function rebuildDataIndex() {
+      var src = currentBucket === 'en' ? enPosts : (currentBucket === 'zh' ? zhPosts : allPosts);
+      posts = src.filter(function (p) { return p && p.d >= '1971-01-01'; });
+      byDate = {};
+      var yearSet = {};
+      yearSet[today.getFullYear()] = true;
+      posts.forEach(function (p) {
+        (byDate[p.d] = byDate[p.d] || []).push(p);
+        yearSet[p.d.slice(0, 4)] = true;
+      });
+      Object.keys(byDate).forEach(function (k) { byDate[k].sort(function (a, b) { return a.ts - b.ts; }); });
+      years = Object.keys(yearSet).map(Number).sort(function (a, b) { return b - a; });
+    }
+    rebuildDataIndex();
 
     var renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
@@ -266,6 +297,20 @@
 
     function renderTabs() {
       var box = root.querySelector('.wc3d-tabs'); box.innerHTML = '';
+      [['zh', '中文'], ['en', 'EN'], ['all', isEn ? 'All' : '全部']].forEach(function (item) {
+        var b = document.createElement('button'); b.type = 'button'; b.textContent = item[1];
+        var on = item[0] === currentBucket;
+        b.style.cssText = 'cursor:pointer;padding:3px 10px;border-radius:14px;font-size:12px;border:1px solid ' + (on ? COLOR_B : '#8b8f94') +
+          ';background:' + (on ? COLOR_B : 'transparent') + ';color:' + (on ? '#fff' : 'inherit');
+        b.addEventListener('click', function () {
+          if (item[0] === currentBucket) return;
+          currentBucket = item[0];
+          rebuildDataIndex();
+          var nextKey = (currentKey === 'recent' || years.indexOf(Number(currentKey)) !== -1) ? currentKey : 'recent';
+          build(nextKey);
+        });
+        box.appendChild(b);
+      });
       [['recent', T.recent]].concat(years.map(function (y) { return [String(y), y + T.yearSuffix]; })).forEach(function (t) {
         var b = document.createElement('button'); b.type = 'button'; b.textContent = t[1];
         var on = t[0] === currentKey;

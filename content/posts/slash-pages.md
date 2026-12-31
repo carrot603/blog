@@ -1,5 +1,5 @@
 +++
-date = '2027-01-01T05:00:00+08:00'
+date = '2027-01-01T07:30:00+08:00'
 draft = false
 title = 'Slash Pages'
 tags = ["about","blog","散文","網路"]
@@ -7,6 +7,8 @@ tags = ["about","blog","散文","網路"]
 ㊗️大家新年快樂🎊向各位介紹我今年一月的挑戰——**一天一個新頁面**！
 
 靈感來自 [slash pages](https://slashpages.net/)，以下分別說明之：
+
+<img src="https://pub-cbe0ce0485dd4255ac47a58d28e50e0d.r2.dev/slashpages.gif"  alt="slash pages">
 
 <div id="custom-toc"></div>
 
@@ -34,7 +36,6 @@ tags = ["about","blog","散文","網路"]
 - [`/hills`](https://aligot-death.space/hills)，發起人 nemecle。和 [pet peeves](https://blog.douchi.space/pet-peeves/#gsc.tab=0) 類似，指的是你願意誓死捍衛的小執著或立場。原來不是爬山的意思，看來我太孤陋寡聞了！
 - `/pfp`，profile pictures 的意思，創始人 [Kieran Klukas](https://dunkirk.sh/pfp/)。要列出所有大頭貼的時間軸（怎麼好像有點赤裸？）
 - `/photo` or `/pic`，就是相簿
-  
 - `/ideas` 或許有些瑣碎靈感可以全部丟上來，一兩句話暫時不好成文，但足夠一針見血。或者丟靈感讓別人參考，進而能寫出更好的文章也說不定。
 - [`/interests`](https://chrisburnell.github.io/interests-directory/) 對什麼感興趣？
 - [`/nope`](https://baty.net/nope/) 寫你不做的事
@@ -65,9 +66,9 @@ tags = ["about","blog","散文","網路"]
 - [`/ways`](https://toby3d.me/en/ways/) Maksim Lebedev 分享的好用工具
 
 ---
-# [/since](https://edleeman.co.uk/since/)
+# /since
 
-本意是列出你持續做的習慣，或是不做什麼。以下是跟「時間」有關的 slashpages：
+[/since](https://edleeman.co.uk/since/) 的本意是列出你持續做的習慣，或是不做什麼。以下列舉和「時間」有關的 slashpages：
 
 - `/calendar` 個人的公開行事曆。我基本上都用純文字記錄行程，偶爾用 markdown 畫表格、列點、**粗體**之類的。但我更喜歡紙本的行事曆，目前正在煩惱如何同步電子與紙本。嗯，以上完全離題。
 - [`/now`](https://nownownow.com/) 不用我多介紹了吧！
