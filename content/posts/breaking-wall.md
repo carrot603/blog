@@ -1,5 +1,5 @@
 +++
-date = '2026-01-30T05:00:00+08:00'
+date = '2027-01-30T05:00:00+08:00'
 draft = false
 title = '打破第四面牆'
 tags = ["文字遊戲","AI","散文"]
@@ -29,7 +29,6 @@ aiAssisted = true
   });
 </script>
 
-<p style="font-size:8px">（這句請小聲唸）</p>
 <p style="user-select:none">這句話你帶不走</p>
 
 <p class="secret-select">彩蛋彩蛋彩蛋</p>
@@ -60,6 +59,8 @@ aiAssisted = true
 
 <br><br><br><br>
 
+手裡拿著鎚子的人，看起來<span style="background-color: #333; color: #333; transition: all 0.3s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#333'">就像手裡拿著鎚子的人</span>
+
 聽君一席話，<span style="background-color: #333; color: #333; transition: all 0.3s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#333'">勝讀十年書</span>
 
 <p class="secret-select">彩蛋彩蛋彩蛋</p>
@@ -75,7 +76,7 @@ aiAssisted = true
 
 這句話有七個字。
 
-有其他想法歡迎補充，這句我想了好久
+這篇文章是想告訴你，作者有多天馬行空。
 
 突如其來的轉折
 
